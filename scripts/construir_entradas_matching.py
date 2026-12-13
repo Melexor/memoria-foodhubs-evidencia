@@ -1,4 +1,4 @@
-"""Reconstruye entradas de demostración sin ejecutar SQL ni calcular asignaciones."""
+"""Prepara las entradas de los cinco casos de matching."""
 
 import argparse
 from datetime import datetime, timedelta, timezone

@@ -286,8 +286,8 @@
     },
     {
       "ruta": "Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/protocolo_ejecucion.txt",
-      "bytes": 4563,
-      "sha256": "e54f9c549d1f3c95fe292ecb4135f08b26aec1aa5b64efa720936ad979b6e1e3"
+      "bytes": 1332,
+      "sha256": "08b5817f3c4bccc1e362f47b2680cd0204f803be51e1c99e26f20ac87e5086ea"
     },
     {
       "ruta": "Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/registro_evaluacion.json",
@@ -346,8 +346,8 @@
     },
     {
       "ruta": "Investigacion/evaluacion_matching_77e5fd0/protocolo.txt",
-      "bytes": 3567,
-      "sha256": "50c5e670bcfa31e6045b31b73576c08f9d036904d8e2a0a8dfa27cca8e4c0273"
+      "bytes": 1135,
+      "sha256": "19911ed0c916e7be08688a808da14677fe688fb1449a2a2fd548a988634a208f"
     },
     {
       "ruta": "Investigacion/evaluacion_matching_77e5fd0/verificacion_entradas.json",
@@ -1556,8 +1556,8 @@
     },
     {
       "ruta": "Investigacion/integracion_sql_77e5fd0/protocolo.txt",
-      "bytes": 5816,
-      "sha256": "2f80338e7e7406344fa8d395218dcba74e1347279b6cfbefcb92458e4c1af589"
+      "bytes": 1158,
+      "sha256": "8b53bda516132bd239048f18bcfd71439b5b6bb6144f97a1d8a739568e6b251d"
     },
     {
       "ruta": "Investigacion/integracion_sql_77e5fd0/resumen_verificacion.json",
@@ -1606,8 +1606,8 @@
     },
     {
       "ruta": "Investigacion/rendimiento_matching_2026-12-11/protocolo.txt",
-      "bytes": 5135,
-      "sha256": "bf850511f252f2c6a3c7310b3cf36b8918d16cfcd2be05c6d60c230087cb7274"
+      "bytes": 1458,
+      "sha256": "25b736a99f7e5e09df8c0a9cb6bdd88f46f2bf1a09107ed5a6c62302b42e60d5"
     },
     {
       "ruta": "Investigacion/rendimiento_matching_2026-12-11/registro_verificacion.json",
@@ -1681,128 +1681,128 @@
     },
     {
       "ruta": "scripts/analizar_puntos_retiro.py",
-      "bytes": 12194,
-      "sha256": "b83b36e01d442783328cd14d80c9aaee8d6514d1738db50183553d874db08ec1"
+      "bytes": 12184,
+      "sha256": "39cfdd84b1c78d6a3dc86f53f35b6b89ff5e6ae190d5b6c749d63e115e5d28a4"
     },
     {
       "ruta": "scripts/construir_entradas_matching.py",
-      "bytes": 10034,
-      "sha256": "2a05a2510bd7cb15ea35eb6cfa9db1108958ab4a096ebbd51d98463a8eae8ce5"
+      "bytes": 10006,
+      "sha256": "e0fd82fe8fe278882c1cbee68a8c591b9e6b409703984eaa24841f685b105af1"
     },
     {
       "ruta": "scripts/ejecutar_integracion_sql.py",
-      "bytes": 11113,
-      "sha256": "03fb37701a0264b3b2e65b7b4652445742de7ccccd2bda3f69e0ef7df51029e9"
+      "bytes": 11088,
+      "sha256": "4375d1bf3a2c377d5059e19c95ee1863087c77b75e81e81c41ecf8ac3d5447bb"
     },
     {
       "ruta": "scripts/ejecutar_matching_geometrico.mts",
-      "bytes": 8510,
-      "sha256": "0653c5c4190a5d9047ef01f272f66c78614c983e16d5123d25bd33463525e1bd"
+      "bytes": 8463,
+      "sha256": "b1515f74c3804d6c950adad6f78f71fb4121b265de0247c1994bc587ce6d7e2e"
     },
     {
       "ruta": "scripts/extraer_postgresql_portable.py",
-      "bytes": 2814,
-      "sha256": "3eb700de7c40fb50b38e0435ae5f52bad29622b410cd25d0d9225f053ded710d"
+      "bytes": 2786,
+      "sha256": "648a928b579843637444e89120ae525ed341ffd67f4ea25d3f8e2794551a976b"
     },
     {
       "ruta": "scripts/generar_ambitos_decision_logistica.py",
-      "bytes": 3380,
-      "sha256": "cd4eefd46b30b7739f990ef1fd991d10a34a07b094b901c4f15f5b9465bbebbd"
+      "bytes": 3096,
+      "sha256": "de3f652feb8f33c3c5436b586adc29d30bde382528c42121e07dcc361b3ddab5"
     },
     {
       "ruta": "scripts/generar_arquitectura_logica_matching.py",
-      "bytes": 6360,
-      "sha256": "215baaab622aa8c4a25c09c098afb72104da9d7f8bc9d23812403c9b72f89fb7"
+      "bytes": 5810,
+      "sha256": "c244c277ef6116391773f2711c08e1d685484b5bcae3496e4cffe302fb7dcd49"
     },
     {
       "ruta": "scripts/generar_ciclo_reservas.py",
-      "bytes": 3924,
-      "sha256": "dba7a7fad82c5ff6d9892e7db1a10bbd844f30169c6a25bf30e1e9f59e2d63cf"
+      "bytes": 3524,
+      "sha256": "a928c4839e3c9e4d47fc2207cfec4e276a0aeeafe8375f5f601cf17d9d76a28a"
     },
     {
       "ruta": "scripts/generar_cobertura_demostracion.py",
-      "bytes": 6931,
-      "sha256": "0cd6a70ae5d75996c8153f99541061b367f8a2e4addf146ddebcafe7f77afffd"
+      "bytes": 6467,
+      "sha256": "8901802f3580055fdbee23e9664f11133084838386eb18acde09ae5af6e2c363"
     },
     {
       "ruta": "scripts/generar_comparacion_puntos_retiro.py",
-      "bytes": 6397,
-      "sha256": "94e6b39e9f7500e12d369c086044e3ea33fbb3ebcf1b78104d34e3687bf595f0"
+      "bytes": 5841,
+      "sha256": "4ac375f56be8a313647e63f392f07d3b5e7fe2388b0618cc35254fc27ac94082"
     },
     {
       "ruta": "scripts/generar_entidades_matching.py",
-      "bytes": 5611,
-      "sha256": "45a35791701af82488147c9df7388b93220f71103ab7a7897eb8a91edd5c58bb"
+      "bytes": 5062,
+      "sha256": "e15f00635d766e7b1a3ab5952d0e7b2fe600a9da312e2ae431b9aa01921280b4"
     },
     {
       "ruta": "scripts/generar_entradas_resultados_matching.py",
-      "bytes": 4494,
-      "sha256": "bb3200cb3a1431b9cce5cff07b6f99e14b431604b06547b1b6a4de4d1aad4dbf"
+      "bytes": 4046,
+      "sha256": "82e041a8e6efaeb532581af4b39e57a27b153ec9a4681b6b718314e84abaa62a"
     },
     {
       "ruta": "scripts/generar_esquema_foodhubs.py",
-      "bytes": 4707,
-      "sha256": "6e8cad4eb462767339f0ef02fbf22f1c2d30a411f5e626e3222ecaaf4f6e4d6d"
+      "bytes": 4452,
+      "sha256": "ed9fdd369a592f6192cdc91f885c4ce36dc4a25eb8ae495bc9bb14739272ea32"
     },
     {
       "ruta": "scripts/generar_flujo_asignacion_matching.py",
-      "bytes": 6431,
-      "sha256": "7e77208c46ea3249ecd130bf4a231f5eb1b484107d2df95803c42d6ae3f28fd2"
+      "bytes": 6023,
+      "sha256": "8666d97e8a95abaaf95396d6bc0ca7c52b64cd1df3591cd1f7633868e0778f4d"
     },
     {
       "ruta": "scripts/generar_flujo_matching_automatico.py",
-      "bytes": 5775,
-      "sha256": "e65dd2787bfd0aed5c0facb2a577b0a468caa4250fa752ed1a88596d62887ce1"
+      "bytes": 5372,
+      "sha256": "4f888d9215df88f2a7701393ba95b25002f1a51c6c78564ecaf9a3b172ef9ca1"
     },
     {
       "ruta": "scripts/generar_flujos_caso02.py",
-      "bytes": 8972,
-      "sha256": "22f8a7383d3a757cba3ae4885bba0c093a5e7a56ea13b601bc1a72fe8bd808b8"
+      "bytes": 8494,
+      "sha256": "5e66953e9ae339c88a2b67972d3ad3a4a4b2e00499f28c1146994f2f6fd3b65c"
     },
     {
       "ruta": "scripts/generar_histogramas_tiempos.py",
-      "bytes": 7194,
-      "sha256": "79f7b1cc009ae02dde028131bc9d5f1b86db2020ed99f02121a9291569edb8a8"
+      "bytes": 6711,
+      "sha256": "ff63f10eaf941a2bac2bbcbc52f79132c67a4c064824f09a088cd34a87ef59af"
     },
     {
       "ruta": "scripts/generar_secuencia_confirmacion_matching.py",
-      "bytes": 8138,
-      "sha256": "d414514d8d6981f6c6584fa31a0419158d2f6ce05058bb8525a079cf78cce19a"
+      "bytes": 7360,
+      "sha256": "5044e7ee053327ac2dbfde2cd1d3c60f6b198ef7fa0a5c3a9fc958e839288967"
     },
     {
       "ruta": "scripts/medir_rendimiento_matching.mts",
-      "bytes": 6658,
-      "sha256": "657f855ed0ea266f459b02dec083b1670077639ac886b3d8c360220277a26c16"
+      "bytes": 6625,
+      "sha256": "67e914f02823b5cf1ae81e8fa658361b8efe9fa0c960fcf1b71a995e41333968"
     },
     {
       "ruta": "scripts/preparar_demostracion_matching.py",
-      "bytes": 5920,
-      "sha256": "45d2a7db5a0c4dd95006275c42c38e89bd5fb1d3ed42621683334db93643a259"
+      "bytes": 5896,
+      "sha256": "d9a67745ee9aca1c4bc36287f38ce433d45bc7ae35f3c583e5bc4319bf26466e"
     },
     {
       "ruta": "scripts/preparar_postgresql_portable.py",
-      "bytes": 3627,
-      "sha256": "49f617034cf267bb3dc2376a27fa1447b0270b1a19a902b97a22dac3bd719604"
+      "bytes": 3598,
+      "sha256": "6b9ca3ddd405d0ad5bd1db76f4947c19c7789797e849ec854d4ee3ed8cbcbf27"
     },
     {
       "ruta": "scripts/preparar_runtime_matching.py",
-      "bytes": 2895,
-      "sha256": "1a832eac8df5c122844cb84924b2a36ac127655387807537f067856127d7301c"
+      "bytes": 2872,
+      "sha256": "fc5778d213e35477924a209af5853e88eaa90b3ec6092bc14556f521f099eac3"
     },
     {
       "ruta": "scripts/resumir_rendimiento_matching.py",
-      "bytes": 4339,
-      "sha256": "bf2bb27a71dff2bc45be25e37c316b7901fb27dcea15d27d9227c2a300a772f3"
+      "bytes": 4312,
+      "sha256": "d5924417cd79f3c439fc064a2d6c800e8939b953e1688dce6dfbd7fb4bc970c0"
     },
     {
       "ruta": "scripts/verificar_entradas_matching.mjs",
-      "bytes": 3377,
-      "sha256": "939095960de48a848b4de015c2da8ebf5ecf792fa593d39f6a094dd1fb6e02ba"
+      "bytes": 3283,
+      "sha256": "5a1945abdf11ff51148a95552b871a89c9ef1e755038bcaabb6f4c28a1d22656"
     },
     {
       "ruta": "scripts/verificar_material.py",
-      "bytes": 1198,
-      "sha256": "29017232cab76dbd0be02561c38e2601ff0e5b0149da59aacd0d59b672b51086"
+      "bytes": 1166,
+      "sha256": "2285e5b7b9ded2a71a207ba9d600e2154f73b985ce304904d80c5faf6f1cac1b"
     }
   ]
 }

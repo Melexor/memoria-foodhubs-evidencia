@@ -1,4 +1,4 @@
-/** Mide el servicio original con entradas y proveedor geométrico fijos. */
+// Mide el tiempo de cálculo del matching.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';

@@ -1,4 +1,4 @@
-"""Ejecuta migraciones y pruebas SQL originales en un clúster portable exclusivo."""
+"""Ejecuta las pruebas SQL en un servidor local temporal."""
 
 from datetime import datetime, timezone
 import hashlib

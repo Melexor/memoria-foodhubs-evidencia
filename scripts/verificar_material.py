@@ -1,4 +1,4 @@
-"""Comprueba los archivos de la entrega contra MANIFIESTO.json, sin modificarlos."""
+"""Comprueba los archivos contra MANIFIESTO.json."""
 
 import hashlib
 import json

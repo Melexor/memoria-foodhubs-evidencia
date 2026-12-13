@@ -1,15 +1,4 @@
-"""Arquitectura lógica del matching en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_arquitectura_logica_matching.py
-
-Basado en el servicio y proveedor de rutas archivados, las migraciones SQL
-y la evidencia de código del commit 77e5fd0. El bloque de cálculo representa
-módulos reutilizados en dos contextos, no un servicio remoto independiente.
-Las flechas indican dependencias y llamadas; las respuestas se omiten.
-La consulta vial resume los adaptadores de rutas, sin fijar un despliegue.
-Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama de arquitectura del matching."""
 
 from pathlib import Path
 import math

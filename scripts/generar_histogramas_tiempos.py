@@ -1,14 +1,4 @@
-"""Histogramas de las 500 mediciones conservadas, sin repetir el experimento.
-
-Requiere NumPy y Matplotlib. Desde la raíz de la Memoria:
-    python scripts/generar_histogramas_tiempos.py
-
-Se muestran cinco histogramas con los mismos intervalos y escalas. No se
-ajusta una distribución normal ni se eliminan observaciones. La mediana se
-calcula con los valores originales, antes de redondearlos para la tabla.
-Título, numeración y fuente de la figura se mantienen en LaTeX.
-Los archivos de la medición original se leen sin modificarlos.
-"""
+"""Genera los histogramas de las 500 mediciones de tiempo."""
 
 from collections import Counter
 import csv

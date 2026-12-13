@@ -1,11 +1,4 @@
-"""Genera el esquema conceptual en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF (pymupdf). Ejecutar desde la raiz de la Memoria:
-    python scripts/generar_esquema_foodhubs.py
-
-Los identificadores y conexiones son ilustrativos; no representan datos de
-demostracion, instalaciones verificadas ni resultados del matching.
-"""
+"""Genera el esquema de productores, Food Hubs y concesionarias."""
 
 from pathlib import Path
 import math

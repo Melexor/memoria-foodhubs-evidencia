@@ -1,4 +1,4 @@
-"""Verifica propuestas calculadas y construye grafos dirigidos de flujo por producto."""
+"""Calcula cobertura, flujos y puntos de retiro a partir de las propuestas."""
 
 import argparse
 from collections import defaultdict

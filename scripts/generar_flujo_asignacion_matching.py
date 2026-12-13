@@ -1,13 +1,4 @@
-"""Diagrama del algoritmo de asignación: PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_flujo_asignacion_matching.py
-
-Basado en computeMatching de engine.ts, commit 77e5fd0. El servicio operativo
-entrega una demanda; el diagrama muestra sus ítems y los saldos de trabajo.
-Resume el camino de cálculo: no detalla todas las salidas de error ni reservas.
-Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama del algoritmo de asignación."""
 
 from pathlib import Path
 import math

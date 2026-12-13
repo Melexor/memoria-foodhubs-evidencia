@@ -1,13 +1,4 @@
-"""Flujo automático y revisión administrativa en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_flujo_matching_automatico.py
-
-Basado en matching_automation.sql, commit 77e5fd0, y en el servicio compartido.
-Resume la creación de trabajos, los resultados persistidos y su revisión;
-omite detalles de concesiones temporales, reintentos y errores transitorios.
-Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama del cálculo automático y su revisión."""
 
 from pathlib import Path
 import math

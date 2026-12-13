@@ -1,11 +1,4 @@
-"""Sintesis conceptual de ambitos logisticos en PDF vectorial, SVG y PNG.
-
-Requiere pymupdf. Ejecutar desde la raiz de la Memoria:
-    python scripts/generar_ambitos_decision_logistica.py
-
-Las conexiones indican relacion entre decisiones, sin imponer una secuencia
-ni asignar cada articulo a una categoria exclusiva. Fuentes en el pie LaTeX.
-"""
+"""Genera el diagrama de ámbitos de decisión logística."""
 
 from pathlib import Path
 

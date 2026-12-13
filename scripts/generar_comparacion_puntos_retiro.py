@@ -1,15 +1,4 @@
-"""Ejemplo conceptual de puntos de retiro, en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_comparacion_puntos_retiro.py
-
-Representa la definición de main.tex, sec:analisis_puntos_retiro, aprobada
-para una misma demanda y ventana: se mantienen orígenes, producto y cantidades.
-q1, q2 y q3 son cantidades simbólicas positivas de un mismo producto.
-El ejemplo de tres predios y dos hubs es ilustrativo, no una salida experimental.
-Las flechas representan flujos de productos, sin fijar rutas o viajes.
-Título, numeración y fuente se mantienen en LaTeX.
-"""
+"""Genera el ejemplo de puntos de retiro con y sin hubs."""
 
 from pathlib import Path
 import math

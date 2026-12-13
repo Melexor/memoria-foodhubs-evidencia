@@ -1,4 +1,4 @@
-"""Recupera el código archivado y sus dependencias para medir el servicio de matching."""
+"""Prepara el código y las dependencias para medir el matching."""
 
 import hashlib
 import json

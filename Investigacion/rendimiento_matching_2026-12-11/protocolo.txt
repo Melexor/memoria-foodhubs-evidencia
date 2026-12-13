@@ -1,79 +1,20 @@
-Caracterización local del tiempo del servicio de matching
-Fecha: 11 de diciembre de 2026.
-Código de referencia: foodhubsApp, commit 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+Medición del tiempo de cálculo
 
-Objetivo y alcance
-Describir tiempos transcurridos del servicio calculateDemand con las mismas
-entradas de los cinco casos de demostración y el proveedor geométrico original.
-No se fijan metas de tiempo máximo, volumen de operación o cumplimiento de SLA.
-No es una prueba de escalabilidad ni una medición de latencia de la aplicación.
+Entorno: Windows x64, Node.js 24.14.0 y tsx 4.20.6.
+Código: foodhubsApp, commit 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+Se mide await calculateDemand con performance.now y el proveedor haversine-v1.
+El intervalo excluye la clonación de entradas y la comprobación de salidas.
+Se realizan diez ejecuciones previas por caso y cien rondas medidas con los
+cinco casos: 500 mediciones. La primera posición rota en cada ronda.
 
-Restauración del código
-La copia temporal de revisión anterior dejó de contener las fuentes y las
-dependencias. Los doce archivos necesarios, incluido el archivo de bloqueo, y sus huellas
-estaban conservados en el expediente de ejecución geométrica. Se recuperaron
-en una carpeta temporal nueva, verificando cada SHA-256. Las dependencias se
-instalaron con npm ci --ignore-scripts --no-audit --no-fund. No se consultó una
-versión posterior del repositorio ni se cambió el algoritmo.
-
-Datos y proveedor
-Entradas: Investigacion/evaluacion_matching_77e5fd0/entradas.json.
-Referencia de salidas: ejecucion_geometrica/resultados_matching.json del mismo
-expediente. Se conservan sus huellas en mediciones.json. La instantánea contiene
-seis ofertas, cinco demandas y diez hubs. El servicio selecciona una demanda
-por llamada; cuatro casos tienen un ítem y el quinto tiene tres. Se utiliza el
-reloj fijo y la ventana previamente documentados. No se consumen reservas entre
-llamadas. Se inyecta straightLineProvider, haversine-v1, y se deshabilita fetch.
-
-Intervalo medido
-performance.now se consulta inmediatamente antes de await calculateDemand y
-al finalizar su respuesta. La diferencia se expresa en milisegundos. Incluye
-la selección de demanda, el motor, su explicación y los recorridos geométricos.
-Se excluyen carga de módulos, clonación de la entrada, comprobación de salidas
-y escritura de archivos. Tampoco se incluyen SQL, HTTP, rutas viales, revisión
-de propuestas, confirmación, autenticación o navegador. Se mide tiempo
-transcurrido del servicio, no una medida independiente de consumo de CPU.
-La definición de performance.now se consultó en la documentación original de
-Node.js v24.14.0, conservada en fuentes/ con su huella y URL primaria.
-
-Repeticiones
-Diez ejecuciones previas por caso, excluidas de las estadísticas.
-Cien rondas medidas, cada una con los cinco casos. La primera posición rota
-en cada ronda; cada caso ocupa veinte veces cada una de las cinco posiciones.
-Se obtienen 500 mediciones secuenciales en un único proceso Node.js.
-Después de cada llamada, fuera del intervalo medido, se comprueban igualdad
-del plan con su referencia y conservación de la instantánea original. Todas
-las comprobaciones concluyeron correctamente. Las diez ejecuciones previas
-no prueban estabilización completa de JIT o de la carga del equipo.
-
-Entorno
-Windows x64; versión reportada por el sistema 10.0.19045.
-AMD Ryzen 7 3700X; 16 procesadores lógicos; aproximadamente 16 GiB de memoria
-total reportada por el sistema. Node v24.14.0 y tsx 4.20.6. Se preservan los
-valores completos de hardware y versiones en mediciones.json. No se controló
-la actividad de otros procesos ni se fijó afinidad a un procesador lógico.
-
-Estadísticas
-Por caso se calculan mediana, cuartiles 25 y 75 por interpolación lineal sobre
-la posición (n-1)*p con índices desde cero, mínimo y máximo. No se eliminan
-observaciones o valores extremos. La tabla redondea a tres decimales de ms;
-los datos sin ese redondeo permanecen en mediciones.csv y mediciones.json.
-Las medianas fueron 0,238; 0,261; 0,217; 0,191 y 0,314 ms para los casos 01 a
-05. Los máximos observados no son cotas para futuras llamadas. No se combinan
-los cinco casos en una media que represente una carga real de usuarios.
-
-Reproducción desde la raíz de la Memoria
+Ejecutar desde la raíz del repositorio
 1. python scripts/preparar_runtime_matching.py
-2. Leer la ruta codigo de preparacion_runtime.json como <runtime>.
-3. Elegir <salida_nueva>, una carpeta nueva para cada repeticion; conservar intactos los archivos de esta ejecucion de referencia.
-   node <runtime>/node_modules/tsx/dist/cli.mjs --tsconfig <runtime>/tsconfig.json scripts/medir_rendimiento_matching.mts --codigo <runtime> --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --referencia Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/resultados_matching.json --salida <salida_nueva>
-4. python scripts/resumir_rendimiento_matching.py --mediciones <salida_nueva>/mediciones.json --salida <salida_nueva>
+2. Leer la ruta codigo de Investigacion/rendimiento_matching_2026-12-11/preparacion_runtime.json y usarla como <runtime>.
+3. node <runtime>/node_modules/tsx/dist/cli.mjs --tsconfig <runtime>/tsconfig.json scripts/medir_rendimiento_matching.mts --codigo <runtime> --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --referencia Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/resultados_matching.json --salida resultados/tiempos_nuevos
+4. python scripts/resumir_rendimiento_matching.py --mediciones resultados/tiempos_nuevos/mediciones.json --salida resultados/tiempos_nuevos
 
-Archivos
-mediciones.json: protocolo, entorno, huellas y las 500 duraciones.
-mediciones.csv: duraciones por caso, ronda y posición.
-resumen.json y resumen.csv: estadísticas y límites.
-filas_tabla.txt: filas de la tabla LaTeX derivadas del resumen.
-preparacion_runtime.json: procedencia y ubicación de la copia temporal.
-instalacion.log: salida de instalación de dependencias, con resultado cero.
-El registro de verificación encadena datos y scripts para conservar esta ejecución.
+Archivos de la ejecución guardada
+mediciones.json y mediciones.csv: 500 duraciones en milisegundos.
+resumen.json y resumen.csv: mediana, cuartiles y extremos por caso.
+preparacion_runtime.json: ubicación y fuentes del código utilizado.
+registro_verificacion.json: identificación de datos y scripts.

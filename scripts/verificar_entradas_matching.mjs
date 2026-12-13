@@ -1,5 +1,4 @@
-// Comprueba entradas reconstruidas contra funciones originales y reglas básicas.
-// No ejecuta el motor de matching, consultas de rutas ni SQL.
+// Comprueba las entradas de los casos de matching.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';

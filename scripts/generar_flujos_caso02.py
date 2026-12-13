@@ -1,15 +1,4 @@
-"""Cantidades del caso 02 por hub y predio, en PDF vectorial, SVG y PNG.
-
-Requiere Matplotlib.
-Desde la raíz de la Memoria:
-    python scripts/generar_flujos_caso02.py
-
-Lee los grafos del caso multiple-sites de la evaluación geométrica, verifica
-sus vínculos con entradas y propuestas y representa sus cantidades originales.
-No repite el matching ni los experimentos. Cada barra representa un hub y
-sus segmentos representan las cantidades aportadas por los predios.
-Título, número y fuente de la figura se mantienen en LaTeX.
-"""
+"""Grafica las cantidades por hub y predio del caso 02."""
 
 import hashlib
 import json

@@ -1,14 +1,4 @@
-"""Cobertura por producto en los cinco casos, en PDF vectorial, SVG y PNG.
-
-Requiere Matplotlib. Desde la raíz de la Memoria:
-    python scripts/generar_cobertura_demostracion.py
-
-Lee las cantidades conservadas en cobertura_por_producto.csv y las contrasta
-con la cobertura del reporte original del matching. No ejecuta el motor.
-Cada barra corresponde a un producto de una demanda independiente; los
-tres productos del caso 05 se representan en barras separadas.
-Título, numeración y fuente de la figura se mantienen en LaTeX.
-"""
+"""Grafica las cantidades asignadas y faltantes de los cinco casos."""
 
 import csv
 from decimal import Decimal

@@ -1,18 +1,4 @@
-"""Secuencia de cálculo manual y confirmación en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_secuencia_confirmacion_matching.py
-
-Resume las llamadas principales del commit 77e5fd0. La parte superior es una
-secuencia que agrupa consultas de ventana, versión y datos y usa respuestas
-discontinuas. La parte inferior muestra la decisión administrativa y la
-comprobación de PostgreSQL con salidas de rechazo, confirmación y recálculo.
-Se distinguen vigencia, disponibilidad de producto y espacio como controles
-lógicos de la confirmación, sin representar transacciones separadas.
-La creación conjunta de plan, asignaciones y reservas se indica en palabras;
-los detalles de bloqueo y reversión permanecen explicados en el texto.
-Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama de cálculo y confirmación de propuestas."""
 
 from pathlib import Path
 

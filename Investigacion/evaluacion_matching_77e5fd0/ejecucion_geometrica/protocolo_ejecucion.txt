@@ -1,70 +1,21 @@
-Evaluación geométrica del matching y puntos distintos de retiro
+Ejecución del matching y análisis de puntos de retiro
+
 Código: foodhubsApp, commit 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+Proveedor de distancia: haversine-v1.
+Entradas: Investigacion/evaluacion_matching_77e5fd0/entradas.json.
+Cada demanda se calcula por separado, sin confirmar reservas.
+<checkout> es la carpeta de la aplicación con sus dependencias instaladas.
+Ejecutar desde la raíz del repositorio.
 
-Modo y alcance
-Se ejecuta el servicio original calculateDemand con el proveedor original
-straightLineProvider, identificado como haversine-v1 y STRAIGHT_LINE. Se trata
-de una primera evaluación controlada con la aproximación en línea recta
-propuesta durante la colaboración. No se modifican la política o el código
-de la plataforma. Las solicitudes fetch quedan deshabilitadas en el proceso;
-no se consultan rutas viales, una aplicación o una base de datos.
+Nueva ejecución
+node <checkout>/node_modules/tsx/dist/cli.mjs --tsconfig <checkout>/tsconfig.json scripts/ejecutar_matching_geometrico.mts --codigo <checkout> --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --salida resultados/matching
 
-Las entradas son las de ../entradas.json y conservan la preparación inicial.
-Su protocolo interno indica el estado anterior a esta ejecución; el estado
-actual queda registrado separadamente en resultados_matching.json.
-Se utilizan el reloj y la ventana fijos y cada demanda se evalúa de manera
-independiente. No se confirman propuestas ni se consumen recursos entre casos.
+Volver a analizar la ejecución guardada
+python scripts/analizar_puntos_retiro.py --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --matching Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/resultados_matching.json --salida resultados/analisis
 
-Trazabilidad del código
-El ejecutor conserva las fuentes de los módulos importados y su versión Git.
-Compara sus contenidos permitiendo exclusivamente la diferencia CRLF/LF del
-checkout de Windows. Las copias de ejecución están en fuentes_runtime/ y las
-copias exactas de los objetos Git en fuentes_git/. El reporte registra las
-dos huellas por archivo y si difieren únicamente en finales de línea.
-
-Ejecución desde la raíz de la Memoria
-node <checkout>/node_modules/tsx/dist/cli.mjs --tsconfig <checkout>/tsconfig.json scripts/ejecutar_matching_geometrico.mts --codigo <checkout> --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --salida Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica
-
-Análisis
-python scripts/analizar_puntos_retiro.py --entradas Investigacion/evaluacion_matching_77e5fd0/entradas.json --matching Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/resultados_matching.json --salida Investigacion/evaluacion_matching_77e5fd0/ejecucion_geometrica/analisis
-
-El análisis usa la biblioteca estándar de Python. Conserva grafos dirigidos
-con aristas agregadas por producto y cantidades enteras en centésimas de kg.
-Comprueba correspondencia con demanda y ofertas; disponibilidad al ingreso;
-saldos y cupos recibidos por el motor; cobertura y faltantes; conservación por
-origen y producto; balance de los hubs e igualdad del flujo recibido por la
-bodega. Los puntos de retiro se cuentan en las aristas que llegan a esa bodega.
-
-Resultados por caso
-complete: 200 kg de ciruela; un predio y un hub; diferencia de puntos 0.
-multiple-sites: 1.000 kg de naranja; tres predios y dos hubs; diferencia 1.
-partial: 450 de 800 kg de cereza; un predio y un hub; diferencia 0.
-no-supply: sin asignación de tomate; comparación de puntos no aplicable.
-mixed: 300 kg naranja + 250 kg ciruela + 100 kg cereza; tres predios y dos hubs; diferencia 1.
-No se agregan estos casos como atención simultánea de toda la red.
-
-Repetición y hallazgo
-Los cinco casos se repiten con la misma entrada y producen planes idénticos.
-Al invertir filas de ofertas y hubs, las asignaciones y coberturas permanecen
-idénticas, pero cambia el orden de las ofertas excluidas de la explicación.
-El ejecutor conserva ambas salidas y comprueba que ordenar esas exclusiones
-por identificador y motivo elimina todas las diferencias. No se normaliza ni
-altera el plan original guardado; la normalización se usa solo para analizar
-la diferencia. Las discrepancias de orden se conservan en archivos separados.
-
-Límites
-Los puntos no son viajes, visitas repetidas o kilómetros. Los escenarios
-mantienen los mismos orígenes seleccionados por el matching y sus cantidades;
-no representan toda la oferta alternativa que podría existir sin hubs.
-La geometría no valida rutas o accesos. Los cupos fueron reconstruidos según
-las reglas de intervalos leídas; no se ejecutó SQL ni se probó concurrencia.
-No se midió rendimiento ni se obtuvo evidencia de adopción o beneficios reales.
-
-Verificación posterior de base de datos
-La fase SQL posterior se conserva en Investigacion/integracion_sql_77e5fd0/.
-Sus pruebas de almacenamiento y confirmación no forman parte de esta ejecución
-geométrica. Se contrastaron después los diez cupos iniciales para una ventana
-SQL futura con la misma condición relevante de los lotes: reserva inicial
-terminada y recepción sin despacho. Los valores coincidieron. El detalle,
-los instantes SQL efectivos y la separación de los relojes están documentados
-en el protocolo y en contraste_cupos.json de esa fase.
+Archivos de referencia
+resultados_matching.json: propuestas y repeticiones de los cinco casos.
+analisis/cobertura_por_producto.csv: cantidades asignadas y faltantes.
+analisis/puntos_retiro.csv: predios y hubs utilizados por demanda.
+analisis/grafos_y_verificacion.json: flujos y comprobaciones de cantidades.
+discrepancia_permutacion_*.json: diferencias en el orden de los descartes.

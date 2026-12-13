@@ -1,4 +1,4 @@
-/** Ejecuta el servicio original con el proveedor geométrico original, sin servicios externos. */
+// Ejecuta el matching con distancias de Haversine.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { resolve, dirname, relative, extname } from 'node:path';
 import { pathToFileURL } from 'node:url';

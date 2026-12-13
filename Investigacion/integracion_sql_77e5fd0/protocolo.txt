@@ -1,92 +1,25 @@
-Pruebas SQL de foodhubsApp en un clúster temporal exclusivo
-Código evaluado: 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+Pruebas SQL y concurrencia
 
-Estado
-La ejecución de referencia está señalada en ultima_ejecucion.json; su registro
-y salidas originales permanecen en ejecuciones/<run_id>/. El resumen global
-está en resumen_verificacion.json. Pasaron ocho archivos SQL originales y dos
-comprobaciones concurrentes. Se contrastaron además los diez cupos iniciales
-con la reconstrucción usada en la evaluación geométrica. Los servidores de
-pruebas quedaron detenidos; las carpetas de datos se conservan en TEMP.
+Entorno: Windows, PostgreSQL 17.12 y PostGIS 3.7.0.
+Código: foodhubsApp, commit 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+El ejecutor busca el checkout de la aplicación en %TEMP%\memoria-foodhubsApp-2026-12-03.
+Las migraciones y pruebas están en fuentes_codigo/.
+Ejecutar desde la raíz, sobre una copia del repositorio.
 
-Herramientas y fuentes
-PostgreSQL 17.12, paquetes ZIP de EDB enlazados desde el proyecto PostgreSQL:
-https://www.postgresql.org/download/windows/
-https://www.enterprisedb.com/download-postgresql-binaries
-https://get.enterprisedb.com/postgresql/postgresql-17.12-4-windows-x64-binaries.zip
-PostGIS 3.7.0 para PostgreSQL 17, distribución Windows de OSGeo:
-https://postgis.net/documentation/getting_started/install_windows/released_versions/
-https://download-cache.osgeo.org/postgis/windows/pg17/postgis-bundle-pg17-3.7.0x64.zip
-Se verificaron el SHA-256 publicado de PostgreSQL y el MD5 publicado de
-PostGIS. Se conserva también el SHA-256 de ambos archivos para trazabilidad.
-Los ZIP grandes y las herramientas están fuera del repositorio de la Memoria.
-No se modificaron PATH global, servicios de Windows o bases existentes.
+Comandos
+python scripts/preparar_postgresql_portable.py
+python scripts/extraer_postgresql_portable.py
+python scripts/ejecutar_integracion_sql.py
 
-Las migraciones, semillas y pruebas del proyecto están en fuentes_codigo/,
-con huellas en fuentes_codigo.json. Las funciones auth.uid, auth.role,
-auth.email y auth.jwt proceden de las migraciones públicas de Supabase Auth:
-https://raw.githubusercontent.com/supabase/auth/master/migrations/20220224000811_update_auth_functions.up.sql
-https://raw.githubusercontent.com/supabase/auth/master/migrations/20220531120530_add_auth_jwt_function.up.sql
-La tabla de usuarios parte de la definición pública de schema-17.sql de
-supabase/postgres y se amplía con las columnas exigidas por los datos de prueba.
-Las tablas y funciones auth son soporte de fixtures: no se ejecuta GoTrue,
-se valida una firma JWT ni se atienden solicitudes PostgREST.
+Se crea un servidor local temporal y se detiene al terminar. Las identidades
+de prueba se fijan desde SQL. Se aplican 18 migraciones y tres cargas iniciales.
 
-Preparación y reproducción desde la raíz de la Memoria
-1. python scripts/preparar_postgresql_portable.py
-2. python scripts/extraer_postgresql_portable.py
-3. python scripts/ejecutar_integracion_sql.py
-El primer comando descarga paquetes en una carpeta temporal nueva y conserva
-el manifiesto. Para reutilizar las herramientas ya preparadas bastan los
-datos de entorno.json y el tercer comando. Las fuentes públicas y del commit
-deben estar conservadas antes de ejecutar el tercero; fuentes_codigo.json
-documenta los originales requeridos. No se debe sustituir ese commit por una
-versión posterior sin documentar y repetir la evaluación.
+Resultados
+ultima_ejecucion.json: ejecución de referencia.
+resumen_verificacion.json: resumen de ocho archivos SQL y dos casos concurrentes.
+ejecuciones/<run_id>/: registros y salidas de cada ejecución, incluidos los intentos iniciales.
+ejecuciones/<run_id>/contraste_cupos.json: comprobación de los diez cupos.
+entorno.json: herramientas y rutas del entorno utilizado.
 
-La extracción mantiene las bibliotecas libcrypto, libssl y libcurl de la
-distribución PostgreSQL en los nombres compartidos con el bundle PostGIS.
-Esta selección resuelve las dependencias observadas de pgcrypto y PostGIS
-en estos ZIP concretos. Se conserva en entorno.json y en el script de
-extracción; no equivale a recomendar la misma combinación para otras versiones.
-
-Aislamiento y aplicación
-Cada ejecución crea un directorio de datos nuevo, un puerto local libre y
-un marcador de propiedad. No utiliza un contenedor o servidor preexistente.
-Se aplican las 18 migraciones originales en orden, cada una en una transacción,
-y las tres semillas declaradas en supabase/config.toml. El ejecutor comprueba
-el marcador antes de detener el servidor y conserva los archivos de registro.
-Los roles de prueba son anon, authenticated y service_role; las identidades
-se proporcionan explícitamente en los parámetros de cada sesión SQL.
-
-La única adaptación del ejecutor original test-hub-storage.mjs es cambiar
-docker exec por psql dirigido al clúster propio. Sus ocho archivos SQL y
-test-matching-concurrency.mjs se conservan byte por byte. Los casos usan el
-reloj real de la base y fechas relativas; no el reloj fijo del estudio geométrico.
-
-Resultados y alcance
-Los ocho grupos comprueban bodegas y creación de demandas, predios y vínculos,
-automatización, días de almacenamiento, directorio territorial, ciclo de
-almacenamiento, confirmación de matching y transacciones administrativas.
-No se suman como ocho pruebas unitarias ni se deduce una cobertura de código.
-Las dos comprobaciones concurrentes usan conexiones independientes:
-- Oferta de 1.000 kg, dos propuestas de 700 kg, hub con cupo suficiente:
-  una confirmación aceptada y 700 kg asignados; la otra se rechaza por stock.
-- Hub de 1.000 kg, dos reservas de 700 kg: una reserva aceptada y 700 kg
-  persistidos; la otra se rechaza por capacidad.
-
-La consulta adicional de cupos usa una ventana desde ahora + 2 días hasta
-ahora + 3 días. La reserva inicial de 200 kg ya terminó y el lote recibido
-de 300 kg sigue sin despacho. Coinciden los diez cupos con la reconstrucción,
-incluidos 700 kg disponibles en Maipú. Se conserva la ventana efectiva en
-contraste_cupos.json. Esto contrasta la condición temporal relevante sin
-tratar los instantes de carga SQL y del estudio geométrico como idénticos.
-
-Los primeros intentos de preparación y sus fallos se conservan. Se corrigieron
-la captura de salida de pg_ctl en Windows, las DLL compartidas y la aplicación
-transaccional de migraciones. No se modificaron migraciones o aserciones del
-proyecto para obtener una ejecución aprobada. El intento inicial con handles
-heredados tiene un registro separado de detención manual de la instancia propia.
-
-La evidencia no acredita login, firma de tokens, API, navegador, despliegue,
-rendimiento bajo carga o seguridad integral. Los dos conflictos dirigidos no
-demuestran el comportamiento de todas las secuencias concurrentes posibles.
+Las dos comprobaciones concurrentes enfrentan solicitudes por el mismo saldo
+de oferta o por el mismo cupo de almacenamiento.

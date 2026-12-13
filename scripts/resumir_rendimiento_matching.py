@@ -1,4 +1,4 @@
-"""Resume tiempos observados sin descartar muestras ni inferir umbrales de servicio."""
+"""Calcula las estadísticas de las mediciones guardadas."""
 
 import argparse
 from collections import Counter

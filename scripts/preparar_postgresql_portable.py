@@ -1,4 +1,4 @@
-"""Descarga herramientas oficiales de PostgreSQL/PostGIS en una carpeta temporal nueva."""
+"""Descarga PostgreSQL y PostGIS para las pruebas locales."""
 
 import concurrent.futures
 from datetime import datetime, timezone

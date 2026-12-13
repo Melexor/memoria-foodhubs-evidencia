@@ -1,4 +1,4 @@
-"""Inventaría fuentes versionadas para evaluar el matching; no ejecuta la app ni SQL."""
+"""Reúne los datos y archivos del escenario de demostración."""
 
 import argparse
 import hashlib

@@ -1,15 +1,4 @@
-"""Relaciones principales del matching en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Ejecutar desde la raíz de la Memoria:
-    python scripts/generar_entidades_matching.py
-
-Basado en las migraciones SQL originales del commit 77e5fd0 archivadas en
-Investigacion/integracion_sql_77e5fd0/fuentes_codigo/supabase/migrations/.
-Cada flecha representa una clave foránea y apunta al registro referenciado.
-Se muestran entidades y atributos seleccionados, no el esquema completo.
-En particular, matching_plans no tiene una clave foránea hacia demands.
-Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama de entidades del matching."""
 
 from pathlib import Path
 import math

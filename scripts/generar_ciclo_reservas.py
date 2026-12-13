@@ -1,13 +1,4 @@
-"""Estados de almacenamiento en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Desde la raíz de la Memoria:
-    python scripts/generar_ciclo_reservas.py
-
-Fuentes: transition_hub_storage y matching_snapshot del commit 77e5fd0.
-Las flechas indican cambios registrados; los textos resumen efectos sobre
-los compromisos del matching. No incluye rechazo de propuestas ni nuevos
-eventos de transporte. Título, número y fuente se mantienen en LaTeX.
-"""
+"""Genera el diagrama del ciclo de reservas."""
 
 from pathlib import Path
 import math

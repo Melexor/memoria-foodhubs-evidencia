@@ -1,4 +1,4 @@
-"""Extrae herramientas verificadas y conserva las DLL base de PostgreSQL necesarias."""
+"""Extrae PostgreSQL y PostGIS para las pruebas locales."""
 
 import hashlib
 import json

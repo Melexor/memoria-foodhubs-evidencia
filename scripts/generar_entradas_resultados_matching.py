@@ -1,13 +1,4 @@
-"""Esquema de entradas y resultados del matching en PDF vectorial, SVG y PNG.
-
-Requiere PyMuPDF. Ejecutar desde la raíz de la Memoria:
-    python scripts/generar_entradas_resultados_matching.py
-
-Síntesis de main.tex, sección Entradas y resultados del sistema, contrastada
-con MatchingSnapshot, MatchingWindow, MatchingPlan y calculateDemand del
-commit 77e5fd0. Las flechas representan información, no transporte físico.
-El título, la numeración y la fuente se mantienen fuera del gráfico, en LaTeX.
-"""
+"""Genera el esquema de entradas y resultados del matching."""
 
 from pathlib import Path
 
