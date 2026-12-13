@@ -1666,8 +1666,8 @@
     },
     {
       "ruta": "README.md",
-      "bytes": 6883,
-      "sha256": "41c24da50c46d8782796f10b345fa89d77bad4744c64a265746bd878ac88f162"
+      "bytes": 1761,
+      "sha256": "c4bcd3db2be5d8b957bb0f85b46c6f7c17101116363ecf3466758511dd3212ac"
     },
     {
       "ruta": "requirements-diagramas.txt",
