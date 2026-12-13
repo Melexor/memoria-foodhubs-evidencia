@@ -1,0 +1,12 @@
+[
+  { "databaseId": "60000000-0000-0000-0000-000000000001", "id": "hub-santiago-centro", "name": "Hub Maipú", "commune": "Maipú", "reference": "Nodo demo · sector sur de Maipú", "source": "SYNTHETIC", "latitude": -33.525, "longitude": -70.795 },
+  { "databaseId": "60000000-0000-0000-0000-000000000002", "id": "hub-estacion-central", "name": "Hub Talagante", "commune": "Talagante", "reference": "Nodo demo · corredor poniente", "source": "SYNTHETIC", "latitude": -33.665, "longitude": -70.925 },
+  { "databaseId": "60000000-0000-0000-0000-000000000003", "id": "hub-quinta-normal", "name": "Hub Curacaví", "commune": "Curacaví", "reference": "Nodo demo · corredor norponiente", "source": "SYNTHETIC", "latitude": -33.405, "longitude": -71.125 },
+  { "databaseId": "60000000-0000-0000-0000-000000000004", "id": "hub-independencia", "name": "Hub Lampa", "commune": "Lampa", "reference": "Nodo demo · sector norte de Lampa", "source": "SYNTHETIC", "latitude": -33.285, "longitude": -70.885 },
+  { "databaseId": "60000000-0000-0000-0000-000000000005", "id": "hub-recoleta", "name": "Hub Colina", "commune": "Colina", "reference": "Nodo demo · corredor norte", "source": "SYNTHETIC", "latitude": -33.19, "longitude": -70.675 },
+  { "databaseId": "60000000-0000-0000-0000-000000000006", "id": "hub-providencia", "name": "Hub Lo Barnechea", "commune": "Lo Barnechea", "reference": "Nodo demo · corredor nororiente", "source": "SYNTHETIC", "latitude": -33.35, "longitude": -70.51 },
+  { "databaseId": "60000000-0000-0000-0000-000000000007", "id": "hub-nunoa", "name": "Hub Peñalolén", "commune": "Peñalolén", "reference": "Nodo demo · sector suroriente", "source": "SYNTHETIC", "latitude": -33.49, "longitude": -70.525 },
+  { "databaseId": "60000000-0000-0000-0000-000000000008", "id": "hub-macul", "name": "Hub Puente Alto", "commune": "Puente Alto", "reference": "Nodo demo · corredor suroriente", "source": "SYNTHETIC", "latitude": -33.605, "longitude": -70.575 },
+  { "databaseId": "60000000-0000-0000-0000-000000000009", "id": "hub-san-miguel", "name": "Hub Buin", "commune": "Buin", "reference": "Nodo demo · corredor sur", "source": "SYNTHETIC", "latitude": -33.735, "longitude": -70.745 },
+  { "databaseId": "60000000-0000-0000-0000-000000000010", "id": "hub-san-joaquin", "name": "Hub Pirque", "commune": "Pirque", "reference": "Nodo demo · acceso a Pirque", "source": "SYNTHETIC", "latitude": -33.655, "longitude": -70.55 }
+]

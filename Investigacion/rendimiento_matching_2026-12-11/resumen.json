@@ -1,0 +1,78 @@
+{
+  "mediciones_sha256": "ad0abba76e4c1ab8749dbf4746e05f3768d6aabce677825dfc73c646987fa842",
+  "python": "3.14.5",
+  "observaciones": 500,
+  "descartadas": 0,
+  "previas_por_caso_excluidas_del_resumen": 10,
+  "estimador_cuartiles": "Interpolación lineal en (n-1)*p con índices desde cero",
+  "redondeo_tabla": "Tres decimales de milisegundo; se conservan datos sin ese redondeo",
+  "carga_de_otros_procesos_controlada": false,
+  "casos": [
+    {
+      "caso": "complete",
+      "numero_caso": "01",
+      "muestras": 100,
+      "items": 1,
+      "candidatos": 20,
+      "mediana_ms": 0.23769999999990432,
+      "q1_ms": 0.2256999999999607,
+      "q3_ms": 0.27170000000006667,
+      "minimo_ms": 0.2154000000000451,
+      "maximo_ms": 1.1816000000001168
+    },
+    {
+      "caso": "multiple-sites",
+      "numero_caso": "02",
+      "muestras": 100,
+      "items": 1,
+      "candidatos": 30,
+      "mediana_ms": 0.26064999999994143,
+      "q1_ms": 0.24874999999991587,
+      "q3_ms": 0.320425000000057,
+      "minimo_ms": 0.23729999999977736,
+      "maximo_ms": 1.0745999999999185
+    },
+    {
+      "caso": "partial",
+      "numero_caso": "03",
+      "muestras": 100,
+      "items": 1,
+      "candidatos": 10,
+      "mediana_ms": 0.21680000000014843,
+      "q1_ms": 0.20939999999990278,
+      "q3_ms": 0.24307499999991933,
+      "minimo_ms": 0.20100000000002183,
+      "maximo_ms": 0.4886999999998807
+    },
+    {
+      "caso": "no-supply",
+      "numero_caso": "04",
+      "muestras": 100,
+      "items": 1,
+      "candidatos": 0,
+      "mediana_ms": 0.19109999999989213,
+      "q1_ms": 0.185450000000003,
+      "q3_ms": 0.20462500000007822,
+      "minimo_ms": 0.1775000000000091,
+      "maximo_ms": 0.44810000000006767
+    },
+    {
+      "caso": "mixed",
+      "numero_caso": "05",
+      "muestras": 100,
+      "items": 3,
+      "candidatos": 60,
+      "mediana_ms": 0.3141999999999143,
+      "q1_ms": 0.29742500000003247,
+      "q3_ms": 0.3688499999998953,
+      "minimo_ms": 0.2826000000000022,
+      "maximo_ms": 1.4682999999999993
+    }
+  ],
+  "limites": [
+    "Casos pequeños preexistentes; no es un estudio de escalabilidad",
+    "Sin SQL o red; no mide respuesta de la aplicación",
+    "Máximos observados; no son cotas de ejecuciones futuras",
+    "Sin umbrales de aceptación o inferencia de cumplimiento de un SLA"
+  ]
+}

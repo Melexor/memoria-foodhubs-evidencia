@@ -1,0 +1,8 @@
+caso,producto,solicitado_kg,asignado_kg,faltante_kg,cobertura_porcentaje
+complete,Ciruela,200.0,200.0,0.0,100.0
+multiple-sites,Naranja,1000.0,1000.0,0.0,100.0
+partial,Cereza,800.0,450.0,350.0,56.25
+no-supply,Tomate,300.0,0.0,300.0,0.0
+mixed,Naranja,300.0,300.0,0.0,100.0
+mixed,Ciruela,250.0,250.0,0.0,100.0
+mixed,Cereza,100.0,100.0,0.0,100.0

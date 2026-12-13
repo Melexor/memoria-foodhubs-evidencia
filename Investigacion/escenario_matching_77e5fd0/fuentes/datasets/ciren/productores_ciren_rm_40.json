@@ -1,0 +1,722 @@
+[
+  {
+    "objectid": 816,
+    "gid": 956,
+    "mslink": 3598,
+    "comuna": "MELIPILLA",
+    "rol_predio": "2026-527",
+    "especies": [
+      "NARANJO"
+    ],
+    "lat": -33.561373,
+    "lon": -71.137152,
+    "codigo_comuna": "13501",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 925,
+    "gid": 954,
+    "mslink": 3592,
+    "comuna": "MELIPILLA",
+    "rol_predio": "2026-529",
+    "especies": [
+      "NARANJO"
+    ],
+    "lat": -33.562695,
+    "lon": -71.137166,
+    "codigo_comuna": "13501",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 940,
+    "gid": 955,
+    "mslink": 3591,
+    "comuna": "MELIPILLA",
+    "rol_predio": "2026-529",
+    "especies": [
+      "NARANJO"
+    ],
+    "lat": -33.564131,
+    "lon": -71.137093,
+    "codigo_comuna": "13501",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 674,
+    "gid": 673,
+    "mslink": 3361,
+    "comuna": "PAINE",
+    "rol_predio": "125-120",
+    "especies": [
+      "CIRUELO EUROPEO"
+    ],
+    "lat": -33.800398,
+    "lon": -70.703544,
+    "codigo_comuna": "13404",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 675,
+    "gid": 691,
+    "mslink": 3343,
+    "comuna": "PAINE",
+    "rol_predio": "125-114",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.798496,
+    "lon": -70.696601,
+    "codigo_comuna": "13404",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 676,
+    "gid": 674,
+    "mslink": 3360,
+    "comuna": "PAINE",
+    "rol_predio": "125-120",
+    "especies": [
+      "CIRUELO EUROPEO"
+    ],
+    "lat": -33.801418,
+    "lon": -70.703233,
+    "codigo_comuna": "13404",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 631,
+    "gid": 641,
+    "mslink": 3393,
+    "comuna": "BUIN",
+    "rol_predio": "389-286",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.780989,
+    "lon": -70.799141,
+    "codigo_comuna": "13402",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 642,
+    "gid": 640,
+    "mslink": 3394,
+    "comuna": "BUIN",
+    "rol_predio": "665-58",
+    "especies": [
+      "NECTARINO"
+    ],
+    "lat": -33.762861,
+    "lon": -70.792726,
+    "codigo_comuna": "13402",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 643,
+    "gid": 642,
+    "mslink": 3392,
+    "comuna": "BUIN",
+    "rol_predio": "664-148",
+    "especies": [
+      "VID DE MESA"
+    ],
+    "lat": -33.790336,
+    "lon": -70.794349,
+    "codigo_comuna": "13402",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 385,
+    "gid": 384,
+    "mslink": 3138,
+    "comuna": "ISLA DE MAIPO",
+    "rol_predio": "25-7",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.759369,
+    "lon": -70.901522,
+    "codigo_comuna": "13603",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 386,
+    "gid": 385,
+    "mslink": 3137,
+    "comuna": "ISLA DE MAIPO",
+    "rol_predio": "114-770",
+    "especies": [
+      "VID DE MESA"
+    ],
+    "lat": -33.720521,
+    "lon": -70.863143,
+    "codigo_comuna": "13603",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 387,
+    "gid": 386,
+    "mslink": 3136,
+    "comuna": "ISLA DE MAIPO",
+    "rol_predio": "114-770",
+    "especies": [
+      "VID DE MESA"
+    ],
+    "lat": -33.719167,
+    "lon": -70.861257,
+    "codigo_comuna": "13603",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 2178,
+    "gid": 2176,
+    "mslink": 4930,
+    "comuna": "MARIA PINTO",
+    "rol_predio": "5-31",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.472148,
+    "lon": -71.149798,
+    "codigo_comuna": "13504",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 2179,
+    "gid": 2177,
+    "mslink": 4929,
+    "comuna": "MARIA PINTO",
+    "rol_predio": "5-31",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.478555,
+    "lon": -71.153644,
+    "codigo_comuna": "13504",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 2180,
+    "gid": 2178,
+    "mslink": 4928,
+    "comuna": "MARIA PINTO",
+    "rol_predio": "5-31",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.477945,
+    "lon": -71.152426,
+    "codigo_comuna": "13504",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7037,
+    "gid": 8365,
+    "mslink": 11035,
+    "comuna": "SAN PEDRO",
+    "rol_predio": "19-4",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.968524,
+    "lon": -71.398604,
+    "codigo_comuna": "13505",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7055,
+    "gid": 8366,
+    "mslink": 11026,
+    "comuna": "SAN PEDRO",
+    "rol_predio": "19-4",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.971662,
+    "lon": -71.39836,
+    "codigo_comuna": "13505",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7197,
+    "gid": 9536,
+    "mslink": 10753,
+    "comuna": "SAN PEDRO",
+    "rol_predio": "28-950",
+    "especies": [
+      "PALTO"
+    ],
+    "lat": -33.931791,
+    "lon": -71.588837,
+    "codigo_comuna": "13505",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 442,
+    "gid": 440,
+    "mslink": 3082,
+    "comuna": "CALERA DE TANGO",
+    "rol_predio": "21-201",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.653528,
+    "lon": -70.847026,
+    "codigo_comuna": "13403",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 443,
+    "gid": 441,
+    "mslink": 3081,
+    "comuna": "CALERA DE TANGO",
+    "rol_predio": "62-1",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.617339,
+    "lon": -70.758585,
+    "codigo_comuna": "13403",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 2026,
+    "gid": 2055,
+    "mslink": 2499,
+    "comuna": "CALERA DE TANGO",
+    "rol_predio": "22-192",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.607192,
+    "lon": -70.767979,
+    "codigo_comuna": "13403",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 1,
+    "gid": 1,
+    "mslink": 449,
+    "comuna": "CURACAVI",
+    "rol_predio": "105-133",
+    "especies": [
+      "CIRUELO EUROPEO"
+    ],
+    "lat": -33.486744,
+    "lon": -71.041322,
+    "codigo_comuna": "13503",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 2,
+    "gid": 2,
+    "mslink": 448,
+    "comuna": "CURACAVI",
+    "rol_predio": "103-73",
+    "especies": [
+      "LIMONERO"
+    ],
+    "lat": -33.402803,
+    "lon": -71.068502,
+    "codigo_comuna": "13503",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 3,
+    "gid": 3,
+    "mslink": 447,
+    "comuna": "CURACAVI",
+    "rol_predio": "103-73",
+    "especies": [
+      "LIMONERO"
+    ],
+    "lat": -33.403526,
+    "lon": -71.066186,
+    "codigo_comuna": "13503",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 428,
+    "gid": 443,
+    "mslink": 3079,
+    "comuna": "SAN BERNARDO",
+    "rol_predio": "2592-82",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.678835,
+    "lon": -70.742048,
+    "codigo_comuna": "13401",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 444,
+    "gid": 442,
+    "mslink": 3080,
+    "comuna": "SAN BERNARDO",
+    "rol_predio": "2595-68",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.683575,
+    "lon": -70.770748,
+    "codigo_comuna": "13401",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 449,
+    "gid": 448,
+    "mslink": 3074,
+    "comuna": "SAN BERNARDO",
+    "rol_predio": "2585-21",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.623718,
+    "lon": -70.745958,
+    "codigo_comuna": "13401",
+    "codigo_provincia": "134",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 21,
+    "gid": 8001,
+    "mslink": 8319,
+    "comuna": "TALAGANTE",
+    "rol_predio": "505-52",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.690671,
+    "lon": -70.856215,
+    "codigo_comuna": "13601",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 5881,
+    "gid": 7140,
+    "mslink": 9702,
+    "comuna": "TALAGANTE",
+    "rol_predio": "505-14",
+    "especies": [
+      "DURAZNERO CONSUMO FRESCO"
+    ],
+    "lat": -33.679846,
+    "lon": -70.88782,
+    "codigo_comuna": "13601",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 6110,
+    "gid": 7159,
+    "mslink": 9683,
+    "comuna": "TALAGANTE",
+    "rol_predio": "507-15",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.662548,
+    "lon": -70.880063,
+    "codigo_comuna": "13601",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 69,
+    "gid": 82,
+    "mslink": 2886,
+    "comuna": "PIRQUE",
+    "rol_predio": "19-69",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.645387,
+    "lon": -70.546927,
+    "codigo_comuna": "13202",
+    "codigo_provincia": "132",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 76,
+    "gid": 74,
+    "mslink": 2882,
+    "comuna": "PIRQUE",
+    "rol_predio": "19-153",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.647463,
+    "lon": -70.545326,
+    "codigo_comuna": "13202",
+    "codigo_provincia": "132",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 79,
+    "gid": 84,
+    "mslink": 2885,
+    "comuna": "PIRQUE",
+    "rol_predio": "19-153",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.648666,
+    "lon": -70.547345,
+    "codigo_comuna": "13202",
+    "codigo_provincia": "132",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 180,
+    "gid": 306,
+    "mslink": 2704,
+    "comuna": "COLINA",
+    "rol_predio": "164-4",
+    "especies": [
+      "VID DE MESA"
+    ],
+    "lat": -33.209431,
+    "lon": -70.723131,
+    "codigo_comuna": "13301",
+    "codigo_provincia": "133",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 284,
+    "gid": 281,
+    "mslink": 2729,
+    "comuna": "COLINA",
+    "rol_predio": "SIN-ROL",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.025989,
+    "lon": -70.720352,
+    "codigo_comuna": "13301",
+    "codigo_provincia": "133",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 285,
+    "gid": 282,
+    "mslink": 2728,
+    "comuna": "COLINA",
+    "rol_predio": "SIN-ROL",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.021403,
+    "lon": -70.718831,
+    "codigo_comuna": "13301",
+    "codigo_provincia": "133",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7434,
+    "gid": 7459,
+    "mslink": 7839,
+    "comuna": "EL MONTE",
+    "rol_predio": "269-145",
+    "especies": [
+      "LIMONERO"
+    ],
+    "lat": -33.658622,
+    "lon": -71.052871,
+    "codigo_comuna": "13602",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7447,
+    "gid": 7460,
+    "mslink": 7846,
+    "comuna": "EL MONTE",
+    "rol_predio": "269-89",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -33.687155,
+    "lon": -71.065821,
+    "codigo_comuna": "13602",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 7456,
+    "gid": 7458,
+    "mslink": 7840,
+    "comuna": "EL MONTE",
+    "rol_predio": "269-160",
+    "especies": [
+      "NOGAL"
+    ],
+    "lat": -33.663969,
+    "lon": -71.051435,
+    "codigo_comuna": "13602",
+    "codigo_provincia": "136",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  },
+  {
+    "objectid": 6276,
+    "gid": 6272,
+    "mslink": 9026,
+    "comuna": "ALHUE",
+    "rol_predio": "212-1",
+    "especies": [
+      "CEREZO"
+    ],
+    "lat": -34.075999,
+    "lon": -71.255702,
+    "codigo_comuna": "13502",
+    "codigo_provincia": "135",
+    "codigo_region": "13",
+    "fuente": "CIREN - Catastro Frutícola RM 2025",
+    "tipo_ubicacion": "predio agrícola",
+    "metodo_ubicacion": "promedio de vértices del polígono; ubicación aproximada"
+  }
+]

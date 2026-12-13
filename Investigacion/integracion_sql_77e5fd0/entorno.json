@@ -1,0 +1,99 @@
+{
+  "directorio_temporal": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc",
+  "estado": "Herramientas extraídas; no inicia servidores",
+  "inicio_utc": "2026-12-11T02:34:24.899516+00:00",
+  "paquetes": [
+    {
+      "paquete": "postgresql",
+      "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-4-windows-x64-binaries.zip",
+      "archivo": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\postgresql-17.12-4-windows-x64-binaries.zip",
+      "bytes": 386261230,
+      "sha256": "a8cc32b7b87f849fe02f53a07a08f5f3fea1941bd607d347f1454e0502806a08",
+      "md5": "64ca58c2812aed4a3a03242fd335e732",
+      "checksum_url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-4-windows-x64-binaries.zip.sha256",
+      "checksum_publicado": "a8cc32b7b87f849fe02f53a07a08f5f3fea1941bd607d347f1454e0502806a08  postgresql-17.12-4-windows-x64-binaries.zip",
+      "checksum_coincide": true,
+      "primeras_entradas_zip": [
+        "pgsql/pgAdmin 4/",
+        "pgsql/StackBuilder/",
+        "pgsql/commandlinetools_3rd_party_licenses.txt",
+        "pgsql/pgAdmin_3rd_party_licenses.txt",
+        "pgsql/pgAdmin_license.txt",
+        "pgsql/server_license.txt",
+        "pgsql/StackBuilder_3rd_party_licenses.txt",
+        "pgsql/bin/clusterdb.exe",
+        "pgsql/bin/createdb.exe",
+        "pgsql/bin/createuser.exe",
+        "pgsql/bin/dropdb.exe",
+        "pgsql/bin/dropuser.exe",
+        "pgsql/bin/ecpg.exe",
+        "pgsql/bin/icudt67.dll",
+        "pgsql/bin/icuin67.dll",
+        "pgsql/bin/icuio67.dll",
+        "pgsql/bin/icutu67.dll",
+        "pgsql/bin/icuuc67.dll",
+        "pgsql/bin/initdb.exe",
+        "pgsql/bin/libcrypto-3-x64.dll"
+      ],
+      "entradas_zip": 22222
+    },
+    {
+      "paquete": "postgis",
+      "url": "https://download-cache.osgeo.org/postgis/windows/pg17/postgis-bundle-pg17-3.7.0x64.zip",
+      "archivo": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\postgis-bundle-pg17-3.7.0x64.zip",
+      "bytes": 83936374,
+      "sha256": "719f633cb69fc847edb8caed5bf2e90e6c2c5f41dad198272ab9e1f4aadaeb76",
+      "md5": "c5af0daa431ced18810fa8778814f73e",
+      "checksum_url": "https://download-cache.osgeo.org/postgis/windows/pg17/postgis-bundle-pg17-3.7.0x64.zip.md5",
+      "checksum_publicado": "c5af0daa431ced18810fa8778814f73e *postgis-bundle-pg17-3.7.0x64.zip",
+      "checksum_coincide": true,
+      "primeras_entradas_zip": [
+        "postgis-bundle-pg17-3.7.0x64/",
+        "postgis-bundle-pg17-3.7.0x64/bin/",
+        "postgis-bundle-pg17-3.7.0x64/bin/AUTHORS.md",
+        "postgis-bundle-pg17-3.7.0x64/bin/CODE_OF_CONDUCT.md",
+        "postgis-bundle-pg17-3.7.0x64/bin/CONTRIBUTING.md",
+        "postgis-bundle-pg17-3.7.0x64/bin/COPYING",
+        "postgis-bundle-pg17-3.7.0x64/bin/libarchive-13.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libb2-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libbz2-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libcharset-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libcrypto-3-x64.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libcurl.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libdeflate.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libexpat-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libfreexl-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libgcc_s_seh-1.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libgdal-39.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libgeos.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libgeos_c.dll",
+        "postgis-bundle-pg17-3.7.0x64/bin/libgmp-10.dll"
+      ],
+      "entradas_zip": 1060
+    }
+  ],
+  "postgres_bin": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\pgsql\\bin",
+  "archivos_extraidos": 2404,
+  "ajustes_bibliotecas": [
+    {
+      "archivo": "bin/libcrypto-3-x64.dll",
+      "origen": "PostgreSQL EDB",
+      "sha256": "ec479d0f7787e7bf2b2b8a65eabeec780391ae9c2519d454e793fb8216478715"
+    },
+    {
+      "archivo": "bin/libssl-3-x64.dll",
+      "origen": "PostgreSQL EDB",
+      "sha256": "55efa4a908594c115099d68562036421cc999b66a22c86ce6f5ae3ef294e7d0a"
+    },
+    {
+      "archivo": "bin/libcurl.dll",
+      "origen": "PostgreSQL EDB",
+      "sha256": "5c7f164b132771033bd4e508359cb5c9bd0cbafd66cd34eaf496e4b058a7c893"
+    }
+  ],
+  "bibliotecas_conservadas_desde_postgresql": [
+    "bin/libcrypto-3-x64.dll",
+    "bin/libcurl.dll",
+    "bin/libssl-3-x64.dll"
+  ]
+}

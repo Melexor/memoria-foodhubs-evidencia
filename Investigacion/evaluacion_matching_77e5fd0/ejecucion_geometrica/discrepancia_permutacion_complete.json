@@ -1,0 +1,653 @@
+{
+  "key": "complete",
+  "original": {
+    "policy": "distance-capacity-kg-v1",
+    "asOf": "2026-12-11T01:40:32.155000Z",
+    "window": {
+      "arrivalAt": "2026-12-13T12:00:00Z",
+      "departureAt": "2026-12-14T12:00:00Z"
+    },
+    "lines": [
+      {
+        "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+        "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+        "productName": "Ciruela",
+        "quantity": 200,
+        "unitPrice": 450,
+        "productCost": 90000,
+        "pickup": {
+          "id": "3ff980bc-6baf-4222-ac81-766eed167914",
+          "name": "Predio CIREN #674",
+          "commune": "PAINE",
+          "latitude": -33.800398,
+          "longitude": -70.703544,
+          "species": [
+            "CIRUELO EUROPEO"
+          ]
+        },
+        "delivery": {
+          "id": "26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+          "name": "HENDAYA S.A.C · PAE_RM_035",
+          "commune": "Pudahuel",
+          "address": "Puerto Madero 9710",
+          "latitude": -33.450499,
+          "longitude": -70.785756
+        },
+        "hub": {
+          "id": "60000000-0000-0000-0000-000000000009",
+          "name": "Hub Buin",
+          "commune": "Buin",
+          "latitude": -33.735,
+          "longitude": -70.745,
+          "availableKg": 2000
+        },
+        "journey": {
+          "legs": [
+            {
+              "distanceMeters": 8219.826871546215,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    -70.703544,
+                    -33.800398
+                  ],
+                  [
+                    -70.745,
+                    -33.735
+                  ]
+                ]
+              },
+              "mode": "STRAIGHT_LINE",
+              "providerId": "haversine-v1",
+              "durationSeconds": null
+            },
+            {
+              "distanceMeters": 31859.549246865157,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    -70.745,
+                    -33.735
+                  ],
+                  [
+                    -70.785756,
+                    -33.450499
+                  ]
+                ]
+              },
+              "mode": "STRAIGHT_LINE",
+              "providerId": "haversine-v1",
+              "durationSeconds": null
+            }
+          ],
+          "distanceMeters": 40079.37611841137
+        },
+        "skippedHubs": []
+      }
+    ],
+    "coverage": [
+      {
+        "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "productName": "Ciruela",
+        "unit": "kg",
+        "requested": 200,
+        "proposed": 200,
+        "shortage": 0,
+        "status": "COVERED",
+        "diagnostics": [
+          "Hay tramos aproximados en línea recta porque no se obtuvo una ruta vial."
+        ]
+      }
+    ],
+    "productCost": 90000,
+    "explanation": [
+      {
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "productName": "Ciruela",
+        "requested": 200,
+        "excluded": [
+          {
+            "offerId": "dade5411-61ae-4b7c-a002-a7547450619b",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "ebf2de39-f977-405c-aafc-da11fedc4c9d",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "20a8f6dd-3e08-46f7-af14-1616c9964b95",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "72b09526-dbc0-4d64-a564-17cb8c75cdc4",
+            "reason": "Producto distinto"
+          }
+        ],
+        "candidates": [
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Buin",
+            "distanceMeters": 40079.37611841137,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 2000
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Maipú",
+            "distanceMeters": 40099.50773756114,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Buin",
+            "distanceMeters": 40193.15242212295,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 2000
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Maipú",
+            "distanceMeters": 40216.482402047346,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Puente Alto",
+            "distanceMeters": 50783.66313371992,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 900
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Puente Alto",
+            "distanceMeters": 50869.4384206424,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 900
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Talagante",
+            "distanceMeters": 52535.33658964503,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 500
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Talagante",
+            "distanceMeters": 52625.69942939504,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 500
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Pirque",
+            "distanceMeters": 53051.53343863132,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1000
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Pirque",
+            "distanceMeters": 53117.93195649354,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1000
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Peñalolén",
+            "distanceMeters": 62850.00787375428,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1500
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Peñalolén",
+            "distanceMeters": 62939.90103598815,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1500
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Lampa",
+            "distanceMeters": 80307.6653475694,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1200
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Lampa",
+            "distanceMeters": 80424.58311890315,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1200
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Lo Barnechea",
+            "distanceMeters": 81126.55112067096,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Lo Barnechea",
+            "distanceMeters": 81223.6255215144,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Curacaví",
+            "distanceMeters": 90678.79416868463,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 800
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Curacaví",
+            "distanceMeters": 90782.60405692767,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 800
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Colina",
+            "distanceMeters": 98664.8128711992,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 600
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Colina",
+            "distanceMeters": 98777.02948203197,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 600
+          }
+        ],
+        "decisions": [
+          {
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Buin",
+            "quantity": 200,
+            "pendingBefore": 200,
+            "pendingAfter": 0,
+            "offerAfter": 150,
+            "hubAfter": 1800,
+            "reason": "Primer candidato ordenado por recorrido, precio, fin de disponibilidad e identificadores con cupo para el lote."
+          }
+        ]
+      }
+    ]
+  },
+  "permuted": {
+    "policy": "distance-capacity-kg-v1",
+    "asOf": "2026-12-11T01:40:32.155000Z",
+    "window": {
+      "arrivalAt": "2026-12-13T12:00:00Z",
+      "departureAt": "2026-12-14T12:00:00Z"
+    },
+    "lines": [
+      {
+        "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+        "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+        "productName": "Ciruela",
+        "quantity": 200,
+        "unitPrice": 450,
+        "productCost": 90000,
+        "pickup": {
+          "id": "3ff980bc-6baf-4222-ac81-766eed167914",
+          "name": "Predio CIREN #674",
+          "commune": "PAINE",
+          "latitude": -33.800398,
+          "longitude": -70.703544,
+          "species": [
+            "CIRUELO EUROPEO"
+          ]
+        },
+        "delivery": {
+          "id": "26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+          "name": "HENDAYA S.A.C · PAE_RM_035",
+          "commune": "Pudahuel",
+          "address": "Puerto Madero 9710",
+          "latitude": -33.450499,
+          "longitude": -70.785756
+        },
+        "hub": {
+          "id": "60000000-0000-0000-0000-000000000009",
+          "name": "Hub Buin",
+          "commune": "Buin",
+          "latitude": -33.735,
+          "longitude": -70.745,
+          "availableKg": 2000
+        },
+        "journey": {
+          "legs": [
+            {
+              "distanceMeters": 8219.826871546215,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    -70.703544,
+                    -33.800398
+                  ],
+                  [
+                    -70.745,
+                    -33.735
+                  ]
+                ]
+              },
+              "mode": "STRAIGHT_LINE",
+              "providerId": "haversine-v1",
+              "durationSeconds": null
+            },
+            {
+              "distanceMeters": 31859.549246865157,
+              "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                  [
+                    -70.745,
+                    -33.735
+                  ],
+                  [
+                    -70.785756,
+                    -33.450499
+                  ]
+                ]
+              },
+              "mode": "STRAIGHT_LINE",
+              "providerId": "haversine-v1",
+              "durationSeconds": null
+            }
+          ],
+          "distanceMeters": 40079.37611841137
+        },
+        "skippedHubs": []
+      }
+    ],
+    "coverage": [
+      {
+        "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "productName": "Ciruela",
+        "unit": "kg",
+        "requested": 200,
+        "proposed": 200,
+        "shortage": 0,
+        "status": "COVERED",
+        "diagnostics": [
+          "Hay tramos aproximados en línea recta porque no se obtuvo una ruta vial."
+        ]
+      }
+    ],
+    "productCost": 90000,
+    "explanation": [
+      {
+        "demandItemId": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+        "productName": "Ciruela",
+        "requested": 200,
+        "excluded": [
+          {
+            "offerId": "72b09526-dbc0-4d64-a564-17cb8c75cdc4",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "20a8f6dd-3e08-46f7-af14-1616c9964b95",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "ebf2de39-f977-405c-aafc-da11fedc4c9d",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "dade5411-61ae-4b7c-a002-a7547450619b",
+            "reason": "Producto distinto"
+          }
+        ],
+        "candidates": [
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Buin",
+            "distanceMeters": 40079.37611841137,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 2000
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Maipú",
+            "distanceMeters": 40099.50773756114,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Buin",
+            "distanceMeters": 40193.15242212295,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 2000
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Maipú",
+            "distanceMeters": 40216.482402047346,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Puente Alto",
+            "distanceMeters": 50783.66313371992,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 900
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Puente Alto",
+            "distanceMeters": 50869.4384206424,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 900
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Talagante",
+            "distanceMeters": 52535.33658964503,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 500
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Talagante",
+            "distanceMeters": 52625.69942939504,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 500
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Pirque",
+            "distanceMeters": 53051.53343863132,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1000
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Pirque",
+            "distanceMeters": 53117.93195649354,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1000
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Peñalolén",
+            "distanceMeters": 62850.00787375428,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1500
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Peñalolén",
+            "distanceMeters": 62939.90103598815,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1500
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Lampa",
+            "distanceMeters": 80307.6653475694,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 1200
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Lampa",
+            "distanceMeters": 80424.58311890315,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 1200
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Lo Barnechea",
+            "distanceMeters": 81126.55112067096,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Lo Barnechea",
+            "distanceMeters": 81223.6255215144,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 700
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Curacaví",
+            "distanceMeters": 90678.79416868463,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 800
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Curacaví",
+            "distanceMeters": 90782.60405692767,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 800
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Colina",
+            "distanceMeters": 98664.8128711992,
+            "price": 450,
+            "offerBalance": 350,
+            "hubBalance": 600
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "pickup": "Predio CIREN #676",
+            "hub": "Hub Colina",
+            "distanceMeters": 98777.02948203197,
+            "price": 630,
+            "offerBalance": 550,
+            "hubBalance": 600
+          }
+        ],
+        "decisions": [
+          {
+            "pickup": "Predio CIREN #674",
+            "hub": "Hub Buin",
+            "quantity": 200,
+            "pendingBefore": 200,
+            "pendingAfter": 0,
+            "offerAfter": 150,
+            "hubAfter": 1800,
+            "reason": "Primer candidato ordenado por recorrido, precio, fin de disponibilidad e identificadores con cupo para el lote."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,635 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "provider": "haversine-v1",
+  "window": {
+    "arrivalAt": "2026-12-13T12:00:00Z",
+    "departureAt": "2026-12-14T12:00:00Z"
+  },
+  "inputSha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "matchingReportSha256": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff",
+  "casos": [
+    {
+      "caso": "complete",
+      "sin_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "role": "P",
+            "siteId": "3ff980bc-6baf-4222-ac81-766eed167914",
+            "name": "Predio CIREN #674"
+          },
+          {
+            "id": "B:26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "role": "B",
+            "siteId": "26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "name": "HENDAYA S.A.C · PAE_RM_035"
+          }
+        ],
+        "edges": [
+          {
+            "source": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "target": "B:26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "products": [
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 20000,
+                "quantityKg": 200.0
+              }
+            ]
+          }
+        ]
+      },
+      "con_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "role": "P",
+            "siteId": "3ff980bc-6baf-4222-ac81-766eed167914",
+            "name": "Predio CIREN #674"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000009",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000009",
+            "name": "Hub Buin"
+          },
+          {
+            "id": "B:26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "role": "B",
+            "siteId": "26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "name": "HENDAYA S.A.C · PAE_RM_035"
+          }
+        ],
+        "edges": [
+          {
+            "source": "H:60000000-0000-0000-0000-000000000009",
+            "target": "B:26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+            "products": [
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 20000,
+                "quantityKg": 200.0
+              }
+            ]
+          },
+          {
+            "source": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "target": "H:60000000-0000-0000-0000-000000000009",
+            "products": [
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 20000,
+                "quantityKg": 200.0
+              }
+            ]
+          }
+        ]
+      },
+      "indicadores": {
+        "caso": "complete",
+        "bodega": "PAE_RM_035",
+        "asignado_kg": 200.0,
+        "predios_origen": 1,
+        "hubs_utilizados": 1,
+        "diferencia_puntos": 0,
+        "comparacion_aplicable": true,
+        "conservacion_por_producto": true,
+        "saldos_y_cupos_respetados": true,
+        "repeticion_misma_entrada_identica": true,
+        "asignaciones_identicas_al_permutar": true,
+        "plan_completo_identico_al_permutar": false,
+        "solo_orden_exclusiones_difiere": true
+      }
+    },
+    {
+      "caso": "multiple-sites",
+      "sin_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:58509723-ebac-463e-a262-e9ddc624dbae",
+            "role": "P",
+            "siteId": "58509723-ebac-463e-a262-e9ddc624dbae",
+            "name": "Predio CIREN #925"
+          },
+          {
+            "id": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "role": "P",
+            "siteId": "76b954e6-2c19-4b80-a809-067d82353ee8",
+            "name": "Predio CIREN #816"
+          },
+          {
+            "id": "P:86d2c581-21f0-4055-a017-d14a822377eb",
+            "role": "P",
+            "siteId": "86d2c581-21f0-4055-a017-d14a822377eb",
+            "name": "Predio CIREN #940"
+          },
+          {
+            "id": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "role": "B",
+            "siteId": "924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "name": "COMERCIAL PROGRESO · PAE_RM_020"
+          }
+        ],
+        "edges": [
+          {
+            "source": "P:58509723-ebac-463e-a262-e9ddc624dbae",
+            "target": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 25000,
+                "quantityKg": 250.0
+              }
+            ]
+          },
+          {
+            "source": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "target": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 65000,
+                "quantityKg": 650.0
+              }
+            ]
+          },
+          {
+            "source": "P:86d2c581-21f0-4055-a017-d14a822377eb",
+            "target": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 10000,
+                "quantityKg": 100.0
+              }
+            ]
+          }
+        ]
+      },
+      "con_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:58509723-ebac-463e-a262-e9ddc624dbae",
+            "role": "P",
+            "siteId": "58509723-ebac-463e-a262-e9ddc624dbae",
+            "name": "Predio CIREN #925"
+          },
+          {
+            "id": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "role": "P",
+            "siteId": "76b954e6-2c19-4b80-a809-067d82353ee8",
+            "name": "Predio CIREN #816"
+          },
+          {
+            "id": "P:86d2c581-21f0-4055-a017-d14a822377eb",
+            "role": "P",
+            "siteId": "86d2c581-21f0-4055-a017-d14a822377eb",
+            "name": "Predio CIREN #940"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000001",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000001",
+            "name": "Hub Maipú"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000003",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000003",
+            "name": "Hub Curacaví"
+          },
+          {
+            "id": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "role": "B",
+            "siteId": "924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "name": "COMERCIAL PROGRESO · PAE_RM_020"
+          }
+        ],
+        "edges": [
+          {
+            "source": "H:60000000-0000-0000-0000-000000000001",
+            "target": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 65000,
+                "quantityKg": 650.0
+              }
+            ]
+          },
+          {
+            "source": "H:60000000-0000-0000-0000-000000000003",
+            "target": "B:924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 35000,
+                "quantityKg": 350.0
+              }
+            ]
+          },
+          {
+            "source": "P:58509723-ebac-463e-a262-e9ddc624dbae",
+            "target": "H:60000000-0000-0000-0000-000000000003",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 25000,
+                "quantityKg": 250.0
+              }
+            ]
+          },
+          {
+            "source": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "target": "H:60000000-0000-0000-0000-000000000001",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 65000,
+                "quantityKg": 650.0
+              }
+            ]
+          },
+          {
+            "source": "P:86d2c581-21f0-4055-a017-d14a822377eb",
+            "target": "H:60000000-0000-0000-0000-000000000003",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 10000,
+                "quantityKg": 100.0
+              }
+            ]
+          }
+        ]
+      },
+      "indicadores": {
+        "caso": "multiple-sites",
+        "bodega": "PAE_RM_020",
+        "asignado_kg": 1000.0,
+        "predios_origen": 3,
+        "hubs_utilizados": 2,
+        "diferencia_puntos": 1,
+        "comparacion_aplicable": true,
+        "conservacion_por_producto": true,
+        "saldos_y_cupos_respetados": true,
+        "repeticion_misma_entrada_identica": true,
+        "asignaciones_identicas_al_permutar": true,
+        "plan_completo_identico_al_permutar": false,
+        "solo_orden_exclusiones_difiere": true
+      }
+    },
+    {
+      "caso": "partial",
+      "sin_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "role": "P",
+            "siteId": "ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "name": "Predio CIREN #675"
+          },
+          {
+            "id": "B:2912a842-7e75-5673-a87d-f56f991871c3",
+            "role": "B",
+            "siteId": "2912a842-7e75-5673-a87d-f56f991871c3",
+            "name": "ALIMAB · PAE_RM_006"
+          }
+        ],
+        "edges": [
+          {
+            "source": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "target": "B:2912a842-7e75-5673-a87d-f56f991871c3",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 45000,
+                "quantityKg": 450.0
+              }
+            ]
+          }
+        ]
+      },
+      "con_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "role": "P",
+            "siteId": "ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "name": "Predio CIREN #675"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000009",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000009",
+            "name": "Hub Buin"
+          },
+          {
+            "id": "B:2912a842-7e75-5673-a87d-f56f991871c3",
+            "role": "B",
+            "siteId": "2912a842-7e75-5673-a87d-f56f991871c3",
+            "name": "ALIMAB · PAE_RM_006"
+          }
+        ],
+        "edges": [
+          {
+            "source": "H:60000000-0000-0000-0000-000000000009",
+            "target": "B:2912a842-7e75-5673-a87d-f56f991871c3",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 45000,
+                "quantityKg": 450.0
+              }
+            ]
+          },
+          {
+            "source": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "target": "H:60000000-0000-0000-0000-000000000009",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 45000,
+                "quantityKg": 450.0
+              }
+            ]
+          }
+        ]
+      },
+      "indicadores": {
+        "caso": "partial",
+        "bodega": "PAE_RM_006",
+        "asignado_kg": 450.0,
+        "predios_origen": 1,
+        "hubs_utilizados": 1,
+        "diferencia_puntos": 0,
+        "comparacion_aplicable": true,
+        "conservacion_por_producto": true,
+        "saldos_y_cupos_respetados": true,
+        "repeticion_misma_entrada_identica": true,
+        "asignaciones_identicas_al_permutar": true,
+        "plan_completo_identico_al_permutar": false,
+        "solo_orden_exclusiones_difiere": true
+      }
+    },
+    {
+      "caso": "no-supply",
+      "sin_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [],
+        "edges": []
+      },
+      "con_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [],
+        "edges": []
+      },
+      "indicadores": {
+        "caso": "no-supply",
+        "bodega": "PAE_RM_061",
+        "asignado_kg": 0.0,
+        "predios_origen": 0,
+        "hubs_utilizados": 0,
+        "diferencia_puntos": null,
+        "comparacion_aplicable": false,
+        "conservacion_por_producto": true,
+        "saldos_y_cupos_respetados": true,
+        "repeticion_misma_entrada_identica": true,
+        "asignaciones_identicas_al_permutar": true,
+        "plan_completo_identico_al_permutar": false,
+        "solo_orden_exclusiones_difiere": true
+      }
+    },
+    {
+      "caso": "mixed",
+      "sin_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "role": "P",
+            "siteId": "3ff980bc-6baf-4222-ac81-766eed167914",
+            "name": "Predio CIREN #674"
+          },
+          {
+            "id": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "role": "P",
+            "siteId": "76b954e6-2c19-4b80-a809-067d82353ee8",
+            "name": "Predio CIREN #816"
+          },
+          {
+            "id": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "role": "P",
+            "siteId": "ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "name": "Predio CIREN #675"
+          },
+          {
+            "id": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "role": "B",
+            "siteId": "7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "name": "MARCHANT IBAÑEZ CIA LTDA · PAE_RM_043"
+          }
+        ],
+        "edges": [
+          {
+            "source": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "target": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "products": [
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 25000,
+                "quantityKg": 250.0
+              }
+            ]
+          },
+          {
+            "source": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "target": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 30000,
+                "quantityKg": 300.0
+              }
+            ]
+          },
+          {
+            "source": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "target": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 10000,
+                "quantityKg": 100.0
+              }
+            ]
+          }
+        ]
+      },
+      "con_hubs": {
+        "directed": true,
+        "weightUnit": "kg por producto",
+        "nodes": [
+          {
+            "id": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "role": "P",
+            "siteId": "3ff980bc-6baf-4222-ac81-766eed167914",
+            "name": "Predio CIREN #674"
+          },
+          {
+            "id": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "role": "P",
+            "siteId": "76b954e6-2c19-4b80-a809-067d82353ee8",
+            "name": "Predio CIREN #816"
+          },
+          {
+            "id": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "role": "P",
+            "siteId": "ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "name": "Predio CIREN #675"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000001",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000001",
+            "name": "Hub Maipú"
+          },
+          {
+            "id": "H:60000000-0000-0000-0000-000000000009",
+            "role": "H",
+            "siteId": "60000000-0000-0000-0000-000000000009",
+            "name": "Hub Buin"
+          },
+          {
+            "id": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "role": "B",
+            "siteId": "7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "name": "MARCHANT IBAÑEZ CIA LTDA · PAE_RM_043"
+          }
+        ],
+        "edges": [
+          {
+            "source": "H:60000000-0000-0000-0000-000000000001",
+            "target": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 30000,
+                "quantityKg": 300.0
+              }
+            ]
+          },
+          {
+            "source": "H:60000000-0000-0000-0000-000000000009",
+            "target": "B:7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 10000,
+                "quantityKg": 100.0
+              },
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 25000,
+                "quantityKg": 250.0
+              }
+            ]
+          },
+          {
+            "source": "P:3ff980bc-6baf-4222-ac81-766eed167914",
+            "target": "H:60000000-0000-0000-0000-000000000009",
+            "products": [
+              {
+                "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+                "productName": "Ciruela",
+                "quantityHundredthsKg": 25000,
+                "quantityKg": 250.0
+              }
+            ]
+          },
+          {
+            "source": "P:76b954e6-2c19-4b80-a809-067d82353ee8",
+            "target": "H:60000000-0000-0000-0000-000000000001",
+            "products": [
+              {
+                "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+                "productName": "Naranja",
+                "quantityHundredthsKg": 30000,
+                "quantityKg": 300.0
+              }
+            ]
+          },
+          {
+            "source": "P:ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+            "target": "H:60000000-0000-0000-0000-000000000009",
+            "products": [
+              {
+                "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+                "productName": "Cereza",
+                "quantityHundredthsKg": 10000,
+                "quantityKg": 100.0
+              }
+            ]
+          }
+        ]
+      },
+      "indicadores": {
+        "caso": "mixed",
+        "bodega": "PAE_RM_043",
+        "asignado_kg": 650.0,
+        "predios_origen": 3,
+        "hubs_utilizados": 2,
+        "diferencia_puntos": 1,
+        "comparacion_aplicable": true,
+        "conservacion_por_producto": true,
+        "saldos_y_cupos_respetados": true,
+        "repeticion_misma_entrada_identica": true,
+        "asignaciones_identicas_al_permutar": true,
+        "plan_completo_identico_al_permutar": false,
+        "solo_orden_exclusiones_difiere": true
+      }
+    }
+  ],
+  "limites": [
+    "Casos independientes: no se suman como atención simultánea",
+    "Comparación condicionada a las asignaciones seleccionadas",
+    "Puntos distintos de retiro: no equivale a visitas o viajes",
+    "Distancias geométricas: no se ejecutaron rutas viales",
+    "Cupos reconstruidos: no se ejecutó la confirmación SQL"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-11",
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "node": "v24.14.0",
+  "tsx": "4.20.6",
+  "inicio_utc": "2026-12-11T03:18:43.125Z",
+  "fin_utc": "2026-12-11T03:18:43.400Z",
+  "observaciones": 500,
+  "previas_por_caso": 10,
+  "muestras_por_caso": 100,
+  "entradas_sha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "referencia_sha256": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff",
+  "mediciones_sha256": "ad0abba76e4c1ab8749dbf4746e05f3768d6aabce677825dfc73c646987fa842",
+  "mediciones_csv_sha256": "cfebc16d1834c107a5219d7c63aefc6ed6a905a1d1741e6938bb6629e4ff7ae3",
+  "resumen_sha256": "30efeaaf40520da5dd03586ed6f9396e13bd4af2a8f78bdd9b1eea1e430b81b2",
+  "posiciones_por_caso": {
+    "complete": {
+      "1": 20,
+      "5": 20,
+      "4": 20,
+      "3": 20,
+      "2": 20
+    },
+    "multiple-sites": {
+      "2": 20,
+      "1": 20,
+      "5": 20,
+      "4": 20,
+      "3": 20
+    },
+    "partial": {
+      "3": 20,
+      "2": 20,
+      "1": 20,
+      "5": 20,
+      "4": 20
+    },
+    "no-supply": {
+      "4": 20,
+      "3": 20,
+      "2": 20,
+      "1": 20,
+      "5": 20
+    },
+    "mixed": {
+      "5": 20,
+      "4": 20,
+      "3": 20,
+      "2": 20,
+      "1": 20
+    }
+  },
+  "salidas_identicas_a_referencia": true,
+  "entradas_no_modificadas": true,
+  "observaciones_descartadas": 0,
+  "scripts": [
+    {
+      "archivo": "scripts\\preparar_runtime_matching.py",
+      "copia": "Investigacion\\rendimiento_matching_2026-12-11\\scripts_ejecucion\\preparar_runtime_matching.py",
+      "sha256": "1a832eac8df5c122844cb84924b2a36ac127655387807537f067856127d7301c"
+    },
+    {
+      "archivo": "scripts\\medir_rendimiento_matching.mts",
+      "copia": "Investigacion\\rendimiento_matching_2026-12-11\\scripts_ejecucion\\medir_rendimiento_matching.mts",
+      "sha256": "657f855ed0ea266f459b02dec083b1670077639ac886b3d8c360220277a26c16"
+    },
+    {
+      "archivo": "scripts\\resumir_rendimiento_matching.py",
+      "copia": "Investigacion\\rendimiento_matching_2026-12-11\\scripts_ejecucion\\resumir_rendimiento_matching.py",
+      "sha256": "bf2bb27a71dff2bc45be25e37c316b7901fb27dcea15d27d9227c2a300a772f3"
+    }
+  ]
+}

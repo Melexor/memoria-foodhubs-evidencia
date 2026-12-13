@@ -1,0 +1,527 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "asOf": "2026-12-11T01:40:32.155000Z",
+  "window": {
+    "arrivalAt": "2026-12-13T12:00:00Z",
+    "departureAt": "2026-12-14T12:00:00Z"
+  },
+  "snapshot": {
+    "offers": [
+      {
+        "id": "ccf22726-1431-4b48-a5b1-716882a717a5",
+        "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+        "productName": "Ciruela",
+        "unit": "kg",
+        "remainingQuantity": 350,
+        "price": 450,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "3ff980bc-6baf-4222-ac81-766eed167914",
+          "name": "Predio CIREN #674",
+          "commune": "PAINE",
+          "latitude": -33.800398,
+          "longitude": -70.703544,
+          "species": [
+            "CIRUELO EUROPEO"
+          ]
+        },
+        "synthetic": true
+      },
+      {
+        "id": "dade5411-61ae-4b7c-a002-a7547450619b",
+        "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+        "productName": "Cereza",
+        "unit": "kg",
+        "remainingQuantity": 450,
+        "price": 540,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "ec52cea9-d020-43f8-a3ab-c738f66ea8be",
+          "name": "Predio CIREN #675",
+          "commune": "PAINE",
+          "latitude": -33.798496,
+          "longitude": -70.696601,
+          "species": [
+            "CEREZO"
+          ]
+        },
+        "synthetic": true
+      },
+      {
+        "id": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+        "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+        "productName": "Ciruela",
+        "unit": "kg",
+        "remainingQuantity": 550,
+        "price": 630,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "3082d11c-b5a4-4464-a32c-999a2502f06a",
+          "name": "Predio CIREN #676",
+          "commune": "PAINE",
+          "latitude": -33.801418,
+          "longitude": -70.703233,
+          "species": [
+            "CIRUELO EUROPEO"
+          ]
+        },
+        "synthetic": true
+      },
+      {
+        "id": "ebf2de39-f977-405c-aafc-da11fedc4c9d",
+        "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+        "productName": "Naranja",
+        "unit": "kg",
+        "remainingQuantity": 650,
+        "price": 720,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "76b954e6-2c19-4b80-a809-067d82353ee8",
+          "name": "Predio CIREN #816",
+          "commune": "MELIPILLA",
+          "latitude": -33.561373,
+          "longitude": -71.137152,
+          "species": [
+            "NARANJO"
+          ]
+        },
+        "synthetic": true
+      },
+      {
+        "id": "20a8f6dd-3e08-46f7-af14-1616c9964b95",
+        "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+        "productName": "Naranja",
+        "unit": "kg",
+        "remainingQuantity": 250,
+        "price": 810,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "58509723-ebac-463e-a262-e9ddc624dbae",
+          "name": "Predio CIREN #925",
+          "commune": "MELIPILLA",
+          "latitude": -33.562695,
+          "longitude": -71.137166,
+          "species": [
+            "NARANJO"
+          ]
+        },
+        "synthetic": true
+      },
+      {
+        "id": "72b09526-dbc0-4d64-a564-17cb8c75cdc4",
+        "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+        "productName": "Naranja",
+        "unit": "kg",
+        "remainingQuantity": 350,
+        "price": 900,
+        "availableFrom": "2026-12-10",
+        "availableUntil": "2027-02-08",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "86d2c581-21f0-4055-a017-d14a822377eb",
+          "name": "Predio CIREN #940",
+          "commune": "MELIPILLA",
+          "latitude": -33.564131,
+          "longitude": -71.137093,
+          "species": [
+            "NARANJO"
+          ]
+        },
+        "synthetic": true
+      }
+    ],
+    "demands": [
+      {
+        "id": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+        "deliveryDate": "2026-12-14",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "26fe31d8-6d4b-5dca-9f93-9366b1335aad",
+          "name": "HENDAYA S.A.C · PAE_RM_035",
+          "commune": "Pudahuel",
+          "address": "Puerto Madero 9710",
+          "latitude": -33.450499,
+          "longitude": -70.785756
+        },
+        "synthetic": true,
+        "items": [
+          {
+            "id": "81c6d81e-3896-4a13-a29d-cc438af2af4c",
+            "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+            "productName": "Ciruela",
+            "unit": "kg",
+            "remainingQuantity": 200
+          }
+        ]
+      },
+      {
+        "id": "dfa4a629-c344-46a8-ae7e-67685720f81a",
+        "deliveryDate": "2026-12-14",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "924f3ca9-f0e5-509e-9520-9d973ff11dd0",
+          "name": "COMERCIAL PROGRESO · PAE_RM_020",
+          "commune": "Huechuraba",
+          "address": "José Joaquín Aguirre Luco #1479",
+          "latitude": -33.37304,
+          "longitude": -70.65594
+        },
+        "synthetic": true,
+        "items": [
+          {
+            "id": "611618d4-000f-4bbd-a620-039b8c737d40",
+            "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+            "productName": "Naranja",
+            "unit": "kg",
+            "remainingQuantity": 1000
+          }
+        ]
+      },
+      {
+        "id": "2ae54c2c-0ae3-4845-a21d-b0b5bdab55c1",
+        "deliveryDate": "2026-12-14",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "2912a842-7e75-5673-a87d-f56f991871c3",
+          "name": "ALIMAB · PAE_RM_006",
+          "commune": "San Bernardo",
+          "address": "Roberto Simpson claro 1651, bodega 3",
+          "latitude": -33.5446042,
+          "longitude": -70.7174391
+        },
+        "synthetic": true,
+        "items": [
+          {
+            "id": "ad26d890-c562-476b-aa9c-8fbf5d8a7bbf",
+            "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+            "productName": "Cereza",
+            "unit": "kg",
+            "remainingQuantity": 800
+          }
+        ]
+      },
+      {
+        "id": "f5f55d8e-7ff7-4cb4-a395-d198ca7a5d44",
+        "deliveryDate": "2026-12-14",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "f6a2ffe5-857f-5f70-be10-b10e0e2fd6ea",
+          "name": "SOSER · PAE_RM_061",
+          "commune": "Pudahuel",
+          "address": "San Pablos 9900 bodegas 2y3",
+          "latitude": -33.444179,
+          "longitude": -70.783486
+        },
+        "synthetic": true,
+        "items": [
+          {
+            "id": "379ee843-a25c-4d23-a524-6d0eee07a47a",
+            "productId": "10000000-0000-0000-0000-000000000002",
+            "productName": "Tomate",
+            "unit": "kg",
+            "remainingQuantity": 300
+          }
+        ]
+      },
+      {
+        "id": "6d42b9b0-d7f6-4b7c-a336-25ff60ed6e4c",
+        "deliveryDate": "2026-12-14",
+        "createdAt": "2026-12-11T01:40:32.155000Z",
+        "site": {
+          "id": "7f004ca9-2b23-52aa-947b-344ab6fd2c28",
+          "name": "MARCHANT IBAÑEZ CIA LTDA · PAE_RM_043",
+          "commune": "San Miguel",
+          "address": "Einstein 1074, Recoleta",
+          "latitude": -33.4036049,
+          "longitude": -70.6545321
+        },
+        "synthetic": true,
+        "items": [
+          {
+            "id": "4f002ee2-3654-43a8-a6f0-50fb72c87622",
+            "productId": "797bd252-f55a-4087-a7e2-d0e9cb1980e2",
+            "productName": "Naranja",
+            "unit": "kg",
+            "remainingQuantity": 300
+          },
+          {
+            "id": "eb698d0d-01c6-4750-a8c9-72f19b9ed877",
+            "productId": "e1e06e4e-c321-4229-a428-f693c6ba0e6b",
+            "productName": "Ciruela",
+            "unit": "kg",
+            "remainingQuantity": 250
+          },
+          {
+            "id": "4fcb64e1-6644-436d-ae0b-699266c01d06",
+            "productId": "cc84fa0f-34b8-4693-aecb-5138c171e619",
+            "productName": "Cereza",
+            "unit": "kg",
+            "remainingQuantity": 100
+          }
+        ]
+      }
+    ],
+    "hubs": [
+      {
+        "id": "60000000-0000-0000-0000-000000000001",
+        "name": "Hub Maipú",
+        "commune": "Maipú",
+        "latitude": -33.525,
+        "longitude": -70.795,
+        "availableKg": 700.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000002",
+        "name": "Hub Talagante",
+        "commune": "Talagante",
+        "latitude": -33.665,
+        "longitude": -70.925,
+        "availableKg": 500.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000003",
+        "name": "Hub Curacaví",
+        "commune": "Curacaví",
+        "latitude": -33.405,
+        "longitude": -71.125,
+        "availableKg": 800.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000004",
+        "name": "Hub Lampa",
+        "commune": "Lampa",
+        "latitude": -33.285,
+        "longitude": -70.885,
+        "availableKg": 1200.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000005",
+        "name": "Hub Colina",
+        "commune": "Colina",
+        "latitude": -33.19,
+        "longitude": -70.675,
+        "availableKg": 600.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000006",
+        "name": "Hub Lo Barnechea",
+        "commune": "Lo Barnechea",
+        "latitude": -33.35,
+        "longitude": -70.51,
+        "availableKg": 700.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000007",
+        "name": "Hub Peñalolén",
+        "commune": "Peñalolén",
+        "latitude": -33.49,
+        "longitude": -70.525,
+        "availableKg": 1500.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000008",
+        "name": "Hub Puente Alto",
+        "commune": "Puente Alto",
+        "latitude": -33.605,
+        "longitude": -70.575,
+        "availableKg": 900.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000009",
+        "name": "Hub Buin",
+        "commune": "Buin",
+        "latitude": -33.735,
+        "longitude": -70.745,
+        "availableKg": 2000.0
+      },
+      {
+        "id": "60000000-0000-0000-0000-000000000010",
+        "name": "Hub Pirque",
+        "commune": "Pirque",
+        "latitude": -33.655,
+        "longitude": -70.55,
+        "availableKg": 1000.0
+      }
+    ]
+  },
+  "cases": [
+    {
+      "key": "complete",
+      "name": "01 · Cobertura completa",
+      "warehouse": "PAE_RM_035",
+      "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+      "expected": [
+        {
+          "product": "Ciruela",
+          "proposed": 200,
+          "shortage": 0
+        }
+      ]
+    },
+    {
+      "key": "multiple-sites",
+      "name": "02 · Varios predios de origen",
+      "warehouse": "PAE_RM_020",
+      "demandId": "dfa4a629-c344-46a8-ae7e-67685720f81a",
+      "expected": [
+        {
+          "product": "Naranja",
+          "proposed": 1000,
+          "shortage": 0
+        }
+      ]
+    },
+    {
+      "key": "partial",
+      "name": "03 · Cobertura parcial",
+      "warehouse": "PAE_RM_006",
+      "demandId": "2ae54c2c-0ae3-4845-a21d-b0b5bdab55c1",
+      "expected": [
+        {
+          "product": "Cereza",
+          "proposed": 450,
+          "shortage": 350
+        }
+      ]
+    },
+    {
+      "key": "no-supply",
+      "name": "04 · Sin oferta disponible",
+      "warehouse": "PAE_RM_061",
+      "demandId": "f5f55d8e-7ff7-4cb4-a395-d198ca7a5d44",
+      "expected": [
+        {
+          "product": "Tomate",
+          "proposed": 0,
+          "shortage": 300
+        }
+      ]
+    },
+    {
+      "key": "mixed",
+      "name": "05 · Demanda con varios productos",
+      "warehouse": "PAE_RM_043",
+      "demandId": "6d42b9b0-d7f6-4b7c-a336-25ff60ed6e4c",
+      "expected": [
+        {
+          "product": "Naranja",
+          "proposed": 300,
+          "shortage": 0
+        },
+        {
+          "product": "Ciruela",
+          "proposed": 250,
+          "shortage": 0
+        },
+        {
+          "product": "Cereza",
+          "proposed": 100,
+          "shortage": 0
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "estado": "Entradas preparadas; matching y grafos no ejecutados",
+    "referencia_local": "2026-12-10T22:40:32.155000-03:00",
+    "ingreso_local": "2026-12-13T09:00:00-03:00",
+    "salida_local": "2026-12-14T09:00:00-03:00",
+    "fuente_instante": "Inicio de la reejecución unitaria conservada; fija el reloj de carga hipotética",
+    "ventana": "Configuración automática inicial: día anterior 09:00 a entrega 09:00",
+    "tratamiento": "Demandas independientes sobre una misma instantánea sin confirmar propuestas",
+    "limite": "Los resultados de casos independientes no representan cumplimiento simultáneo de todas las demandas",
+    "distancias": "Pendiente de decisión del autor; no se selecciona proveedor en esta preparación",
+    "almacenamiento": "Reconstrucción documental de intervalos; no verifica funciones SQL",
+    "capacidad": [
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000001",
+        "capacidad_nominal_kg": 1000.0,
+        "carga_maxima_reconstruida_kg": 300,
+        "disponible_kg": 700.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000002",
+        "capacidad_nominal_kg": 500.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 500.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000003",
+        "capacidad_nominal_kg": 800.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 800.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000004",
+        "capacidad_nominal_kg": 1200.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 1200.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000005",
+        "capacidad_nominal_kg": 600.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 600.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000006",
+        "capacidad_nominal_kg": 700.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 700.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000007",
+        "capacidad_nominal_kg": 1500.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 1500.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000008",
+        "capacidad_nominal_kg": 900.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 900.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000009",
+        "capacidad_nominal_kg": 2000.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 2000.0
+      },
+      {
+        "hub_id": "60000000-0000-0000-0000-000000000010",
+        "capacidad_nominal_kg": 1000.0,
+        "carga_maxima_reconstruida_kg": 0,
+        "disponible_kg": 1000.0
+      }
+    ],
+    "ofertas_excluidas": "Ofertas iniciales de Papa: producto ausente de las cinco demandas",
+    "fuentes_adicionales": [
+      {
+        "archivo": "supabase/seed.sql",
+        "sha256": "d273e9eef103cc953d600e9d664d898a1c3ab0ff3925d2fd90f2c9b7f20cfc65"
+      },
+      {
+        "archivo": "supabase/migrations/20261021000000_food_hub_storage.sql",
+        "sha256": "a6f7beec15150944a67598d05153243aa2578f05d96b16bc3e30b18f528b9792"
+      },
+      {
+        "archivo": "supabase/migrations/20261030000000_matching_automation.sql",
+        "sha256": "462f259c50e762d0b40be33afdf9be5217d5174b3fa6baaddbbf83175bbc0b16"
+      },
+      {
+        "archivo": "scripts/import_pae_warehouses.py",
+        "sha256": "b18f0ea3d8517be166300dac69f8de37ef951fe75e61e98df6754193a865ce41"
+      }
+    ]
+  }
+}

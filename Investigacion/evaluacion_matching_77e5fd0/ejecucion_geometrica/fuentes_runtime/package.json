@@ -1,0 +1,49 @@
+{
+  "name": "food-hubs-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:db": "node scripts/test-hub-storage.mjs",
+    "seed:matching": "node scripts/seed-matching.mjs",
+    "audit:producers": "node scripts/audit-producer-links.mjs",
+    "seed:pae-accounts": "node scripts/seed-pae-accounts.mjs",
+    "seed:demo-demands": "node scripts/seed-demo-demands.mjs",
+    "audit:pae": "node scripts/audit-pae-links.mjs",
+    "repair:foodhub": "node scripts/repair-foodhub-demo.mjs",
+    "matching:worker": "tsx scripts/matching-worker.ts",
+    "matching:once": "tsx scripts/matching-worker.ts --once",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.6.1",
+    "@supabase/supabase-js": "^2.49.4",
+    "clsx": "^2.1.1",
+    "leaflet": "^1.9.4",
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.1",
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/leaflet": "^1.9.22",
+    "@types/node": "^22.15.19",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "eslint": "^9.27.0",
+    "eslint-config-next": "^15.3.2",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.20.6",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}

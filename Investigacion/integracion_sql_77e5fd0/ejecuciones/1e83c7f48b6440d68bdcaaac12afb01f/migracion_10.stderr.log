@@ -1,0 +1,2 @@
+psql:C:/Users/Martin/Desktop/Repos/Memoria/Investigacion/integracion_sql_77e5fd0/fuentes_codigo/supabase/migrations/20261025000000_pae_warehouses.sql:3: WARNING:  there is already a transaction in progress
+WARNING:  there is no transaction in progress

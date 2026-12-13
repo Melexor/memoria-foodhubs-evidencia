@@ -1,0 +1,498 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "estado": "Preparación documental; no se ejecutaron matching ni grafos",
+  "fuentes": [
+    {
+      "archivo": "datasets/ciren/productores_ciren_rm_40.json",
+      "bytes": 19066,
+      "sha256": "6b6a8ef7896ed2e65bb05809dc69411f8200cadbf597cb4301d9d0f48d139533",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/ciren/productores_ciren_rm_40.json"
+    },
+    {
+      "archivo": "datasets/ciren/productores_ciren_rm_40.metadata.json",
+      "bytes": 1285,
+      "sha256": "41cbd2cb33a142c53dbea62b1b829ca3e1a0f3e6ed1072ffe21f4eb7e58ee67b",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/ciren/productores_ciren_rm_40.metadata.json"
+    },
+    {
+      "archivo": "datasets/concessionaires/concesionarias_rm.json",
+      "bytes": 24967,
+      "sha256": "53641b73a68084cb357be1829ef4b7b7e9e06213de08f5d071beb63f57f27dc4",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/concessionaires/concesionarias_rm.json"
+    },
+    {
+      "archivo": "datasets/concessionaires/pae_rm_source.json",
+      "bytes": 77029,
+      "sha256": "89ff5d79e81c4ac9e8c65408b68fd965427cd9978f5dd97ffad6fc560b90e9fb",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/concessionaires/pae_rm_source.json"
+    },
+    {
+      "archivo": "datasets/demo/dispersed-hubs.json",
+      "bytes": 2447,
+      "sha256": "c13cf4388710d1a1b9e5ddf7cb8c908befe4b96a01ce5380d82f12741fcc325a",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/demo/dispersed-hubs.json"
+    },
+    {
+      "archivo": "datasets/demo/matching-demands.json",
+      "bytes": 1452,
+      "sha256": "ad468ab1c0ac2f27998b5f55b9cc9220af4b6475a73926822c677e94ead652a4",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/datasets/demo/matching-demands.json"
+    },
+    {
+      "archivo": "supabase/seeds/food-hubs.sql",
+      "bytes": 2975,
+      "sha256": "45224652ffca40874c84507d2e090364384172bf039e1d86e317c1754404e278",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/supabase/seeds/food-hubs.sql"
+    },
+    {
+      "archivo": "scripts/seed-matching.mjs",
+      "bytes": 6140,
+      "sha256": "bebbab3e11e898c2652292f691509c04fcd5c0bce42ea5186801c4d98095a25f",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/scripts/seed-matching.mjs"
+    },
+    {
+      "archivo": "scripts/seed-demo-demands.mjs",
+      "bytes": 3601,
+      "sha256": "9e70170fd51c4c1ab61b874f6e9d7428177bf90f43a1add0428ed40d9f9f0380",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/scripts/seed-demo-demands.mjs"
+    },
+    {
+      "archivo": "scripts/lib/pilot-producer.mjs",
+      "bytes": 522,
+      "sha256": "cf999aa3f16e1e8f6087797768016c5b3b947286d1064bc0715f79326afcffd3",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/scripts/lib/pilot-producer.mjs"
+    },
+    {
+      "archivo": "scripts/lib/demo-demand-id.mjs",
+      "bytes": 304,
+      "sha256": "d8b412224dfd356bd4f59dfc8d40050d399e01c679c82d1a5e0434119fb61f48",
+      "url": "https://github.com/Melexor/foodhubsApp/blob/77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e/scripts/lib/demo-demand-id.mjs"
+    }
+  ],
+  "predios_catalogo": 40,
+  "ofertas_fruticolas_generadas": [
+    {
+      "predio_objectid": 674,
+      "comuna": "PAINE",
+      "producto": "Ciruela",
+      "unidad": "kg",
+      "cantidad_sintetica": 350,
+      "precio_sintetico": 450
+    },
+    {
+      "predio_objectid": 675,
+      "comuna": "PAINE",
+      "producto": "Cereza",
+      "unidad": "kg",
+      "cantidad_sintetica": 450,
+      "precio_sintetico": 540
+    },
+    {
+      "predio_objectid": 676,
+      "comuna": "PAINE",
+      "producto": "Ciruela",
+      "unidad": "kg",
+      "cantidad_sintetica": 550,
+      "precio_sintetico": 630
+    },
+    {
+      "predio_objectid": 816,
+      "comuna": "MELIPILLA",
+      "producto": "Naranja",
+      "unidad": "kg",
+      "cantidad_sintetica": 650,
+      "precio_sintetico": 720
+    },
+    {
+      "predio_objectid": 925,
+      "comuna": "MELIPILLA",
+      "producto": "Naranja",
+      "unidad": "kg",
+      "cantidad_sintetica": 250,
+      "precio_sintetico": 810
+    },
+    {
+      "predio_objectid": 940,
+      "comuna": "MELIPILLA",
+      "producto": "Naranja",
+      "unidad": "kg",
+      "cantidad_sintetica": 350,
+      "precio_sintetico": 900
+    }
+  ],
+  "nota_ofertas": "Disponibilidad comercial y vínculos organizacionales sintéticos; no son ofertas reales de CIREN. No incluye ofertas iniciales de papa que no atienden los productos de estas cinco demandas.",
+  "bodegas_catalogo": 23,
+  "destinos_utilizados": [
+    {
+      "objectid": 10035,
+      "nombre": "HENDAYA S.A.C · PAE_RM_035",
+      "comuna": "Pudahuel",
+      "lat": -33.450499,
+      "lon": -70.785756,
+      "fuente": "PAE RM · Anexo 13 · fila 35; coordenadas externas",
+      "tipo_ubicacion": "bodega referencial PAE",
+      "metodo_ubicacion": "complejo_direccion",
+      "es_sintetico": false,
+      "id_bodega": "PAE_RM_035",
+      "empresa": "HENDAYA S.A.C",
+      "licitacion": "85-53 LR23",
+      "region_original": "Metropolitana",
+      "comuna_original": "Pudahuel",
+      "direccion": "Puerto Madero 9710",
+      "confianza_geo": "media",
+      "ruteo_validado": "NO - acceso no verificado",
+      "empresa_anexo15": "HENDAYA",
+      "estado_cruce_nombre": "normalizacion_nombre",
+      "cobertura_ut": "SIN ASIGNACION UT ACREDITADA",
+      "fila_anexo13": 35,
+      "comuna_geo": "Pudahuel",
+      "fuente_coordenadas": "https://www.123bodegas.cl/bodegas/bsf-puerto-madero-pudahuel/",
+      "observaciones_geo": "Parque BSF Puerto Madero, no bodega exacta de Hendaya.",
+      "alerta_fuente": null
+    },
+    {
+      "objectid": 10020,
+      "nombre": "COMERCIAL PROGRESO · PAE_RM_020",
+      "comuna": "Huechuraba",
+      "lat": -33.37304,
+      "lon": -70.65594,
+      "fuente": "PAE RM · Anexo 13 · fila 20; coordenadas externas",
+      "tipo_ubicacion": "bodega referencial PAE",
+      "metodo_ubicacion": "domicilio_publicado",
+      "es_sintetico": false,
+      "id_bodega": "PAE_RM_020",
+      "empresa": "COMERCIAL PROGRESO",
+      "licitacion": "85-34 LR25",
+      "region_original": "Metropolitana",
+      "comuna_original": "Huechuraba",
+      "direccion": "José Joaquín Aguirre Luco #1479",
+      "confianza_geo": "media",
+      "ruteo_validado": "NO - acceso no verificado",
+      "empresa_anexo15": "COMERCIAL PROGRESO SPA",
+      "estado_cruce_nombre": "normalizacion_nombre",
+      "cobertura_ut": "SIN ASIGNACION UT ACREDITADA",
+      "fila_anexo13": 20,
+      "comuna_geo": "Huechuraba",
+      "fuente_coordenadas": "https://chile.worldplaces.me/es/review/90053094-nipon-repuestos.html",
+      "observaciones_geo": "Dirección compartida con otras empresas, bodega individual no identificada.",
+      "alerta_fuente": null
+    },
+    {
+      "objectid": 10006,
+      "nombre": "ALIMAB · PAE_RM_006",
+      "comuna": "San Bernardo",
+      "lat": -33.5446042,
+      "lon": -70.7174391,
+      "fuente": "PAE RM · Anexo 13 · fila 6; coordenadas externas",
+      "tipo_ubicacion": "bodega referencial PAE",
+      "metodo_ubicacion": "domicilio_publicado",
+      "es_sintetico": false,
+      "id_bodega": "PAE_RM_006",
+      "empresa": "ALIMAB",
+      "licitacion": "85-43 LR24",
+      "region_original": "Metropolitana",
+      "comuna_original": "San Bernardo",
+      "direccion": "Roberto Simpson claro 1651, bodega 3",
+      "confianza_geo": "media",
+      "ruteo_validado": "NO - acceso no verificado",
+      "empresa_anexo15": null,
+      "estado_cruce_nombre": "sin_correspondencia_Anexo15_RM",
+      "cobertura_ut": "SIN ASIGNACION UT ACREDITADA",
+      "fila_anexo13": 6,
+      "comuna_geo": "San Bernardo",
+      "fuente_coordenadas": "https://opiniones.cl/luis-fernando-concha-benavides-elaboracion-y-distribucion-de-alimentos-eirl",
+      "observaciones_geo": "Coordenada publicada para otro negocio registrado en Roberto Simpson Claro 1651. No asegura bodega 3.",
+      "alerta_fuente": "Empresa no incluida bajo este nombre en Anexo 15 RM"
+    },
+    {
+      "objectid": 10061,
+      "nombre": "SOSER · PAE_RM_061",
+      "comuna": "Pudahuel",
+      "lat": -33.444179,
+      "lon": -70.783486,
+      "fuente": "PAE RM · Anexo 13 · fila 61; coordenadas externas",
+      "tipo_ubicacion": "bodega referencial PAE",
+      "metodo_ubicacion": "complejo_direccion",
+      "es_sintetico": false,
+      "id_bodega": "PAE_RM_061",
+      "empresa": "SOSER",
+      "licitacion": "85-34 LR25",
+      "region_original": "Metropolitana",
+      "comuna_original": "Pudahuel",
+      "direccion": "San Pablos 9900 bodegas 2y3",
+      "confianza_geo": "media",
+      "ruteo_validado": "NO - acceso no verificado",
+      "empresa_anexo15": "SOSER SA",
+      "estado_cruce_nombre": "normalizacion_nombre",
+      "cobertura_ut": "SIN ASIGNACION UT ACREDITADA",
+      "fila_anexo13": 61,
+      "comuna_geo": "Pudahuel",
+      "fuente_coordenadas": "https://hub.iscc-system.org/FileHandler/download/summaryAuditReportFile/MTI4NDIyX0VVLUlTQ0MtQ2VydC1ERTEwMC0xNDY2ODEyNg%3D%3D",
+      "observaciones_geo": "Certificación de tercero con punto de Megacentro San Pablo 9900; no bodegas 2/3 de SOSER.",
+      "alerta_fuente": null
+    },
+    {
+      "objectid": 10043,
+      "nombre": "MARCHANT IBAÑEZ CIA LTDA · PAE_RM_043",
+      "comuna": "San Miguel",
+      "lat": -33.4036049,
+      "lon": -70.6545321,
+      "fuente": "PAE RM · Anexo 13 · fila 43; coordenadas externas",
+      "tipo_ubicacion": "bodega referencial PAE",
+      "metodo_ubicacion": "domicilio_publicado",
+      "es_sintetico": false,
+      "id_bodega": "PAE_RM_043",
+      "empresa": "MARCHANT IBAÑEZ CIA LTDA",
+      "licitacion": "85-53 LR23",
+      "region_original": "Metropolitna",
+      "comuna_original": "San Miguel",
+      "direccion": "Einstein 1074, Recoleta",
+      "confianza_geo": "media",
+      "ruteo_validado": "NO - acceso no verificado",
+      "empresa_anexo15": "MARCHANT IBAÑEZ",
+      "estado_cruce_nombre": "normalizacion_nombre",
+      "cobertura_ut": "SIN ASIGNACION UT ACREDITADA",
+      "fila_anexo13": 43,
+      "comuna_geo": "Recoleta",
+      "fuente_coordenadas": "https://opiniones.cl/sociedad-concesionaria-de-alimentos-las-delicias-spa",
+      "observaciones_geo": "Comuna de anexo es San Miguel, pero dirección declara Recoleta; utilizar ubicación en Recoleta únicamente como referencia.",
+      "alerta_fuente": "Región mal escrita en origen; Comuna San Miguel, pero dirección dice Recoleta"
+    }
+  ],
+  "demandas": [
+    {
+      "key": "complete",
+      "name": "01 · Cobertura completa",
+      "warehouse": "PAE_RM_035",
+      "items": [
+        {
+          "product": "Ciruela",
+          "quantity": 200
+        }
+      ],
+      "expected": [
+        {
+          "product": "Ciruela",
+          "proposed": 200,
+          "shortage": 0
+        }
+      ]
+    },
+    {
+      "key": "multiple-sites",
+      "name": "02 · Varios predios de origen",
+      "warehouse": "PAE_RM_020",
+      "items": [
+        {
+          "product": "Naranja",
+          "quantity": 1000
+        }
+      ],
+      "expected": [
+        {
+          "product": "Naranja",
+          "proposed": 1000,
+          "shortage": 0
+        }
+      ]
+    },
+    {
+      "key": "partial",
+      "name": "03 · Cobertura parcial",
+      "warehouse": "PAE_RM_006",
+      "items": [
+        {
+          "product": "Cereza",
+          "quantity": 800
+        }
+      ],
+      "expected": [
+        {
+          "product": "Cereza",
+          "proposed": 450,
+          "shortage": 350
+        }
+      ]
+    },
+    {
+      "key": "no-supply",
+      "name": "04 · Sin oferta disponible",
+      "warehouse": "PAE_RM_061",
+      "items": [
+        {
+          "product": "Tomate",
+          "quantity": 300
+        }
+      ],
+      "expected": [
+        {
+          "product": "Tomate",
+          "proposed": 0,
+          "shortage": 300
+        }
+      ]
+    },
+    {
+      "key": "mixed",
+      "name": "05 · Demanda con varios productos",
+      "warehouse": "PAE_RM_043",
+      "items": [
+        {
+          "product": "Naranja",
+          "quantity": 300
+        },
+        {
+          "product": "Ciruela",
+          "quantity": 250
+        },
+        {
+          "product": "Cereza",
+          "quantity": 100
+        }
+      ],
+      "expected": [
+        {
+          "product": "Naranja",
+          "proposed": 300,
+          "shortage": 0
+        },
+        {
+          "product": "Ciruela",
+          "proposed": 250,
+          "shortage": 0
+        },
+        {
+          "product": "Cereza",
+          "proposed": 100,
+          "shortage": 0
+        }
+      ]
+    }
+  ],
+  "nota_expected": "Los campos expected proceden del fixture; son valores esperados y no resultados de una nueva ejecución.",
+  "hubs": [
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000001",
+      "id": "hub-santiago-centro",
+      "name": "Hub Maipú",
+      "commune": "Maipú",
+      "reference": "Nodo demo · sector sur de Maipú",
+      "source": "SYNTHETIC",
+      "latitude": -33.525,
+      "longitude": -70.795,
+      "capacity_kg": 1000.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000002",
+      "id": "hub-estacion-central",
+      "name": "Hub Talagante",
+      "commune": "Talagante",
+      "reference": "Nodo demo · corredor poniente",
+      "source": "SYNTHETIC",
+      "latitude": -33.665,
+      "longitude": -70.925,
+      "capacity_kg": 500.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000003",
+      "id": "hub-quinta-normal",
+      "name": "Hub Curacaví",
+      "commune": "Curacaví",
+      "reference": "Nodo demo · corredor norponiente",
+      "source": "SYNTHETIC",
+      "latitude": -33.405,
+      "longitude": -71.125,
+      "capacity_kg": 800.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000004",
+      "id": "hub-independencia",
+      "name": "Hub Lampa",
+      "commune": "Lampa",
+      "reference": "Nodo demo · sector norte de Lampa",
+      "source": "SYNTHETIC",
+      "latitude": -33.285,
+      "longitude": -70.885,
+      "capacity_kg": 1200.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000005",
+      "id": "hub-recoleta",
+      "name": "Hub Colina",
+      "commune": "Colina",
+      "reference": "Nodo demo · corredor norte",
+      "source": "SYNTHETIC",
+      "latitude": -33.19,
+      "longitude": -70.675,
+      "capacity_kg": 600.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000006",
+      "id": "hub-providencia",
+      "name": "Hub Lo Barnechea",
+      "commune": "Lo Barnechea",
+      "reference": "Nodo demo · corredor nororiente",
+      "source": "SYNTHETIC",
+      "latitude": -33.35,
+      "longitude": -70.51,
+      "capacity_kg": 700.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000007",
+      "id": "hub-nunoa",
+      "name": "Hub Peñalolén",
+      "commune": "Peñalolén",
+      "reference": "Nodo demo · sector suroriente",
+      "source": "SYNTHETIC",
+      "latitude": -33.49,
+      "longitude": -70.525,
+      "capacity_kg": 1500.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000008",
+      "id": "hub-macul",
+      "name": "Hub Puente Alto",
+      "commune": "Puente Alto",
+      "reference": "Nodo demo · corredor suroriente",
+      "source": "SYNTHETIC",
+      "latitude": -33.605,
+      "longitude": -70.575,
+      "capacity_kg": 900.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000009",
+      "id": "hub-san-miguel",
+      "name": "Hub Buin",
+      "commune": "Buin",
+      "reference": "Nodo demo · corredor sur",
+      "source": "SYNTHETIC",
+      "latitude": -33.735,
+      "longitude": -70.745,
+      "capacity_kg": 2000.0
+    },
+    {
+      "databaseId": "60000000-0000-0000-0000-000000000010",
+      "id": "hub-san-joaquin",
+      "name": "Hub Pirque",
+      "commune": "Pirque",
+      "reference": "Nodo demo · acceso a Pirque",
+      "source": "SYNTHETIC",
+      "latitude": -33.655,
+      "longitude": -70.55,
+      "capacity_kg": 1000.0
+    }
+  ],
+  "estado_inicial_almacenamiento": {
+    "fuente": "supabase/seeds/food-hubs.sql",
+    "hub_id": "60000000-0000-0000-0000-000000000001",
+    "recibido_kg": 300,
+    "reservado_kg": 200,
+    "nota": "Los intervalos dependen del instante de carga. Verificar reglas temporales SQL antes de derivar cupos futuros; no equiparar capacidad nominal y disponible."
+  },
+  "pendientes": [
+    "Elegir y documentar el proveedor de distancias ante accesos no verificados",
+    "Fijar instante de referencia y ventana a partir de las reglas del demostrador",
+    "Reconstruir el estado inicial y explicitar si cada demanda se evalúa de forma independiente",
+    "Ejecutar el motor versionado y conservar propuestas antes de obtener indicadores de grafos"
+  ]
+}

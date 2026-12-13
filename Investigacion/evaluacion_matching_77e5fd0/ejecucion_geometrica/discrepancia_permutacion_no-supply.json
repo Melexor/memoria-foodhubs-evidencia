@@ -1,0 +1,123 @@
+{
+  "key": "no-supply",
+  "original": {
+    "policy": "distance-capacity-kg-v1",
+    "asOf": "2026-12-11T01:40:32.155000Z",
+    "window": {
+      "arrivalAt": "2026-12-13T12:00:00Z",
+      "departureAt": "2026-12-14T12:00:00Z"
+    },
+    "lines": [],
+    "coverage": [
+      {
+        "demandId": "f5f55d8e-7ff7-4cb4-a395-d198ca7a5d44",
+        "demandItemId": "379ee843-a25c-4d23-a524-6d0eee07a47a",
+        "productName": "Tomate",
+        "unit": "kg",
+        "requested": 300,
+        "proposed": 0,
+        "shortage": 300,
+        "status": "UNCOVERED",
+        "diagnostics": [
+          "No hay ofertas del producto disponibles el día de ingreso."
+        ]
+      }
+    ],
+    "productCost": 0,
+    "explanation": [
+      {
+        "demandItemId": "379ee843-a25c-4d23-a524-6d0eee07a47a",
+        "productName": "Tomate",
+        "requested": 300,
+        "excluded": [
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "dade5411-61ae-4b7c-a002-a7547450619b",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "ebf2de39-f977-405c-aafc-da11fedc4c9d",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "20a8f6dd-3e08-46f7-af14-1616c9964b95",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "72b09526-dbc0-4d64-a564-17cb8c75cdc4",
+            "reason": "Producto distinto"
+          }
+        ],
+        "candidates": [],
+        "decisions": []
+      }
+    ]
+  },
+  "permuted": {
+    "policy": "distance-capacity-kg-v1",
+    "asOf": "2026-12-11T01:40:32.155000Z",
+    "window": {
+      "arrivalAt": "2026-12-13T12:00:00Z",
+      "departureAt": "2026-12-14T12:00:00Z"
+    },
+    "lines": [],
+    "coverage": [
+      {
+        "demandId": "f5f55d8e-7ff7-4cb4-a395-d198ca7a5d44",
+        "demandItemId": "379ee843-a25c-4d23-a524-6d0eee07a47a",
+        "productName": "Tomate",
+        "unit": "kg",
+        "requested": 300,
+        "proposed": 0,
+        "shortage": 300,
+        "status": "UNCOVERED",
+        "diagnostics": [
+          "No hay ofertas del producto disponibles el día de ingreso."
+        ]
+      }
+    ],
+    "productCost": 0,
+    "explanation": [
+      {
+        "demandItemId": "379ee843-a25c-4d23-a524-6d0eee07a47a",
+        "productName": "Tomate",
+        "requested": 300,
+        "excluded": [
+          {
+            "offerId": "72b09526-dbc0-4d64-a564-17cb8c75cdc4",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "20a8f6dd-3e08-46f7-af14-1616c9964b95",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "ebf2de39-f977-405c-aafc-da11fedc4c9d",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "1b8c2007-b0c3-4416-a24e-7df71aaf13f5",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "dade5411-61ae-4b7c-a002-a7547450619b",
+            "reason": "Producto distinto"
+          },
+          {
+            "offerId": "ccf22726-1431-4b48-a5b1-716882a717a5",
+            "reason": "Producto distinto"
+          }
+        ],
+        "candidates": [],
+        "decisions": []
+      }
+    ]
+  }
+}

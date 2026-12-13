@@ -1,0 +1,57 @@
+Preparación de entradas para evaluar el matching y los puntos de retiro
+Fecha de preparación: 10 de diciembre de 2026.
+Versión de foodhubsApp: 77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e.
+
+Estado de esta preparación inicial: entradas reconstruidas y comprobadas antes
+de ejecutar el matching o los grafos. Sus bytes se conservaron para reproducir
+el experimento. La ejecución posterior en línea recta, sus resultados y sus
+límites están en ejecucion_geometrica/protocolo_ejecucion.txt. Las funciones
+SQL continúan sin ejecución en este expediente.
+
+Procedencia
+Los once archivos del inventario inicial se conservan en
+Investigacion/escenario_matching_77e5fd0/fuentes/. Este expediente conserva
+otros cuatro originales: el seed inicial, las funciones de almacenamiento,
+la configuración automática y el importador de bodegas. Se verifican sus
+SHA-256 contra el manifiesto de preparación y el protocolo de entradas.json.
+
+Instante y ventana
+La carga hipotética se fija el 10-12-2026 a las 22:40:32,155 en Santiago,
+equivalente al 11-12-2026 a las 01:40:32,155 UTC. Se reutiliza el instante
+conservado de la ejecución unitaria para fijar el reloj del escenario.
+El cargador establece entrega en fecha local de carga + 4 días: 14-12-2026.
+Se reproduce la configuración automática inicial: ingreso el día anterior a
+las 09:00 y salida el día de entrega a las 09:00. La ventana es de 24 horas,
+13-12-2026 12:00 UTC a 14-12-2026 12:00 UTC. La conversión se comprobó con
+TimeZoneInfo de Windows, Pacific SA Standard Time. Estas fechas no describen
+compromisos comerciales reales.
+
+Recursos
+Se reconstruyen las seis ofertas frutícolas de los registros vinculados de
+forma ficticia a Paine y Melipilla, sus cantidades y precios del cargador.
+Las ofertas iniciales de papa no intervienen: las cinco demandas no solicitan
+ese producto. Se conservan diez hubs y las cinco demandas del fixture.
+El cupo de Maipú es de 700 kg para la ventana: capacidad nominal 1.000 kg
+menos 300 kg recibidos sin despacho. La reserva de 200 kg termina antes del
+inicio. Los otros hubs no tienen lotes iniciales en el archivo de carga.
+La derivación reproduce documentalmente las reglas de intervalos; no prueba
+su ejecución en PostgreSQL ni el estado de una base desplegada.
+
+Unidad de evaluación
+Cada demanda se calcula de manera independiente sobre la misma instantánea.
+No se confirman propuestas ni se descuentan reservas entre casos. Sus salidas
+no demostrarán que todas las demandas puedan satisfacerse simultáneamente.
+La comparación de puntos usa los mismos orígenes y cantidades asignadas en
+ambos escenarios. No mide viajes, kilómetros ni costos.
+
+Reproducción desde la raíz de la Memoria
+1. python scripts/preparar_demostracion_matching.py --codigo <checkout> --salida Investigacion/escenario_matching_77e5fd0
+2. python scripts/construir_entradas_matching.py --codigo <checkout> --fuentes Investigacion/escenario_matching_77e5fd0 --salida Investigacion/evaluacion_matching_77e5fd0
+3. node scripts/verificar_entradas_matching.mjs
+Los dos primeros comandos leen los objetos Git del commit indicado; no lanzan
+cargadores, servicios, consultas de rutas ni operaciones de base de datos.
+El tercer comando compara identificadores y vínculos con funciones originales,
+comprueba integridad básica de entradas y conserva verificacion_entradas.json.
+Su estado PASS no es un resultado de matching, grafos o integración SQL.
+Los campos expected de las demandas son expectativas del fixture original;
+todavía no representan salidas observadas de esta evaluación.

@@ -1,0 +1,3 @@
+psql:C:/Users/Martin/Desktop/Repos/Memoria/Investigacion/integracion_sql_77e5fd0/fuentes_codigo/supabase/migrations/20260912000000_three_actor_model.sql:33: ERROR:  relation "legacy_organization_ids" does not exist
+LINE 1: insert into legacy_organization_ids (id)
+                    ^

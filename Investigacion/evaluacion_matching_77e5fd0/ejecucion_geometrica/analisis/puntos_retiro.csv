@@ -1,0 +1,6 @@
+caso,bodega,asignado_kg,predios_origen,hubs_utilizados,diferencia_puntos,comparacion_aplicable,conservacion_por_producto,saldos_y_cupos_respetados,repeticion_misma_entrada_identica,asignaciones_identicas_al_permutar,plan_completo_identico_al_permutar,solo_orden_exclusiones_difiere
+complete,PAE_RM_035,200.0,1,1,0,True,True,True,True,True,False,True
+multiple-sites,PAE_RM_020,1000.0,3,2,1,True,True,True,True,True,False,True
+partial,PAE_RM_006,450.0,1,1,0,True,True,True,True,True,False,True
+no-supply,PAE_RM_061,0.0,0,0,,False,True,True,True,True,False,True
+mixed,PAE_RM_043,650.0,3,2,1,True,True,True,True,True,False,True

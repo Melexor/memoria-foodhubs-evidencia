@@ -1,0 +1,38 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "python": "3.14.5",
+  "node": "v24.14.0",
+  "tsx": "4.20.6",
+  "proveedor": "haversine-v1",
+  "modo": "STRAIGHT_LINE",
+  "http_deshabilitado": true,
+  "inicio_utc": "2026-12-11T02:16:02.104Z",
+  "fin_utc": "2026-12-11T02:16:02.182Z",
+  "entradas_sha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "matching_sha256": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff",
+  "grafos_sha256": "18acf4664a89611c6a12fab6066adfb67cb07938ded4bbbb5419fb6118445293",
+  "scripts": [
+    {
+      "archivo": "scripts/ejecutar_matching_geometrico.mts",
+      "sha256": "0653c5c4190a5d9047ef01f272f66c78614c983e16d5123d25bd33463525e1bd"
+    },
+    {
+      "archivo": "scripts/analizar_puntos_retiro.py",
+      "sha256": "b83b36e01d442783328cd14d80c9aaee8d6514d1738db50183553d874db08ec1"
+    },
+    {
+      "archivo": "scripts/construir_entradas_matching.py",
+      "sha256": "2a05a2510bd7cb15ea35eb6cfa9db1108958ab4a096ebbd51d98463a8eae8ce5"
+    },
+    {
+      "archivo": "scripts/verificar_entradas_matching.mjs",
+      "sha256": "939095960de48a848b4de015c2da8ebf5ecf792fa593d39f6a094dd1fb6e02ba"
+    }
+  ],
+  "casos": 5,
+  "repeticiones_identicas": 5,
+  "permutaciones_asignaciones_identicas": 5,
+  "permutaciones_plan_completo_identico": 0,
+  "conservacion_cantidades_y_saldos": "Comprobada en las cinco propuestas contra las entradas y en los grafos; no verifica SQL",
+  "alcance": "Evaluaci?n controlada geom?trica; casos independientes; sin usuarios reales ni confirmaci?n SQL"
+}

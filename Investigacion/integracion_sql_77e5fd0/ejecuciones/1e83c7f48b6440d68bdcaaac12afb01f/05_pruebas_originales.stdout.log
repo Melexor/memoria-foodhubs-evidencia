@@ -1,0 +1,10 @@
+Concessionaires: warehouse isolation, atomic demand creation and demo provenance: OK
+Producer sites: tenant isolation, explicit links, demo provenance and ownership protection: OK
+Automatic matching: queue, leases, stale proposals, approval, retries and worker permissions: OK
+Day-only matching: demand bounds, delivery date, interval and permissions: OK
+Territorial directory: geographic identity and administrator-only access: OK
+Storage lifecycle, historical capacity, time windows and permissions: OK
+Matching atomicity, idempotency, stock, cancellation, dispatch and permissions: OK
+Admin transactions: links, pagination, filters, historical details and tenant permissions: OK
+Concurrent matching plans: stock reserved once despite enough hub capacity for both
+Concurrent 700 kg + 700 kg into a 1,000 kg hub: exactly one accepted

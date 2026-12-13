@@ -1,0 +1,3173 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "provider": "haversine-v1",
+  "mode": "STRAIGHT_LINE",
+  "node": "v24.14.0",
+  "tsx": "4.20.6",
+  "startedAt": "2026-12-11T03:18:43.125Z",
+  "measuredStartedAt": "2026-12-11T03:18:43.176Z",
+  "finishedAt": "2026-12-11T03:18:43.400Z",
+  "inputSha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "referenceSha256": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff",
+  "warmupsPerCase": 10,
+  "repetitionsPerCase": 100,
+  "observationCount": 500,
+  "order": "Rotación de la primera posición por ronda; cinco casos secuenciales por ronda",
+  "clock": "performance.now; tiempo transcurrido alrededor de await calculateDemand",
+  "included": [
+    "Selección de demanda en el servicio",
+    "Motor y explicación",
+    "Proveedor geométrico y construcción de recorridos"
+  ],
+  "excluded": [
+    "Importación de módulos",
+    "Clonación de la entrada",
+    "Comprobación de salida",
+    "Escritura de resultados",
+    "Lectura SQL",
+    "HTTP y rutas viales",
+    "Confirmación de reservas",
+    "Interfaz y autenticación"
+  ],
+  "externalHttpDisabled": true,
+  "outputMatchesBaseline": true,
+  "inputUnmodified": true,
+  "environment": {
+    "platform": "win32",
+    "release": "10.0.19045",
+    "architecture": "x64",
+    "cpuModel": "AMD Ryzen 7 3700X 8-Core Processor             ",
+    "logicalCpus": 16,
+    "totalMemoryBytes": 17129758720,
+    "otherProcessLoadControlled": false,
+    "cpuAffinityFixed": false
+  },
+  "cases": [
+    {
+      "key": "complete",
+      "demandId": "3b58965c-c3d7-47ed-a14f-2b38c1401dfc",
+      "items": 1,
+      "offersInSnapshot": 6,
+      "hubs": 10,
+      "demandsInSnapshot": 5,
+      "candidateCombinations": 20,
+      "assignedLines": 1
+    },
+    {
+      "key": "multiple-sites",
+      "demandId": "dfa4a629-c344-46a8-ae7e-67685720f81a",
+      "items": 1,
+      "offersInSnapshot": 6,
+      "hubs": 10,
+      "demandsInSnapshot": 5,
+      "candidateCombinations": 30,
+      "assignedLines": 3
+    },
+    {
+      "key": "partial",
+      "demandId": "2ae54c2c-0ae3-4845-a21d-b0b5bdab55c1",
+      "items": 1,
+      "offersInSnapshot": 6,
+      "hubs": 10,
+      "demandsInSnapshot": 5,
+      "candidateCombinations": 10,
+      "assignedLines": 1
+    },
+    {
+      "key": "no-supply",
+      "demandId": "f5f55d8e-7ff7-4cb4-a395-d198ca7a5d44",
+      "items": 1,
+      "offersInSnapshot": 6,
+      "hubs": 10,
+      "demandsInSnapshot": 5,
+      "candidateCombinations": 0,
+      "assignedLines": 0
+    },
+    {
+      "key": "mixed",
+      "demandId": "6d42b9b0-d7f6-4b7c-a336-25ff60ed6e4c",
+      "items": 3,
+      "offersInSnapshot": 6,
+      "hubs": 10,
+      "demandsInSnapshot": 5,
+      "candidateCombinations": 60,
+      "assignedLines": 3
+    }
+  ],
+  "sourceFiles": [
+    {
+      "archivo": "src/features/matching/service.ts",
+      "sha256": "f53cf34a44c6fb0a2c446dc87e78a4e0c490d2dc4c83bb0a2284c60351a12122",
+      "gitSha256": "62057eb63d68ea9b271171cadb2ae4d4494ce10914fe5fde4cc113de66a229f5",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/matching/engine.ts",
+      "sha256": "308250f7e007a40fa660d9154e64082897e774a72eeb5cec07ba9cdd580246fd",
+      "gitSha256": "8ec695ce57c7de8908e984ae2bcb6dbcb24644589f4fbcd7e1ac8d8316bd60d9",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/provider.ts",
+      "sha256": "80cffb0212fff82bbedd7ca8cf572ed6d8f810eaab2a6c9d1cf8ce8c3e208871",
+      "gitSha256": "ddbc4a95e790af65e11e67000c50926b95af049f33f2526b7076be85505d78c8",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/types.ts",
+      "sha256": "2743a1fb2b6c03baae5406d84f97db984dff79c5d073b88c5f57f6c3fc512ee9",
+      "gitSha256": "df756db724e21739b6b3fd9182e87069e299b98026d865e6808228f1b6706f86",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/straight-line-provider.ts",
+      "sha256": "93159073c38f843b44e5bf4959359aba019e6193ff11ffacb29b51635c386c34",
+      "gitSha256": "ef4f4719333f4aef4e481a5dfc9a54e7cd574d9e77900183fb44611bb4765a97",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/distance.ts",
+      "sha256": "85ef011552854570891c50f3d19f829db9b5161d2e3d5424a801e4325e791097",
+      "gitSha256": "08efb71e929524686cea43335e1627076d604677420971e585ad9a26f88be960",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/network/journey.ts",
+      "sha256": "c7bc4823743cfe25946983802ce28cd705594abab9f2a1527d1c893495e5396b",
+      "gitSha256": "ad6dfadca2b258d72a8194023ce5f00b5c59a0b8863d85ed587cd2865ea0be4b",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/route-position.ts",
+      "sha256": "66291402f65f3824d423f10c2da1062e82dfa9871c63a6d019053f06a0ab170a",
+      "gitSha256": "722c4f9ef591704626ae1ad3a677c8aa4c3078b1e50c4ca759d6388ff53c7f56",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/matching/types.ts",
+      "sha256": "459679b5e417df00be49d29b6f4ba3917ba27fe5258f639f1a9ef8c523147107",
+      "gitSha256": "c76cd9f3a3e8b9484138ec2f9293249311002cdc2e808da02d384691da7e331f",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "package.json",
+      "sha256": "e1a057796e770de8815657c201792d49655f5d9e1c6ae8060c7097181dc4b104",
+      "gitSha256": "a892b199cc5e9636e57445b5c84fb32426aed37396b24cd34ef62573ea024a8d",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "package-lock.json",
+      "sha256": "08b1cc42952ceaf7661b062b612f441afd87424a601bc53ed43ab717a4575ea1",
+      "gitSha256": "912bae7c49033274777525b9ac73b8cf3a43e2989dc5a0d0feba53dbd07682a7",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "tsconfig.json",
+      "sha256": "e072fbda47f1a66a119e2789bf255e66750bc3fd90cc1d54603a351c7b92bf3d",
+      "gitSha256": "1b2a1436c16c01b4e5faef0295f06c1d2dd1a0727d151ea1e4b3e0744bc3ed87",
+      "lineEndingsOnly": true
+    }
+  ],
+  "observations": [
+    {
+      "caso": "complete",
+      "ronda": 1,
+      "posicion": 1,
+      "duracion_ms": 0.26890000000003056
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 1,
+      "posicion": 2,
+      "duracion_ms": 0.36429999999995744
+    },
+    {
+      "caso": "partial",
+      "ronda": 1,
+      "posicion": 3,
+      "duracion_ms": 0.2520999999999276
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 1,
+      "posicion": 4,
+      "duracion_ms": 0.20079999999984466
+    },
+    {
+      "caso": "mixed",
+      "ronda": 1,
+      "posicion": 5,
+      "duracion_ms": 0.6548000000000229
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 2,
+      "posicion": 1,
+      "duracion_ms": 0.36779999999998836
+    },
+    {
+      "caso": "partial",
+      "ronda": 2,
+      "posicion": 2,
+      "duracion_ms": 0.24440000000004147
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 2,
+      "posicion": 3,
+      "duracion_ms": 0.2338999999999487
+    },
+    {
+      "caso": "mixed",
+      "ronda": 2,
+      "posicion": 4,
+      "duracion_ms": 0.3908000000001266
+    },
+    {
+      "caso": "complete",
+      "ronda": 2,
+      "posicion": 5,
+      "duracion_ms": 0.3544999999999163
+    },
+    {
+      "caso": "partial",
+      "ronda": 3,
+      "posicion": 1,
+      "duracion_ms": 0.4886999999998807
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 3,
+      "posicion": 2,
+      "duracion_ms": 0.30189999999993233
+    },
+    {
+      "caso": "mixed",
+      "ronda": 3,
+      "posicion": 3,
+      "duracion_ms": 0.452199999999948
+    },
+    {
+      "caso": "complete",
+      "ronda": 3,
+      "posicion": 4,
+      "duracion_ms": 0.7664000000002034
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 3,
+      "posicion": 5,
+      "duracion_ms": 0.3909000000001015
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 4,
+      "posicion": 1,
+      "duracion_ms": 0.21450000000004366
+    },
+    {
+      "caso": "mixed",
+      "ronda": 4,
+      "posicion": 2,
+      "duracion_ms": 0.4177999999999429
+    },
+    {
+      "caso": "complete",
+      "ronda": 4,
+      "posicion": 3,
+      "duracion_ms": 1.111699999999928
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 4,
+      "posicion": 4,
+      "duracion_ms": 0.35210000000006403
+    },
+    {
+      "caso": "partial",
+      "ronda": 4,
+      "posicion": 5,
+      "duracion_ms": 0.23839999999995598
+    },
+    {
+      "caso": "mixed",
+      "ronda": 5,
+      "posicion": 1,
+      "duracion_ms": 0.36629999999991014
+    },
+    {
+      "caso": "complete",
+      "ronda": 5,
+      "posicion": 2,
+      "duracion_ms": 0.35350000000016735
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 5,
+      "posicion": 3,
+      "duracion_ms": 0.32349999999996726
+    },
+    {
+      "caso": "partial",
+      "ronda": 5,
+      "posicion": 4,
+      "duracion_ms": 0.2397000000000844
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 5,
+      "posicion": 5,
+      "duracion_ms": 0.195699999999988
+    },
+    {
+      "caso": "complete",
+      "ronda": 6,
+      "posicion": 1,
+      "duracion_ms": 0.2659000000001015
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 6,
+      "posicion": 2,
+      "duracion_ms": 0.2826000000000022
+    },
+    {
+      "caso": "partial",
+      "ronda": 6,
+      "posicion": 3,
+      "duracion_ms": 0.2842000000000553
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 6,
+      "posicion": 4,
+      "duracion_ms": 0.189200000000028
+    },
+    {
+      "caso": "mixed",
+      "ronda": 6,
+      "posicion": 5,
+      "duracion_ms": 0.3168000000000575
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 7,
+      "posicion": 1,
+      "duracion_ms": 0.2561000000000604
+    },
+    {
+      "caso": "partial",
+      "ronda": 7,
+      "posicion": 2,
+      "duracion_ms": 0.21240000000011605
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 7,
+      "posicion": 3,
+      "duracion_ms": 0.2727999999999611
+    },
+    {
+      "caso": "mixed",
+      "ronda": 7,
+      "posicion": 4,
+      "duracion_ms": 0.4230000000000018
+    },
+    {
+      "caso": "complete",
+      "ronda": 7,
+      "posicion": 5,
+      "duracion_ms": 0.3042000000000371
+    },
+    {
+      "caso": "partial",
+      "ronda": 8,
+      "posicion": 1,
+      "duracion_ms": 0.3122000000000753
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 8,
+      "posicion": 2,
+      "duracion_ms": 0.21139999999991232
+    },
+    {
+      "caso": "mixed",
+      "ronda": 8,
+      "posicion": 3,
+      "duracion_ms": 0.35149999999998727
+    },
+    {
+      "caso": "complete",
+      "ronda": 8,
+      "posicion": 4,
+      "duracion_ms": 0.27690000000006876
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 8,
+      "posicion": 5,
+      "duracion_ms": 0.3648000000000593
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 9,
+      "posicion": 1,
+      "duracion_ms": 0.1975999999999658
+    },
+    {
+      "caso": "mixed",
+      "ronda": 9,
+      "posicion": 2,
+      "duracion_ms": 0.33100000000013097
+    },
+    {
+      "caso": "complete",
+      "ronda": 9,
+      "posicion": 3,
+      "duracion_ms": 1.1816000000001168
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 9,
+      "posicion": 4,
+      "duracion_ms": 0.4308000000000902
+    },
+    {
+      "caso": "partial",
+      "ronda": 9,
+      "posicion": 5,
+      "duracion_ms": 0.22400000000016007
+    },
+    {
+      "caso": "mixed",
+      "ronda": 10,
+      "posicion": 1,
+      "duracion_ms": 0.3876000000000204
+    },
+    {
+      "caso": "complete",
+      "ronda": 10,
+      "posicion": 2,
+      "duracion_ms": 0.333299999999781
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 10,
+      "posicion": 3,
+      "duracion_ms": 0.2759000000000924
+    },
+    {
+      "caso": "partial",
+      "ronda": 10,
+      "posicion": 4,
+      "duracion_ms": 0.21680000000014843
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 10,
+      "posicion": 5,
+      "duracion_ms": 0.1896999999999025
+    },
+    {
+      "caso": "complete",
+      "ronda": 11,
+      "posicion": 1,
+      "duracion_ms": 0.23440000000005057
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 11,
+      "posicion": 2,
+      "duracion_ms": 0.2558000000001357
+    },
+    {
+      "caso": "partial",
+      "ronda": 11,
+      "posicion": 3,
+      "duracion_ms": 0.2504999999998745
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 11,
+      "posicion": 4,
+      "duracion_ms": 0.19020000000000437
+    },
+    {
+      "caso": "mixed",
+      "ronda": 11,
+      "posicion": 5,
+      "duracion_ms": 0.3030999999998585
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 12,
+      "posicion": 1,
+      "duracion_ms": 0.46640000000002146
+    },
+    {
+      "caso": "partial",
+      "ronda": 12,
+      "posicion": 2,
+      "duracion_ms": 0.22840000000019245
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 12,
+      "posicion": 3,
+      "duracion_ms": 0.21460000000001855
+    },
+    {
+      "caso": "mixed",
+      "ronda": 12,
+      "posicion": 4,
+      "duracion_ms": 0.31999999999993634
+    },
+    {
+      "caso": "complete",
+      "ronda": 12,
+      "posicion": 5,
+      "duracion_ms": 0.23530000000005202
+    },
+    {
+      "caso": "partial",
+      "ronda": 13,
+      "posicion": 1,
+      "duracion_ms": 0.2946999999999207
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 13,
+      "posicion": 2,
+      "duracion_ms": 0.20440000000007785
+    },
+    {
+      "caso": "mixed",
+      "ronda": 13,
+      "posicion": 3,
+      "duracion_ms": 0.3104000000000724
+    },
+    {
+      "caso": "complete",
+      "ronda": 13,
+      "posicion": 4,
+      "duracion_ms": 0.23620000000005348
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 13,
+      "posicion": 5,
+      "duracion_ms": 0.47109999999997854
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 14,
+      "posicion": 1,
+      "duracion_ms": 0.197400000000016
+    },
+    {
+      "caso": "mixed",
+      "ronda": 14,
+      "posicion": 2,
+      "duracion_ms": 0.3222000000000662
+    },
+    {
+      "caso": "complete",
+      "ronda": 14,
+      "posicion": 3,
+      "duracion_ms": 0.27120000000013533
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 14,
+      "posicion": 4,
+      "duracion_ms": 0.3303000000000793
+    },
+    {
+      "caso": "partial",
+      "ronda": 14,
+      "posicion": 5,
+      "duracion_ms": 0.22380000000021028
+    },
+    {
+      "caso": "mixed",
+      "ronda": 15,
+      "posicion": 1,
+      "duracion_ms": 0.30729999999994106
+    },
+    {
+      "caso": "complete",
+      "ronda": 15,
+      "posicion": 2,
+      "duracion_ms": 0.23499999999989996
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 15,
+      "posicion": 3,
+      "duracion_ms": 0.28270000000020445
+    },
+    {
+      "caso": "partial",
+      "ronda": 15,
+      "posicion": 4,
+      "duracion_ms": 0.21869999999989886
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 15,
+      "posicion": 5,
+      "duracion_ms": 0.1875999999999749
+    },
+    {
+      "caso": "complete",
+      "ronda": 16,
+      "posicion": 1,
+      "duracion_ms": 0.2279999999998381
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 16,
+      "posicion": 2,
+      "duracion_ms": 0.25240000000007967
+    },
+    {
+      "caso": "partial",
+      "ronda": 16,
+      "posicion": 3,
+      "duracion_ms": 0.21520000000009532
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 16,
+      "posicion": 4,
+      "duracion_ms": 0.19060000000013133
+    },
+    {
+      "caso": "mixed",
+      "ronda": 16,
+      "posicion": 5,
+      "duracion_ms": 0.31589999999982865
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 17,
+      "posicion": 1,
+      "duracion_ms": 0.2538999999999305
+    },
+    {
+      "caso": "partial",
+      "ronda": 17,
+      "posicion": 2,
+      "duracion_ms": 0.2154000000000451
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 17,
+      "posicion": 3,
+      "duracion_ms": 0.19219999999995707
+    },
+    {
+      "caso": "mixed",
+      "ronda": 17,
+      "posicion": 4,
+      "duracion_ms": 0.3106000000000222
+    },
+    {
+      "caso": "complete",
+      "ronda": 17,
+      "posicion": 5,
+      "duracion_ms": 0.23839999999995598
+    },
+    {
+      "caso": "partial",
+      "ronda": 18,
+      "posicion": 1,
+      "duracion_ms": 0.21159999999986212
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 18,
+      "posicion": 2,
+      "duracion_ms": 0.18299999999999272
+    },
+    {
+      "caso": "mixed",
+      "ronda": 18,
+      "posicion": 3,
+      "duracion_ms": 0.47910000000001673
+    },
+    {
+      "caso": "complete",
+      "ronda": 18,
+      "posicion": 4,
+      "duracion_ms": 0.27549999999996544
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 18,
+      "posicion": 5,
+      "duracion_ms": 0.33890000000019427
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 19,
+      "posicion": 1,
+      "duracion_ms": 0.19880000000011933
+    },
+    {
+      "caso": "mixed",
+      "ronda": 19,
+      "posicion": 2,
+      "duracion_ms": 0.3163999999999305
+    },
+    {
+      "caso": "complete",
+      "ronda": 19,
+      "posicion": 3,
+      "duracion_ms": 0.27319999999986067
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 19,
+      "posicion": 4,
+      "duracion_ms": 0.9657999999999447
+    },
+    {
+      "caso": "partial",
+      "ronda": 19,
+      "posicion": 5,
+      "duracion_ms": 0.25070000000005166
+    },
+    {
+      "caso": "mixed",
+      "ronda": 20,
+      "posicion": 1,
+      "duracion_ms": 0.31130000000007385
+    },
+    {
+      "caso": "complete",
+      "ronda": 20,
+      "posicion": 2,
+      "duracion_ms": 0.2794000000001233
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 20,
+      "posicion": 3,
+      "duracion_ms": 0.2558000000001357
+    },
+    {
+      "caso": "partial",
+      "ronda": 20,
+      "posicion": 4,
+      "duracion_ms": 0.2055000000000291
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 20,
+      "posicion": 5,
+      "duracion_ms": 0.18380000000001928
+    },
+    {
+      "caso": "complete",
+      "ronda": 21,
+      "posicion": 1,
+      "duracion_ms": 0.28710000000000946
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 21,
+      "posicion": 2,
+      "duracion_ms": 0.27359999999998763
+    },
+    {
+      "caso": "partial",
+      "ronda": 21,
+      "posicion": 3,
+      "duracion_ms": 0.21649999999999636
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 21,
+      "posicion": 4,
+      "duracion_ms": 0.18259999999986576
+    },
+    {
+      "caso": "mixed",
+      "ronda": 21,
+      "posicion": 5,
+      "duracion_ms": 0.32910000000015316
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 22,
+      "posicion": 1,
+      "duracion_ms": 0.26119999999991705
+    },
+    {
+      "caso": "partial",
+      "ronda": 22,
+      "posicion": 2,
+      "duracion_ms": 0.22249999999985448
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 22,
+      "posicion": 3,
+      "duracion_ms": 0.19129999999995562
+    },
+    {
+      "caso": "mixed",
+      "ronda": 22,
+      "posicion": 4,
+      "duracion_ms": 0.3106000000000222
+    },
+    {
+      "caso": "complete",
+      "ronda": 22,
+      "posicion": 5,
+      "duracion_ms": 0.24769999999989523
+    },
+    {
+      "caso": "partial",
+      "ronda": 23,
+      "posicion": 1,
+      "duracion_ms": 0.21029999999996107
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 23,
+      "posicion": 2,
+      "duracion_ms": 0.1813999999999396
+    },
+    {
+      "caso": "mixed",
+      "ronda": 23,
+      "posicion": 3,
+      "duracion_ms": 0.30510000000003856
+    },
+    {
+      "caso": "complete",
+      "ronda": 23,
+      "posicion": 4,
+      "duracion_ms": 0.2598000000000411
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 23,
+      "posicion": 5,
+      "duracion_ms": 0.2598000000000411
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 24,
+      "posicion": 1,
+      "duracion_ms": 0.19209999999998217
+    },
+    {
+      "caso": "mixed",
+      "ronda": 24,
+      "posicion": 2,
+      "duracion_ms": 0.3181999999999334
+    },
+    {
+      "caso": "complete",
+      "ronda": 24,
+      "posicion": 3,
+      "duracion_ms": 0.24569999999994252
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 24,
+      "posicion": 4,
+      "duracion_ms": 0.26299999999991996
+    },
+    {
+      "caso": "partial",
+      "ronda": 24,
+      "posicion": 5,
+      "duracion_ms": 0.25670000000013715
+    },
+    {
+      "caso": "mixed",
+      "ronda": 25,
+      "posicion": 1,
+      "duracion_ms": 1.0217999999999847
+    },
+    {
+      "caso": "complete",
+      "ronda": 25,
+      "posicion": 2,
+      "duracion_ms": 0.24420000000009168
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 25,
+      "posicion": 3,
+      "duracion_ms": 0.2515000000000782
+    },
+    {
+      "caso": "partial",
+      "ronda": 25,
+      "posicion": 4,
+      "duracion_ms": 0.20690000000013242
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 25,
+      "posicion": 5,
+      "duracion_ms": 0.1793999999999869
+    },
+    {
+      "caso": "complete",
+      "ronda": 26,
+      "posicion": 1,
+      "duracion_ms": 0.22489999999993415
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 26,
+      "posicion": 2,
+      "duracion_ms": 0.25460000000020955
+    },
+    {
+      "caso": "partial",
+      "ronda": 26,
+      "posicion": 3,
+      "duracion_ms": 0.2077999999999065
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 26,
+      "posicion": 4,
+      "duracion_ms": 0.18499999999994543
+    },
+    {
+      "caso": "mixed",
+      "ronda": 26,
+      "posicion": 5,
+      "duracion_ms": 0.3341000000000349
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 27,
+      "posicion": 1,
+      "duracion_ms": 0.2686999999998534
+    },
+    {
+      "caso": "partial",
+      "ronda": 27,
+      "posicion": 2,
+      "duracion_ms": 0.21289999999999054
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 27,
+      "posicion": 3,
+      "duracion_ms": 0.19069999999987886
+    },
+    {
+      "caso": "mixed",
+      "ronda": 27,
+      "posicion": 4,
+      "duracion_ms": 0.31140000000004875
+    },
+    {
+      "caso": "complete",
+      "ronda": 27,
+      "posicion": 5,
+      "duracion_ms": 0.23340000000007421
+    },
+    {
+      "caso": "partial",
+      "ronda": 28,
+      "posicion": 1,
+      "duracion_ms": 0.2118000000000393
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 28,
+      "posicion": 2,
+      "duracion_ms": 0.44810000000006767
+    },
+    {
+      "caso": "mixed",
+      "ronda": 28,
+      "posicion": 3,
+      "duracion_ms": 0.3388999999999669
+    },
+    {
+      "caso": "complete",
+      "ronda": 28,
+      "posicion": 4,
+      "duracion_ms": 0.2400000000000091
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 28,
+      "posicion": 5,
+      "duracion_ms": 0.3102999999998701
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 29,
+      "posicion": 1,
+      "duracion_ms": 0.3409999999998945
+    },
+    {
+      "caso": "mixed",
+      "ronda": 29,
+      "posicion": 2,
+      "duracion_ms": 0.34339999999997417
+    },
+    {
+      "caso": "complete",
+      "ronda": 29,
+      "posicion": 3,
+      "duracion_ms": 0.25749999999993634
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 29,
+      "posicion": 4,
+      "duracion_ms": 0.2696000000000822
+    },
+    {
+      "caso": "partial",
+      "ronda": 29,
+      "posicion": 5,
+      "duracion_ms": 0.2624000000000706
+    },
+    {
+      "caso": "mixed",
+      "ronda": 30,
+      "posicion": 1,
+      "duracion_ms": 0.3162999999999556
+    },
+    {
+      "caso": "complete",
+      "ronda": 30,
+      "posicion": 2,
+      "duracion_ms": 0.23989999999980682
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 30,
+      "posicion": 3,
+      "duracion_ms": 0.3141000000000531
+    },
+    {
+      "caso": "partial",
+      "ronda": 30,
+      "posicion": 4,
+      "duracion_ms": 0.21659999999997126
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 30,
+      "posicion": 5,
+      "duracion_ms": 0.18820000000005166
+    },
+    {
+      "caso": "complete",
+      "ronda": 31,
+      "posicion": 1,
+      "duracion_ms": 0.22469999999998436
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 31,
+      "posicion": 2,
+      "duracion_ms": 0.25319999999987886
+    },
+    {
+      "caso": "partial",
+      "ronda": 31,
+      "posicion": 3,
+      "duracion_ms": 0.24299999999993815
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 31,
+      "posicion": 4,
+      "duracion_ms": 0.18290000000001783
+    },
+    {
+      "caso": "mixed",
+      "ronda": 31,
+      "posicion": 5,
+      "duracion_ms": 0.31569999999987886
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 32,
+      "posicion": 1,
+      "duracion_ms": 0.36230000000000473
+    },
+    {
+      "caso": "partial",
+      "ronda": 32,
+      "posicion": 2,
+      "duracion_ms": 0.4473000000000411
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 32,
+      "posicion": 3,
+      "duracion_ms": 0.2881999999999607
+    },
+    {
+      "caso": "mixed",
+      "ronda": 32,
+      "posicion": 4,
+      "duracion_ms": 0.4815000000000964
+    },
+    {
+      "caso": "complete",
+      "ronda": 32,
+      "posicion": 5,
+      "duracion_ms": 0.3646000000001095
+    },
+    {
+      "caso": "partial",
+      "ronda": 33,
+      "posicion": 1,
+      "duracion_ms": 0.32209999999986394
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 33,
+      "posicion": 2,
+      "duracion_ms": 0.28719999999998436
+    },
+    {
+      "caso": "mixed",
+      "ronda": 33,
+      "posicion": 3,
+      "duracion_ms": 0.5358999999998559
+    },
+    {
+      "caso": "complete",
+      "ronda": 33,
+      "posicion": 4,
+      "duracion_ms": 0.3852999999999156
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 33,
+      "posicion": 5,
+      "duracion_ms": 0.3848000000000411
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 34,
+      "posicion": 1,
+      "duracion_ms": 0.2053000000000793
+    },
+    {
+      "caso": "mixed",
+      "ronda": 34,
+      "posicion": 2,
+      "duracion_ms": 0.3644000000001597
+    },
+    {
+      "caso": "complete",
+      "ronda": 34,
+      "posicion": 3,
+      "duracion_ms": 0.2673000000002048
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 34,
+      "posicion": 4,
+      "duracion_ms": 0.2582999999999629
+    },
+    {
+      "caso": "partial",
+      "ronda": 34,
+      "posicion": 5,
+      "duracion_ms": 0.21199999999998909
+    },
+    {
+      "caso": "mixed",
+      "ronda": 35,
+      "posicion": 1,
+      "duracion_ms": 0.37649999999985084
+    },
+    {
+      "caso": "complete",
+      "ronda": 35,
+      "posicion": 2,
+      "duracion_ms": 0.23929999999995744
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 35,
+      "posicion": 3,
+      "duracion_ms": 0.27330000000006294
+    },
+    {
+      "caso": "partial",
+      "ronda": 35,
+      "posicion": 4,
+      "duracion_ms": 0.21900000000005093
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 35,
+      "posicion": 5,
+      "duracion_ms": 0.24610000000006949
+    },
+    {
+      "caso": "complete",
+      "ronda": 36,
+      "posicion": 1,
+      "duracion_ms": 1.0534000000000106
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 36,
+      "posicion": 2,
+      "duracion_ms": 0.35039999999980864
+    },
+    {
+      "caso": "partial",
+      "ronda": 36,
+      "posicion": 3,
+      "duracion_ms": 0.23479999999995016
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 36,
+      "posicion": 4,
+      "duracion_ms": 0.18450000000007094
+    },
+    {
+      "caso": "mixed",
+      "ronda": 36,
+      "posicion": 5,
+      "duracion_ms": 0.3126999999999498
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 37,
+      "posicion": 1,
+      "duracion_ms": 0.29140000000006694
+    },
+    {
+      "caso": "partial",
+      "ronda": 37,
+      "posicion": 2,
+      "duracion_ms": 0.2644000000000233
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 37,
+      "posicion": 3,
+      "duracion_ms": 0.18600000000014916
+    },
+    {
+      "caso": "mixed",
+      "ronda": 37,
+      "posicion": 4,
+      "duracion_ms": 0.3000999999999294
+    },
+    {
+      "caso": "complete",
+      "ronda": 37,
+      "posicion": 5,
+      "duracion_ms": 0.22810000000004038
+    },
+    {
+      "caso": "partial",
+      "ronda": 38,
+      "posicion": 1,
+      "duracion_ms": 0.21220000000016626
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 38,
+      "posicion": 2,
+      "duracion_ms": 0.18900000000007822
+    },
+    {
+      "caso": "mixed",
+      "ronda": 38,
+      "posicion": 3,
+      "duracion_ms": 0.29920000000015534
+    },
+    {
+      "caso": "complete",
+      "ronda": 38,
+      "posicion": 4,
+      "duracion_ms": 0.23159999999984393
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 38,
+      "posicion": 5,
+      "duracion_ms": 0.3064999999999145
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 39,
+      "posicion": 1,
+      "duracion_ms": 0.2030000000002019
+    },
+    {
+      "caso": "mixed",
+      "ronda": 39,
+      "posicion": 2,
+      "duracion_ms": 0.3100000000001728
+    },
+    {
+      "caso": "complete",
+      "ronda": 39,
+      "posicion": 3,
+      "duracion_ms": 0.23699999999985266
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 39,
+      "posicion": 4,
+      "duracion_ms": 0.26510000000007494
+    },
+    {
+      "caso": "partial",
+      "ronda": 39,
+      "posicion": 5,
+      "duracion_ms": 0.27909999999997126
+    },
+    {
+      "caso": "mixed",
+      "ronda": 40,
+      "posicion": 1,
+      "duracion_ms": 0.39079999999989923
+    },
+    {
+      "caso": "complete",
+      "ronda": 40,
+      "posicion": 2,
+      "duracion_ms": 0.24450000000001637
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 40,
+      "posicion": 3,
+      "duracion_ms": 0.358600000000024
+    },
+    {
+      "caso": "partial",
+      "ronda": 40,
+      "posicion": 4,
+      "duracion_ms": 0.23270000000002256
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 40,
+      "posicion": 5,
+      "duracion_ms": 0.19699999999988904
+    },
+    {
+      "caso": "complete",
+      "ronda": 41,
+      "posicion": 1,
+      "duracion_ms": 0.2863999999999578
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 41,
+      "posicion": 2,
+      "duracion_ms": 0.3265000000001237
+    },
+    {
+      "caso": "partial",
+      "ronda": 41,
+      "posicion": 3,
+      "duracion_ms": 0.22900000000004184
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 41,
+      "posicion": 4,
+      "duracion_ms": 0.2516000000000531
+    },
+    {
+      "caso": "mixed",
+      "ronda": 41,
+      "posicion": 5,
+      "duracion_ms": 1.3903000000000247
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 42,
+      "posicion": 1,
+      "duracion_ms": 0.49680000000012114
+    },
+    {
+      "caso": "partial",
+      "ronda": 42,
+      "posicion": 2,
+      "duracion_ms": 0.22300000000018372
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 42,
+      "posicion": 3,
+      "duracion_ms": 0.18770000000017717
+    },
+    {
+      "caso": "mixed",
+      "ronda": 42,
+      "posicion": 4,
+      "duracion_ms": 0.3404000000000451
+    },
+    {
+      "caso": "complete",
+      "ronda": 42,
+      "posicion": 5,
+      "duracion_ms": 0.22749999999996362
+    },
+    {
+      "caso": "partial",
+      "ronda": 43,
+      "posicion": 1,
+      "duracion_ms": 0.20709999999985484
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 43,
+      "posicion": 2,
+      "duracion_ms": 0.18370000000004438
+    },
+    {
+      "caso": "mixed",
+      "ronda": 43,
+      "posicion": 3,
+      "duracion_ms": 0.2901999999999134
+    },
+    {
+      "caso": "complete",
+      "ronda": 43,
+      "posicion": 4,
+      "duracion_ms": 0.22260000000005675
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 43,
+      "posicion": 5,
+      "duracion_ms": 0.23939999999993233
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 44,
+      "posicion": 1,
+      "duracion_ms": 0.23849999999993088
+    },
+    {
+      "caso": "mixed",
+      "ronda": 44,
+      "posicion": 2,
+      "duracion_ms": 0.29520000000002256
+    },
+    {
+      "caso": "complete",
+      "ronda": 44,
+      "posicion": 3,
+      "duracion_ms": 0.22249999999985448
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 44,
+      "posicion": 4,
+      "duracion_ms": 0.5161000000000513
+    },
+    {
+      "caso": "partial",
+      "ronda": 44,
+      "posicion": 5,
+      "duracion_ms": 0.24289999999996326
+    },
+    {
+      "caso": "mixed",
+      "ronda": 45,
+      "posicion": 1,
+      "duracion_ms": 0.4260999999999058
+    },
+    {
+      "caso": "complete",
+      "ronda": 45,
+      "posicion": 2,
+      "duracion_ms": 0.2523999999998523
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 45,
+      "posicion": 3,
+      "duracion_ms": 0.24700000000007094
+    },
+    {
+      "caso": "partial",
+      "ronda": 45,
+      "posicion": 4,
+      "duracion_ms": 0.21659999999997126
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 45,
+      "posicion": 5,
+      "duracion_ms": 0.19089999999982865
+    },
+    {
+      "caso": "complete",
+      "ronda": 46,
+      "posicion": 1,
+      "duracion_ms": 0.24260000000003856
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 46,
+      "posicion": 2,
+      "duracion_ms": 0.23959999999988213
+    },
+    {
+      "caso": "partial",
+      "ronda": 46,
+      "posicion": 3,
+      "duracion_ms": 0.20879999999988286
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 46,
+      "posicion": 4,
+      "duracion_ms": 0.19139999999993051
+    },
+    {
+      "caso": "mixed",
+      "ronda": 46,
+      "posicion": 5,
+      "duracion_ms": 0.3324999999999818
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 47,
+      "posicion": 1,
+      "duracion_ms": 0.31130000000007385
+    },
+    {
+      "caso": "partial",
+      "ronda": 47,
+      "posicion": 2,
+      "duracion_ms": 0.21780000000012478
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 47,
+      "posicion": 3,
+      "duracion_ms": 0.1915000000001328
+    },
+    {
+      "caso": "mixed",
+      "ronda": 47,
+      "posicion": 4,
+      "duracion_ms": 1.4682999999999993
+    },
+    {
+      "caso": "complete",
+      "ronda": 47,
+      "posicion": 5,
+      "duracion_ms": 0.6669999999999163
+    },
+    {
+      "caso": "partial",
+      "ronda": 48,
+      "posicion": 1,
+      "duracion_ms": 0.2154000000000451
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 48,
+      "posicion": 2,
+      "duracion_ms": 0.3026999999999589
+    },
+    {
+      "caso": "mixed",
+      "ronda": 48,
+      "posicion": 3,
+      "duracion_ms": 0.29970000000002983
+    },
+    {
+      "caso": "complete",
+      "ronda": 48,
+      "posicion": 4,
+      "duracion_ms": 0.23469999999997526
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 48,
+      "posicion": 5,
+      "duracion_ms": 0.2436999999999898
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 49,
+      "posicion": 1,
+      "duracion_ms": 0.18810000000007676
+    },
+    {
+      "caso": "mixed",
+      "ronda": 49,
+      "posicion": 2,
+      "duracion_ms": 0.3082999999999174
+    },
+    {
+      "caso": "complete",
+      "ronda": 49,
+      "posicion": 3,
+      "duracion_ms": 0.2258999999999105
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 49,
+      "posicion": 4,
+      "duracion_ms": 0.24659999999994398
+    },
+    {
+      "caso": "partial",
+      "ronda": 49,
+      "posicion": 5,
+      "duracion_ms": 0.21680000000014843
+    },
+    {
+      "caso": "mixed",
+      "ronda": 50,
+      "posicion": 1,
+      "duracion_ms": 0.4029000000000451
+    },
+    {
+      "caso": "complete",
+      "ronda": 50,
+      "posicion": 2,
+      "duracion_ms": 0.46270000000004075
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 50,
+      "posicion": 3,
+      "duracion_ms": 0.26729999999997744
+    },
+    {
+      "caso": "partial",
+      "ronda": 50,
+      "posicion": 4,
+      "duracion_ms": 0.2119000000000142
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 50,
+      "posicion": 5,
+      "duracion_ms": 0.1874000000000251
+    },
+    {
+      "caso": "complete",
+      "ronda": 51,
+      "posicion": 1,
+      "duracion_ms": 0.2238999999999578
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 51,
+      "posicion": 2,
+      "duracion_ms": 0.2515000000000782
+    },
+    {
+      "caso": "partial",
+      "ronda": 51,
+      "posicion": 3,
+      "duracion_ms": 0.20700000000010732
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 51,
+      "posicion": 4,
+      "duracion_ms": 0.18290000000001783
+    },
+    {
+      "caso": "mixed",
+      "ronda": 51,
+      "posicion": 5,
+      "duracion_ms": 0.33960000000001855
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 52,
+      "posicion": 1,
+      "duracion_ms": 0.24659999999994398
+    },
+    {
+      "caso": "partial",
+      "ronda": 52,
+      "posicion": 2,
+      "duracion_ms": 0.2133000000001175
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 52,
+      "posicion": 3,
+      "duracion_ms": 0.19410000000016225
+    },
+    {
+      "caso": "mixed",
+      "ronda": 52,
+      "posicion": 4,
+      "duracion_ms": 0.29140000000006694
+    },
+    {
+      "caso": "complete",
+      "ronda": 52,
+      "posicion": 5,
+      "duracion_ms": 0.25870000000008986
+    },
+    {
+      "caso": "partial",
+      "ronda": 53,
+      "posicion": 1,
+      "duracion_ms": 0.2074000000000069
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 53,
+      "posicion": 2,
+      "duracion_ms": 0.231899999999996
+    },
+    {
+      "caso": "mixed",
+      "ronda": 53,
+      "posicion": 3,
+      "duracion_ms": 0.3829000000000633
+    },
+    {
+      "caso": "complete",
+      "ronda": 53,
+      "posicion": 4,
+      "duracion_ms": 0.3250000000000455
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 53,
+      "posicion": 5,
+      "duracion_ms": 0.27549999999996544
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 54,
+      "posicion": 1,
+      "duracion_ms": 0.18219999999996617
+    },
+    {
+      "caso": "mixed",
+      "ronda": 54,
+      "posicion": 2,
+      "duracion_ms": 0.29110000000014224
+    },
+    {
+      "caso": "complete",
+      "ronda": 54,
+      "posicion": 3,
+      "duracion_ms": 0.2177999999998974
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 54,
+      "posicion": 4,
+      "duracion_ms": 0.3140000000000782
+    },
+    {
+      "caso": "partial",
+      "ronda": 54,
+      "posicion": 5,
+      "duracion_ms": 0.2460999999998421
+    },
+    {
+      "caso": "mixed",
+      "ronda": 55,
+      "posicion": 1,
+      "duracion_ms": 0.2906999999997879
+    },
+    {
+      "caso": "complete",
+      "ronda": 55,
+      "posicion": 2,
+      "duracion_ms": 0.2196000000001277
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 55,
+      "posicion": 3,
+      "duracion_ms": 0.23859999999990578
+    },
+    {
+      "caso": "partial",
+      "ronda": 55,
+      "posicion": 4,
+      "duracion_ms": 0.24329999999986285
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 55,
+      "posicion": 5,
+      "duracion_ms": 0.20699999999987995
+    },
+    {
+      "caso": "complete",
+      "ronda": 56,
+      "posicion": 1,
+      "duracion_ms": 0.2392000000002099
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 56,
+      "posicion": 2,
+      "duracion_ms": 0.2513000000001284
+    },
+    {
+      "caso": "partial",
+      "ronda": 56,
+      "posicion": 3,
+      "duracion_ms": 0.20240000000012515
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 56,
+      "posicion": 4,
+      "duracion_ms": 0.18660000000022592
+    },
+    {
+      "caso": "mixed",
+      "ronda": 56,
+      "posicion": 5,
+      "duracion_ms": 0.29379999999991924
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 57,
+      "posicion": 1,
+      "duracion_ms": 0.23939999999993233
+    },
+    {
+      "caso": "partial",
+      "ronda": 57,
+      "posicion": 2,
+      "duracion_ms": 0.20240000000012515
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 57,
+      "posicion": 3,
+      "duracion_ms": 0.18399999999996908
+    },
+    {
+      "caso": "mixed",
+      "ronda": 57,
+      "posicion": 4,
+      "duracion_ms": 0.29539999999997235
+    },
+    {
+      "caso": "complete",
+      "ronda": 57,
+      "posicion": 5,
+      "duracion_ms": 0.22839999999996508
+    },
+    {
+      "caso": "partial",
+      "ronda": 58,
+      "posicion": 1,
+      "duracion_ms": 0.2037000000000262
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 58,
+      "posicion": 2,
+      "duracion_ms": 0.1877999999999247
+    },
+    {
+      "caso": "mixed",
+      "ronda": 58,
+      "posicion": 3,
+      "duracion_ms": 0.3048999999998614
+    },
+    {
+      "caso": "complete",
+      "ronda": 58,
+      "posicion": 4,
+      "duracion_ms": 0.23260000000004766
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 58,
+      "posicion": 5,
+      "duracion_ms": 0.2441999999998643
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 59,
+      "posicion": 1,
+      "duracion_ms": 0.18610000000012406
+    },
+    {
+      "caso": "mixed",
+      "ronda": 59,
+      "posicion": 2,
+      "duracion_ms": 0.41219999999998436
+    },
+    {
+      "caso": "complete",
+      "ronda": 59,
+      "posicion": 3,
+      "duracion_ms": 1.082400000000007
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 59,
+      "posicion": 4,
+      "duracion_ms": 0.26310000000012224
+    },
+    {
+      "caso": "partial",
+      "ronda": 59,
+      "posicion": 5,
+      "duracion_ms": 0.20100000000002183
+    },
+    {
+      "caso": "mixed",
+      "ronda": 60,
+      "posicion": 1,
+      "duracion_ms": 0.28939999999988686
+    },
+    {
+      "caso": "complete",
+      "ronda": 60,
+      "posicion": 2,
+      "duracion_ms": 0.21780000000012478
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 60,
+      "posicion": 3,
+      "duracion_ms": 0.24090000000001055
+    },
+    {
+      "caso": "partial",
+      "ronda": 60,
+      "posicion": 4,
+      "duracion_ms": 0.20319999999992433
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 60,
+      "posicion": 5,
+      "duracion_ms": 0.1856000000000222
+    },
+    {
+      "caso": "complete",
+      "ronda": 61,
+      "posicion": 1,
+      "duracion_ms": 0.22790000000009059
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 61,
+      "posicion": 2,
+      "duracion_ms": 0.2520000000001801
+    },
+    {
+      "caso": "partial",
+      "ronda": 61,
+      "posicion": 3,
+      "duracion_ms": 0.20469999999977517
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 61,
+      "posicion": 4,
+      "duracion_ms": 0.189200000000028
+    },
+    {
+      "caso": "mixed",
+      "ronda": 61,
+      "posicion": 5,
+      "duracion_ms": 0.294399999999996
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 62,
+      "posicion": 1,
+      "duracion_ms": 0.25020000000017717
+    },
+    {
+      "caso": "partial",
+      "ronda": 62,
+      "posicion": 2,
+      "duracion_ms": 0.25280000000020664
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 62,
+      "posicion": 3,
+      "duracion_ms": 0.19229999999993197
+    },
+    {
+      "caso": "mixed",
+      "ronda": 62,
+      "posicion": 4,
+      "duracion_ms": 0.4575999999999567
+    },
+    {
+      "caso": "complete",
+      "ronda": 62,
+      "posicion": 5,
+      "duracion_ms": 0.3242000000000189
+    },
+    {
+      "caso": "partial",
+      "ronda": 63,
+      "posicion": 1,
+      "duracion_ms": 0.21749999999997272
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 63,
+      "posicion": 2,
+      "duracion_ms": 0.18489999999997053
+    },
+    {
+      "caso": "mixed",
+      "ronda": 63,
+      "posicion": 3,
+      "duracion_ms": 0.30290000000013606
+    },
+    {
+      "caso": "complete",
+      "ronda": 63,
+      "posicion": 4,
+      "duracion_ms": 0.2297000000000935
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 63,
+      "posicion": 5,
+      "duracion_ms": 0.24899999999979627
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 64,
+      "posicion": 1,
+      "duracion_ms": 0.18950000000018008
+    },
+    {
+      "caso": "mixed",
+      "ronda": 64,
+      "posicion": 2,
+      "duracion_ms": 0.3352999999999611
+    },
+    {
+      "caso": "complete",
+      "ronda": 64,
+      "posicion": 3,
+      "duracion_ms": 0.23169999999981883
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 64,
+      "posicion": 4,
+      "duracion_ms": 0.4761000000000877
+    },
+    {
+      "caso": "partial",
+      "ronda": 64,
+      "posicion": 5,
+      "duracion_ms": 0.23550000000000182
+    },
+    {
+      "caso": "mixed",
+      "ronda": 65,
+      "posicion": 1,
+      "duracion_ms": 0.32550000000014734
+    },
+    {
+      "caso": "complete",
+      "ronda": 65,
+      "posicion": 2,
+      "duracion_ms": 0.2314000000001215
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 65,
+      "posicion": 3,
+      "duracion_ms": 1.0511999999998807
+    },
+    {
+      "caso": "partial",
+      "ronda": 65,
+      "posicion": 4,
+      "duracion_ms": 0.23660000000018044
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 65,
+      "posicion": 5,
+      "duracion_ms": 0.1814999999999145
+    },
+    {
+      "caso": "complete",
+      "ronda": 66,
+      "posicion": 1,
+      "duracion_ms": 0.22230000000013206
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 66,
+      "posicion": 2,
+      "duracion_ms": 0.24360000000001492
+    },
+    {
+      "caso": "partial",
+      "ronda": 66,
+      "posicion": 3,
+      "duracion_ms": 0.2036000000000513
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 66,
+      "posicion": 4,
+      "duracion_ms": 0.20109999999999673
+    },
+    {
+      "caso": "mixed",
+      "ronda": 66,
+      "posicion": 5,
+      "duracion_ms": 0.28880000000003747
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 67,
+      "posicion": 1,
+      "duracion_ms": 0.24090000000001055
+    },
+    {
+      "caso": "partial",
+      "ronda": 67,
+      "posicion": 2,
+      "duracion_ms": 0.20959999999990941
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 67,
+      "posicion": 3,
+      "duracion_ms": 0.1873000000000502
+    },
+    {
+      "caso": "mixed",
+      "ronda": 67,
+      "posicion": 4,
+      "duracion_ms": 0.31080000000019936
+    },
+    {
+      "caso": "complete",
+      "ronda": 67,
+      "posicion": 5,
+      "duracion_ms": 0.22510000000011132
+    },
+    {
+      "caso": "partial",
+      "ronda": 68,
+      "posicion": 1,
+      "duracion_ms": 0.20590000000015607
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 68,
+      "posicion": 2,
+      "duracion_ms": 0.18619999999987158
+    },
+    {
+      "caso": "mixed",
+      "ronda": 68,
+      "posicion": 3,
+      "duracion_ms": 0.2901000000001659
+    },
+    {
+      "caso": "complete",
+      "ronda": 68,
+      "posicion": 4,
+      "duracion_ms": 0.22159999999985303
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 68,
+      "posicion": 5,
+      "duracion_ms": 0.31940000000008695
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 69,
+      "posicion": 1,
+      "duracion_ms": 0.1893999999999778
+    },
+    {
+      "caso": "mixed",
+      "ronda": 69,
+      "posicion": 2,
+      "duracion_ms": 0.297800000000052
+    },
+    {
+      "caso": "complete",
+      "ronda": 69,
+      "posicion": 3,
+      "duracion_ms": 0.22480000000018663
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 69,
+      "posicion": 4,
+      "duracion_ms": 0.24720000000002074
+    },
+    {
+      "caso": "partial",
+      "ronda": 69,
+      "posicion": 5,
+      "duracion_ms": 0.3453999999999269
+    },
+    {
+      "caso": "mixed",
+      "ronda": 70,
+      "posicion": 1,
+      "duracion_ms": 0.43000000000006366
+    },
+    {
+      "caso": "complete",
+      "ronda": 70,
+      "posicion": 2,
+      "duracion_ms": 0.3424999999999727
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 70,
+      "posicion": 3,
+      "duracion_ms": 0.2578999999998359
+    },
+    {
+      "caso": "partial",
+      "ronda": 70,
+      "posicion": 4,
+      "duracion_ms": 0.2142999999998665
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 70,
+      "posicion": 5,
+      "duracion_ms": 0.18370000000004438
+    },
+    {
+      "caso": "complete",
+      "ronda": 71,
+      "posicion": 1,
+      "duracion_ms": 0.22460000000000946
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 71,
+      "posicion": 2,
+      "duracion_ms": 0.2600999999999658
+    },
+    {
+      "caso": "partial",
+      "ronda": 71,
+      "posicion": 3,
+      "duracion_ms": 0.20459999999980027
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 71,
+      "posicion": 4,
+      "duracion_ms": 0.21149999999988722
+    },
+    {
+      "caso": "mixed",
+      "ronda": 71,
+      "posicion": 5,
+      "duracion_ms": 1.1308999999998832
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 72,
+      "posicion": 1,
+      "duracion_ms": 0.25549999999998363
+    },
+    {
+      "caso": "partial",
+      "ronda": 72,
+      "posicion": 2,
+      "duracion_ms": 0.2115000000001146
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 72,
+      "posicion": 3,
+      "duracion_ms": 0.1775000000000091
+    },
+    {
+      "caso": "mixed",
+      "ronda": 72,
+      "posicion": 4,
+      "duracion_ms": 0.28700000000003456
+    },
+    {
+      "caso": "complete",
+      "ronda": 72,
+      "posicion": 5,
+      "duracion_ms": 0.22510000000011132
+    },
+    {
+      "caso": "partial",
+      "ronda": 73,
+      "posicion": 1,
+      "duracion_ms": 0.29349999999999454
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 73,
+      "posicion": 2,
+      "duracion_ms": 0.24509999999986576
+    },
+    {
+      "caso": "mixed",
+      "ronda": 73,
+      "posicion": 3,
+      "duracion_ms": 0.2980999999999767
+    },
+    {
+      "caso": "complete",
+      "ronda": 73,
+      "posicion": 4,
+      "duracion_ms": 0.2241999999998825
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 73,
+      "posicion": 5,
+      "duracion_ms": 0.2422999999998865
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 74,
+      "posicion": 1,
+      "duracion_ms": 0.18370000000004438
+    },
+    {
+      "caso": "mixed",
+      "ronda": 74,
+      "posicion": 2,
+      "duracion_ms": 0.2877000000000862
+    },
+    {
+      "caso": "complete",
+      "ronda": 74,
+      "posicion": 3,
+      "duracion_ms": 0.2198000000000775
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 74,
+      "posicion": 4,
+      "duracion_ms": 0.24540000000001783
+    },
+    {
+      "caso": "partial",
+      "ronda": 74,
+      "posicion": 5,
+      "duracion_ms": 0.22460000000000946
+    },
+    {
+      "caso": "mixed",
+      "ronda": 75,
+      "posicion": 1,
+      "duracion_ms": 0.3180999999999585
+    },
+    {
+      "caso": "complete",
+      "ronda": 75,
+      "posicion": 2,
+      "duracion_ms": 0.22490000000016153
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 75,
+      "posicion": 3,
+      "duracion_ms": 0.24070000000006075
+    },
+    {
+      "caso": "partial",
+      "ronda": 75,
+      "posicion": 4,
+      "duracion_ms": 0.20499999999992724
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 75,
+      "posicion": 5,
+      "duracion_ms": 0.1811999999999898
+    },
+    {
+      "caso": "complete",
+      "ronda": 76,
+      "posicion": 1,
+      "duracion_ms": 0.2154000000000451
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 76,
+      "posicion": 2,
+      "duracion_ms": 0.2623000000000957
+    },
+    {
+      "caso": "partial",
+      "ronda": 76,
+      "posicion": 3,
+      "duracion_ms": 0.22729999999978645
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 76,
+      "posicion": 4,
+      "duracion_ms": 0.18869999999992615
+    },
+    {
+      "caso": "mixed",
+      "ronda": 76,
+      "posicion": 5,
+      "duracion_ms": 0.3505000000000109
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 77,
+      "posicion": 1,
+      "duracion_ms": 0.25070000000005166
+    },
+    {
+      "caso": "partial",
+      "ronda": 77,
+      "posicion": 2,
+      "duracion_ms": 0.2055000000000291
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 77,
+      "posicion": 3,
+      "duracion_ms": 0.19650000000001455
+    },
+    {
+      "caso": "mixed",
+      "ronda": 77,
+      "posicion": 4,
+      "duracion_ms": 1.4501000000000204
+    },
+    {
+      "caso": "complete",
+      "ronda": 77,
+      "posicion": 5,
+      "duracion_ms": 0.2667999999998756
+    },
+    {
+      "caso": "partial",
+      "ronda": 78,
+      "posicion": 1,
+      "duracion_ms": 0.20409999999992579
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 78,
+      "posicion": 2,
+      "duracion_ms": 0.179300000000012
+    },
+    {
+      "caso": "mixed",
+      "ronda": 78,
+      "posicion": 3,
+      "duracion_ms": 0.2846999999999298
+    },
+    {
+      "caso": "complete",
+      "ronda": 78,
+      "posicion": 4,
+      "duracion_ms": 0.22080000000005384
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 78,
+      "posicion": 5,
+      "duracion_ms": 0.28890000000001237
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 79,
+      "posicion": 1,
+      "duracion_ms": 0.19659999999998945
+    },
+    {
+      "caso": "mixed",
+      "ronda": 79,
+      "posicion": 2,
+      "duracion_ms": 0.28959999999983665
+    },
+    {
+      "caso": "complete",
+      "ronda": 79,
+      "posicion": 3,
+      "duracion_ms": 0.2661000000000513
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 79,
+      "posicion": 4,
+      "duracion_ms": 0.2499000000000251
+    },
+    {
+      "caso": "partial",
+      "ronda": 79,
+      "posicion": 5,
+      "duracion_ms": 0.20990000000006148
+    },
+    {
+      "caso": "mixed",
+      "ronda": 80,
+      "posicion": 1,
+      "duracion_ms": 0.2946999999999207
+    },
+    {
+      "caso": "complete",
+      "ronda": 80,
+      "posicion": 2,
+      "duracion_ms": 0.22749999999996362
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 80,
+      "posicion": 3,
+      "duracion_ms": 0.2439999999999145
+    },
+    {
+      "caso": "partial",
+      "ronda": 80,
+      "posicion": 4,
+      "duracion_ms": 0.20760000000018408
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 80,
+      "posicion": 5,
+      "duracion_ms": 0.18450000000007094
+    },
+    {
+      "caso": "complete",
+      "ronda": 81,
+      "posicion": 1,
+      "duracion_ms": 0.2198000000000775
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 81,
+      "posicion": 2,
+      "duracion_ms": 0.24569999999994252
+    },
+    {
+      "caso": "partial",
+      "ronda": 81,
+      "posicion": 3,
+      "duracion_ms": 0.2033000000001266
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 81,
+      "posicion": 4,
+      "duracion_ms": 0.18219999999996617
+    },
+    {
+      "caso": "mixed",
+      "ronda": 81,
+      "posicion": 5,
+      "duracion_ms": 0.29579999999987194
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 82,
+      "posicion": 1,
+      "duracion_ms": 0.27319999999986067
+    },
+    {
+      "caso": "partial",
+      "ronda": 82,
+      "posicion": 2,
+      "duracion_ms": 0.2322999999998956
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 82,
+      "posicion": 3,
+      "duracion_ms": 0.19129999999995562
+    },
+    {
+      "caso": "mixed",
+      "ronda": 82,
+      "posicion": 4,
+      "duracion_ms": 0.29539999999997235
+    },
+    {
+      "caso": "complete",
+      "ronda": 82,
+      "posicion": 5,
+      "duracion_ms": 0.25310000000013133
+    },
+    {
+      "caso": "partial",
+      "ronda": 83,
+      "posicion": 1,
+      "duracion_ms": 0.21069999999986067
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 83,
+      "posicion": 2,
+      "duracion_ms": 0.19029999999997926
+    },
+    {
+      "caso": "mixed",
+      "ronda": 83,
+      "posicion": 3,
+      "duracion_ms": 0.2900999999999385
+    },
+    {
+      "caso": "complete",
+      "ronda": 83,
+      "posicion": 4,
+      "duracion_ms": 1.0272999999999683
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 83,
+      "posicion": 5,
+      "duracion_ms": 0.25900000000001455
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 84,
+      "posicion": 1,
+      "duracion_ms": 0.1775000000000091
+    },
+    {
+      "caso": "mixed",
+      "ronda": 84,
+      "posicion": 2,
+      "duracion_ms": 0.2826000000000022
+    },
+    {
+      "caso": "complete",
+      "ronda": 84,
+      "posicion": 3,
+      "duracion_ms": 0.3765000000000782
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 84,
+      "posicion": 4,
+      "duracion_ms": 0.39599999999995816
+    },
+    {
+      "caso": "partial",
+      "ronda": 84,
+      "posicion": 5,
+      "duracion_ms": 0.2500999999999749
+    },
+    {
+      "caso": "mixed",
+      "ronda": 85,
+      "posicion": 1,
+      "duracion_ms": 0.2999999999999545
+    },
+    {
+      "caso": "complete",
+      "ronda": 85,
+      "posicion": 2,
+      "duracion_ms": 0.27120000000013533
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 85,
+      "posicion": 3,
+      "duracion_ms": 0.2565999999999349
+    },
+    {
+      "caso": "partial",
+      "ronda": 85,
+      "posicion": 4,
+      "duracion_ms": 0.23250000000007276
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 85,
+      "posicion": 5,
+      "duracion_ms": 0.19539999999983593
+    },
+    {
+      "caso": "complete",
+      "ronda": 86,
+      "posicion": 1,
+      "duracion_ms": 0.23340000000007421
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 86,
+      "posicion": 2,
+      "duracion_ms": 0.24430000000006658
+    },
+    {
+      "caso": "partial",
+      "ronda": 86,
+      "posicion": 3,
+      "duracion_ms": 0.20839999999998327
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 86,
+      "posicion": 4,
+      "duracion_ms": 0.2321999999999207
+    },
+    {
+      "caso": "mixed",
+      "ronda": 86,
+      "posicion": 5,
+      "duracion_ms": 0.34979999999995925
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 87,
+      "posicion": 1,
+      "duracion_ms": 0.30120000000010805
+    },
+    {
+      "caso": "partial",
+      "ronda": 87,
+      "posicion": 2,
+      "duracion_ms": 0.27759999999989304
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 87,
+      "posicion": 3,
+      "duracion_ms": 0.24280000000021573
+    },
+    {
+      "caso": "mixed",
+      "ronda": 87,
+      "posicion": 4,
+      "duracion_ms": 0.3813000000000102
+    },
+    {
+      "caso": "complete",
+      "ronda": 87,
+      "posicion": 5,
+      "duracion_ms": 0.2414000000001124
+    },
+    {
+      "caso": "partial",
+      "ronda": 88,
+      "posicion": 1,
+      "duracion_ms": 0.21219999999993888
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 88,
+      "posicion": 2,
+      "duracion_ms": 0.18190000000004147
+    },
+    {
+      "caso": "mixed",
+      "ronda": 88,
+      "posicion": 3,
+      "duracion_ms": 0.42420000000015534
+    },
+    {
+      "caso": "complete",
+      "ronda": 88,
+      "posicion": 4,
+      "duracion_ms": 0.24909999999999854
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 88,
+      "posicion": 5,
+      "duracion_ms": 0.24839999999994689
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 89,
+      "posicion": 1,
+      "duracion_ms": 0.23840000000018335
+    },
+    {
+      "caso": "mixed",
+      "ronda": 89,
+      "posicion": 2,
+      "duracion_ms": 0.2981999999999516
+    },
+    {
+      "caso": "complete",
+      "ronda": 89,
+      "posicion": 3,
+      "duracion_ms": 0.23260000000004766
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 89,
+      "posicion": 4,
+      "duracion_ms": 1.0745999999999185
+    },
+    {
+      "caso": "partial",
+      "ronda": 89,
+      "posicion": 5,
+      "duracion_ms": 0.23040000000014516
+    },
+    {
+      "caso": "mixed",
+      "ronda": 90,
+      "posicion": 1,
+      "duracion_ms": 0.3548000000000684
+    },
+    {
+      "caso": "complete",
+      "ronda": 90,
+      "posicion": 2,
+      "duracion_ms": 0.22979999999984102
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 90,
+      "posicion": 3,
+      "duracion_ms": 0.27880000000004657
+    },
+    {
+      "caso": "partial",
+      "ronda": 90,
+      "posicion": 4,
+      "duracion_ms": 0.25520000000005894
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 90,
+      "posicion": 5,
+      "duracion_ms": 0.18910000000005311
+    },
+    {
+      "caso": "complete",
+      "ronda": 91,
+      "posicion": 1,
+      "duracion_ms": 0.21829999999999927
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 91,
+      "posicion": 2,
+      "duracion_ms": 0.4861000000000786
+    },
+    {
+      "caso": "partial",
+      "ronda": 91,
+      "posicion": 3,
+      "duracion_ms": 0.24230000000011387
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 91,
+      "posicion": 4,
+      "duracion_ms": 0.19640000000003965
+    },
+    {
+      "caso": "mixed",
+      "ronda": 91,
+      "posicion": 5,
+      "duracion_ms": 0.3030999999998585
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 92,
+      "posicion": 1,
+      "duracion_ms": 0.4132999999999356
+    },
+    {
+      "caso": "partial",
+      "ronda": 92,
+      "posicion": 2,
+      "duracion_ms": 0.21630000000004657
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 92,
+      "posicion": 3,
+      "duracion_ms": 0.2159999999998945
+    },
+    {
+      "caso": "mixed",
+      "ronda": 92,
+      "posicion": 4,
+      "duracion_ms": 0.2962999999999738
+    },
+    {
+      "caso": "complete",
+      "ronda": 92,
+      "posicion": 5,
+      "duracion_ms": 0.2838000000001557
+    },
+    {
+      "caso": "partial",
+      "ronda": 93,
+      "posicion": 1,
+      "duracion_ms": 0.3453999999999269
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 93,
+      "posicion": 2,
+      "duracion_ms": 0.20080000000007203
+    },
+    {
+      "caso": "mixed",
+      "ronda": 93,
+      "posicion": 3,
+      "duracion_ms": 0.28559999999993124
+    },
+    {
+      "caso": "complete",
+      "ronda": 93,
+      "posicion": 4,
+      "duracion_ms": 0.22299999999995634
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 93,
+      "posicion": 5,
+      "duracion_ms": 0.24579999999991742
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 94,
+      "posicion": 1,
+      "duracion_ms": 0.19539999999983593
+    },
+    {
+      "caso": "mixed",
+      "ronda": 94,
+      "posicion": 2,
+      "duracion_ms": 0.2943000000000211
+    },
+    {
+      "caso": "complete",
+      "ronda": 94,
+      "posicion": 3,
+      "duracion_ms": 0.23540000000002692
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 94,
+      "posicion": 4,
+      "duracion_ms": 0.23729999999977736
+    },
+    {
+      "caso": "partial",
+      "ronda": 94,
+      "posicion": 5,
+      "duracion_ms": 0.21050000000013824
+    },
+    {
+      "caso": "mixed",
+      "ronda": 95,
+      "posicion": 1,
+      "duracion_ms": 0.28759999999988395
+    },
+    {
+      "caso": "complete",
+      "ronda": 95,
+      "posicion": 2,
+      "duracion_ms": 0.22749999999996362
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 95,
+      "posicion": 3,
+      "duracion_ms": 0.25469999999995707
+    },
+    {
+      "caso": "partial",
+      "ronda": 95,
+      "posicion": 4,
+      "duracion_ms": 0.33169999999995525
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 95,
+      "posicion": 5,
+      "duracion_ms": 0.22700000000008913
+    },
+    {
+      "caso": "complete",
+      "ronda": 96,
+      "posicion": 1,
+      "duracion_ms": 0.22050000000012915
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 96,
+      "posicion": 2,
+      "duracion_ms": 0.24860000000012406
+    },
+    {
+      "caso": "partial",
+      "ronda": 96,
+      "posicion": 3,
+      "duracion_ms": 0.20269999999982247
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 96,
+      "posicion": 4,
+      "duracion_ms": 0.19450000000006185
+    },
+    {
+      "caso": "mixed",
+      "ronda": 96,
+      "posicion": 5,
+      "duracion_ms": 0.30189999999993233
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 97,
+      "posicion": 1,
+      "duracion_ms": 0.24649999999996908
+    },
+    {
+      "caso": "partial",
+      "ronda": 97,
+      "posicion": 2,
+      "duracion_ms": 0.20500000000015461
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 97,
+      "posicion": 3,
+      "duracion_ms": 0.1814999999999145
+    },
+    {
+      "caso": "mixed",
+      "ronda": 97,
+      "posicion": 4,
+      "duracion_ms": 0.3103000000000975
+    },
+    {
+      "caso": "complete",
+      "ronda": 97,
+      "posicion": 5,
+      "duracion_ms": 0.23499999999989996
+    },
+    {
+      "caso": "partial",
+      "ronda": 98,
+      "posicion": 1,
+      "duracion_ms": 0.26060000000006767
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 98,
+      "posicion": 2,
+      "duracion_ms": 0.2769999999998163
+    },
+    {
+      "caso": "mixed",
+      "ronda": 98,
+      "posicion": 3,
+      "duracion_ms": 0.5286999999998443
+    },
+    {
+      "caso": "complete",
+      "ronda": 98,
+      "posicion": 4,
+      "duracion_ms": 0.25710000000003674
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 98,
+      "posicion": 5,
+      "duracion_ms": 0.24879999999984648
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 99,
+      "posicion": 1,
+      "duracion_ms": 0.1956000000000131
+    },
+    {
+      "caso": "mixed",
+      "ronda": 99,
+      "posicion": 2,
+      "duracion_ms": 0.3085000000000946
+    },
+    {
+      "caso": "complete",
+      "ronda": 99,
+      "posicion": 3,
+      "duracion_ms": 0.21839999999997417
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 99,
+      "posicion": 4,
+      "duracion_ms": 0.2584999999999127
+    },
+    {
+      "caso": "partial",
+      "ronda": 99,
+      "posicion": 5,
+      "duracion_ms": 0.21479999999996835
+    },
+    {
+      "caso": "mixed",
+      "ronda": 100,
+      "posicion": 1,
+      "duracion_ms": 0.28919999999993706
+    },
+    {
+      "caso": "complete",
+      "ronda": 100,
+      "posicion": 2,
+      "duracion_ms": 0.22230000000013206
+    },
+    {
+      "caso": "multiple-sites",
+      "ronda": 100,
+      "posicion": 3,
+      "duracion_ms": 0.24700000000007094
+    },
+    {
+      "caso": "partial",
+      "ronda": 100,
+      "posicion": 4,
+      "duracion_ms": 0.20260000000007494
+    },
+    {
+      "caso": "no-supply",
+      "ronda": 100,
+      "posicion": 5,
+      "duracion_ms": 0.1776999999999589
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "key": "complete",
+    "name": "01 · Cobertura completa",
+    "warehouse": "PAE_RM_035",
+    "items": [{ "product": "Ciruela", "quantity": 200 }],
+    "expected": [{ "product": "Ciruela", "proposed": 200, "shortage": 0 }]
+  },
+  {
+    "key": "multiple-sites",
+    "name": "02 · Varios predios de origen",
+    "warehouse": "PAE_RM_020",
+    "items": [{ "product": "Naranja", "quantity": 1000 }],
+    "expected": [{ "product": "Naranja", "proposed": 1000, "shortage": 0 }]
+  },
+  {
+    "key": "partial",
+    "name": "03 · Cobertura parcial",
+    "warehouse": "PAE_RM_006",
+    "items": [{ "product": "Cereza", "quantity": 800 }],
+    "expected": [{ "product": "Cereza", "proposed": 450, "shortage": 350 }]
+  },
+  {
+    "key": "no-supply",
+    "name": "04 · Sin oferta disponible",
+    "warehouse": "PAE_RM_061",
+    "items": [{ "product": "Tomate", "quantity": 300 }],
+    "expected": [{ "product": "Tomate", "proposed": 0, "shortage": 300 }]
+  },
+  {
+    "key": "mixed",
+    "name": "05 · Demanda con varios productos",
+    "warehouse": "PAE_RM_043",
+    "items": [
+      { "product": "Naranja", "quantity": 300 },
+      { "product": "Ciruela", "quantity": 250 },
+      { "product": "Cereza", "quantity": 100 }
+    ],
+    "expected": [
+      { "product": "Naranja", "proposed": 300, "shortage": 0 },
+      { "product": "Ciruela", "proposed": 250, "shortage": 0 },
+      { "product": "Cereza", "proposed": 100, "shortage": 0 }
+    ]
+  }
+]

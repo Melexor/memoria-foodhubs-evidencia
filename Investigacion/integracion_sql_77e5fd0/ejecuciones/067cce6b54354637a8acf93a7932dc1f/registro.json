@@ -1,0 +1,16 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "run_id": "067cce6b54354637a8acf93a7932dc1f",
+  "inicio_utc": "2026-12-11T02:39:34.448141+00:00",
+  "directorio_datos": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\data-067cce6b54354637a8acf93a7932dc1f",
+  "host": "127.0.0.1",
+  "puerto": 60101,
+  "base": "postgres",
+  "alcance": "PostgreSQL/PostGIS con auxiliares auth para fixtures; sin API o servidor Auth",
+  "migraciones": [],
+  "semillas": [],
+  "servidor_detenido": false,
+  "estado": "FAIL",
+  "error": "Falló 03_bootstrap: psql: error: connection to server at \"127.0.0.1\", port 60101 failed: Connection refused (0x0000274D/10061)\r\n\tIs the server running on that host and accepting TCP/IP connections?\r\n",
+  "fin_utc": "2026-12-11T02:40:40.895858+00:00"
+}

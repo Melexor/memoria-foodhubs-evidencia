@@ -1,0 +1,6 @@
+{
+  "url": "https://raw.githubusercontent.com/nodejs/node/v24.14.0/doc/api/perf_hooks.md",
+  "version": "24.14.0",
+  "sha256": "f3f1361cc6455313da2f9d7778b68591611658946dea483614faffb000b49b04",
+  "seccion": "performance.now()"
+}

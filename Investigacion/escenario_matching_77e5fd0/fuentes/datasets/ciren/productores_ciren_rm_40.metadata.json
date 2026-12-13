@@ -1,0 +1,34 @@
+{
+  "source_url": "https://esri.ciren.cl/server/rest/services/IDEMINAGRI/CATASTRO_FRUTICOLA/MapServer/60",
+  "layer_name": "REGIÓN METROPOLITANA DE SANTIAGO // PRODUCTORES FRUTÍCOLAS (CIREN 2025)",
+  "downloaded_at_utc": "2026-10-20T23:51:34.447659+00:00",
+  "source_records": 11205,
+  "downloaded_records": 11205,
+  "valid_records": 11205,
+  "selected_records": 40,
+  "sampling": "objectid ascending, communes by valid record count descending then name; preferential per-commune limit, then fill remaining",
+  "preferred_per_commune": 3,
+  "preferred_limit_exceeded": false,
+  "distribution": {
+    "ALHUE": 1,
+    "BUIN": 3,
+    "CALERA DE TANGO": 3,
+    "COLINA": 3,
+    "CURACAVI": 3,
+    "EL MONTE": 3,
+    "ISLA DE MAIPO": 3,
+    "MARIA PINTO": 3,
+    "MELIPILLA": 3,
+    "PAINE": 3,
+    "PIRQUE": 3,
+    "SAN BERNARDO": 3,
+    "SAN PEDRO": 3,
+    "TALAGANTE": 3
+  },
+  "coordinate_system": "WGS 84 (EPSG:4326)",
+  "point_method": "mean of polygon vertices, including closing vertices; not a precise GIS centroid or a verified pickup location",
+  "files_sha256": {
+    "productores_ciren_rm_40.json": "6b6a8ef7896ed2e65bb05809dc69411f8200cadbf597cb4301d9d0f48d139533",
+    "productores_ciren_rm_40.csv": "be2e955dfdecbecf4b250865bc76c83ff57db75b1b4adcad17be2f5dcda4366f"
+  }
+}

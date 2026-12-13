@@ -1,0 +1,4 @@
+# Mantener los bytes originales, incluidos los finales de línea archivados.
+* -text
+*.pdf binary
+*.png binary

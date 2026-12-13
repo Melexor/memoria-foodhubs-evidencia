@@ -1,0 +1,16 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "run_id": "9bbfe5ae1d2649b4a2a9fe8f6b2b3cac",
+  "inicio_utc": "2026-12-11T02:40:53.790618+00:00",
+  "directorio_datos": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\data-9bbfe5ae1d2649b4a2a9fe8f6b2b3cac",
+  "host": "127.0.0.1",
+  "puerto": 60164,
+  "base": "postgres",
+  "alcance": "PostgreSQL/PostGIS con auxiliares auth para fixtures; sin API o servidor Auth",
+  "migraciones": [],
+  "semillas": [],
+  "servidor_detenido": true,
+  "estado": "FAIL",
+  "error": "Falló migracion_01: psql:C:/Users/Martin/Desktop/Repos/Memoria/Investigacion/integracion_sql_77e5fd0/fuentes_codigo/supabase/migrations/20260823000000_initial_schema.sql:1: ERROR:  could not load library \"C:/Users/Martin/AppData/Local/Temp/memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc/pgsql/lib/pgcrypto.dll\": The specified procedure could not be found.\r\r\n\r\n",
+  "fin_utc": "2026-12-11T02:41:02.582960+00:00"
+}

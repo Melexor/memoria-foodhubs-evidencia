@@ -1,0 +1,125 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "archivos": [
+    {
+      "archivo": "supabase/config.toml",
+      "sha256": "201b338fd815f3bcf878fd0328200213f432d2f4835fac4778b027cdede3d394"
+    },
+    {
+      "archivo": "supabase/migrations/20260823000000_initial_schema.sql",
+      "sha256": "acaeb7c8349567a28abbc506068075a40274087d97d9f17216db3c1242076097"
+    },
+    {
+      "archivo": "supabase/migrations/20260824000000_read_active_offer_organizations.sql",
+      "sha256": "e454e2f7c51a1b77155430c551ba7e0f270140e08efa7c6d7135ae55a97fdb67"
+    },
+    {
+      "archivo": "supabase/migrations/20260911000000_role_based_access.sql",
+      "sha256": "caf73d4fecb521f64a3d14000768543e3da247adf58f9719a3eb029e2e95b0d6"
+    },
+    {
+      "archivo": "supabase/migrations/20260912000000_three_actor_model.sql",
+      "sha256": "80bd3a33261dac5ba02d4491d30f4bd01ee57c17b26ee47deeb7fc412da88e5d"
+    },
+    {
+      "archivo": "supabase/migrations/20261020000000_platform_admin_profile.sql",
+      "sha256": "9b0e093157a86aec5880262bc390f33cdb671eb7cb1def6058a74a1387df8d57"
+    },
+    {
+      "archivo": "supabase/migrations/20261021000000_food_hub_storage.sql",
+      "sha256": "a6f7beec15150944a67598d05153243aa2578f05d96b16bc3e30b18f528b9792"
+    },
+    {
+      "archivo": "supabase/migrations/20261022000000_matching.sql",
+      "sha256": "7ca8237559971cec640dd215b1308b9330647fa620d5d1b4ead84412f0461de2"
+    },
+    {
+      "archivo": "supabase/migrations/20261023000000_admin_transactions.sql",
+      "sha256": "a33900ab053a4c02e26e45a88d03b97b834d00ec848b68d81b708f4e1f64b91d"
+    },
+    {
+      "archivo": "supabase/migrations/20261024000000_single_demand_matching.sql",
+      "sha256": "dba3c7d3c777c1775426cd70a35f6460f16cd0bee05f7e2f3f23c8bfead98815"
+    },
+    {
+      "archivo": "supabase/migrations/20261025000000_pae_warehouses.sql",
+      "sha256": "f1a914d7b7798f3098815f648cea84ab1de6c152b1afb4290f58c675a45a3d2a"
+    },
+    {
+      "archivo": "supabase/migrations/20261026000000_producer_site_directory.sql",
+      "sha256": "19d4a552ef6fb60129edfe5232decaf049c095dfb15cbb31294dfc5a8e35b841"
+    },
+    {
+      "archivo": "supabase/migrations/20261027000000_demo_commune_assignment.sql",
+      "sha256": "f85cc16d86680168adc38695d053a39788f44af2002a129917b6cbb80f2135f8"
+    },
+    {
+      "archivo": "supabase/migrations/20261028000000_archive_unassigned_demo_offers.sql",
+      "sha256": "554dae566e3ad74a3408219fec1d00835317f2dad963a0921b9b40989fa8acab"
+    },
+    {
+      "archivo": "supabase/migrations/20261029000000_concessionaire_warehouse_directory.sql",
+      "sha256": "ad006cd0bb97b7abfec07fdb993b7cce44a15e3538faf94b67faa3968eb97789"
+    },
+    {
+      "archivo": "supabase/migrations/20261030000000_matching_automation.sql",
+      "sha256": "462f259c50e762d0b40be33afdf9be5217d5174b3fa6baaddbbf83175bbc0b16"
+    },
+    {
+      "archivo": "supabase/migrations/20261031000000_matching_readable_days.sql",
+      "sha256": "1b22ac64d357b4c2f766c622a6321c7660517d1e14c3e71660cf275d7b3096d7"
+    },
+    {
+      "archivo": "supabase/migrations/20261101000000_disperse_demo_hubs.sql",
+      "sha256": "784202a6d78a297af23812985e96b044901a02af406fd76fbdb6a0fd329518e5"
+    },
+    {
+      "archivo": "supabase/migrations/20261102000000_network_actor_directory.sql",
+      "sha256": "8ece3857acffe221ae3f6087fb73cbf2a6924a3810d15be3ead3976c0e086270"
+    },
+    {
+      "archivo": "supabase/seed.sql",
+      "sha256": "d273e9eef103cc953d600e9d664d898a1c3ab0ff3925d2fd90f2c9b7f20cfc65"
+    },
+    {
+      "archivo": "supabase/seeds/food-hubs.sql",
+      "sha256": "45224652ffca40874c84507d2e090364384172bf039e1d86e317c1754404e278"
+    },
+    {
+      "archivo": "supabase/seeds/platform-admin.sql",
+      "sha256": "f6ba07ab690c7745eb2d41d11c81a46983250dfc62b76944bb0d203f7a8f7b2f"
+    },
+    {
+      "archivo": "supabase/tests/admin-transactions.sql",
+      "sha256": "afbd8a20d73f5de509796127c0f74edf3365a9de8ba7572f99f74d4fc1c1e0b4"
+    },
+    {
+      "archivo": "supabase/tests/concessionaire-warehouses.sql",
+      "sha256": "4d748fa666c02b18181baced82b6003ee20baf43f6866043a6f0cb295f51f688"
+    },
+    {
+      "archivo": "supabase/tests/hub-storage.sql",
+      "sha256": "fd77764c156e0587c8c343a40f3d34c9463aad1e661a25a6462df1db20b4bcf5"
+    },
+    {
+      "archivo": "supabase/tests/matching-automation.sql",
+      "sha256": "ce62e0109697e6b47c12181080d0d12d502a343ec994921c17673e3a3ac46d92"
+    },
+    {
+      "archivo": "supabase/tests/matching-days.sql",
+      "sha256": "187aa0a41a28d13fbb27dacc29ab367673f71c135492f89be6073e7830ce5c67"
+    },
+    {
+      "archivo": "supabase/tests/matching.sql",
+      "sha256": "f4c2066fb0fc9048229e7362946c7900ebf6911c5cf63fce0747f129d017fd85"
+    },
+    {
+      "archivo": "supabase/tests/network-directory.sql",
+      "sha256": "d8a29d433384dd15588f70e8a5d6ebb67734ea14c1d839c2140da7eeb2b0d136"
+    },
+    {
+      "archivo": "supabase/tests/producer-sites.sql",
+      "sha256": "a36337f2e0153734413845a0bf3fa2a707a80a789932b38f972a2cab8052f887"
+    }
+  ]
+}

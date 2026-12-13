@@ -1,0 +1,7 @@
+{
+  "motivo": "pg_ctl termin? pero el servidor retuvo handles de las tuber?as en Windows",
+  "accion": "Se detuvo expl?citamente la instancia temporal propia para liberar los handles",
+  "pg_ctl_stop_exit_code": 0,
+  "estado_actual": "Sin postmaster.pid de esa instancia",
+  "registro_original": "Se conserva FAIL sin modificar; no alcanz? pruebas de la aplicaci?n"
+}

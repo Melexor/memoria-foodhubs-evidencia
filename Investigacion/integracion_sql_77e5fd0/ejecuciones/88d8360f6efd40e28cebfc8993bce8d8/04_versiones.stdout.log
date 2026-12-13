@@ -1,0 +1,2 @@
+PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit
+POSTGIS="3.7.0 3.7.0" [EXTENSION] PGSQL="170" GEOS="3.15.1-CAPI-1.21.2" PROJ="9.8.1 NETWORK_ENABLED=OFF URL_ENDPOINT= USER_WRITABLE_DIRECTORY=C:\Users\Martin\AppData\Local/proj" (compiled against PROJ 9.8.1) LIBXML="2.12.5" LIBJSON="0.16" LIBPROTOBUF="1.2.1" WAGYU="0.5.0 (Internal)"

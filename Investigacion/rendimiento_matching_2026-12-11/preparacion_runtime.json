@@ -1,0 +1,80 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "codigo": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-rendimiento-77e5fd0-ce2c3f68390b4daab014e74fa1fc2201",
+  "origen": "Copias de ejecuci?n preservadas del experimento geom?trico",
+  "fuentes": [
+    {
+      "archivo": "src/features/matching/service.ts",
+      "sha256": "f53cf34a44c6fb0a2c446dc87e78a4e0c490d2dc4c83bb0a2284c60351a12122",
+      "gitSha256": "62057eb63d68ea9b271171cadb2ae4d4494ce10914fe5fde4cc113de66a229f5",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/matching/engine.ts",
+      "sha256": "308250f7e007a40fa660d9154e64082897e774a72eeb5cec07ba9cdd580246fd",
+      "gitSha256": "8ec695ce57c7de8908e984ae2bcb6dbcb24644589f4fbcd7e1ac8d8316bd60d9",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/provider.ts",
+      "sha256": "80cffb0212fff82bbedd7ca8cf572ed6d8f810eaab2a6c9d1cf8ce8c3e208871",
+      "gitSha256": "ddbc4a95e790af65e11e67000c50926b95af049f33f2526b7076be85505d78c8",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/types.ts",
+      "sha256": "2743a1fb2b6c03baae5406d84f97db984dff79c5d073b88c5f57f6c3fc512ee9",
+      "gitSha256": "df756db724e21739b6b3fd9182e87069e299b98026d865e6808228f1b6706f86",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/straight-line-provider.ts",
+      "sha256": "93159073c38f843b44e5bf4959359aba019e6193ff11ffacb29b51635c386c34",
+      "gitSha256": "ef4f4719333f4aef4e481a5dfc9a54e7cd574d9e77900183fb44611bb4765a97",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/distance.ts",
+      "sha256": "85ef011552854570891c50f3d19f829db9b5161d2e3d5424a801e4325e791097",
+      "gitSha256": "08efb71e929524686cea43335e1627076d604677420971e585ad9a26f88be960",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/network/journey.ts",
+      "sha256": "c7bc4823743cfe25946983802ce28cd705594abab9f2a1527d1c893495e5396b",
+      "gitSha256": "ad6dfadca2b258d72a8194023ce5f00b5c59a0b8863d85ed587cd2865ea0be4b",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/lib/geo/route-position.ts",
+      "sha256": "66291402f65f3824d423f10c2da1062e82dfa9871c63a6d019053f06a0ab170a",
+      "gitSha256": "722c4f9ef591704626ae1ad3a677c8aa4c3078b1e50c4ca759d6388ff53c7f56",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "src/features/matching/types.ts",
+      "sha256": "459679b5e417df00be49d29b6f4ba3917ba27fe5258f639f1a9ef8c523147107",
+      "gitSha256": "c76cd9f3a3e8b9484138ec2f9293249311002cdc2e808da02d384691da7e331f",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "package.json",
+      "sha256": "e1a057796e770de8815657c201792d49655f5d9e1c6ae8060c7097181dc4b104",
+      "gitSha256": "a892b199cc5e9636e57445b5c84fb32426aed37396b24cd34ef62573ea024a8d",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "package-lock.json",
+      "sha256": "08b1cc42952ceaf7661b062b612f441afd87424a601bc53ed43ab717a4575ea1",
+      "gitSha256": "912bae7c49033274777525b9ac73b8cf3a43e2989dc5a0d0feba53dbd07682a7",
+      "lineEndingsOnly": true
+    },
+    {
+      "archivo": "tsconfig.json",
+      "sha256": "e072fbda47f1a66a119e2789bf255e66750bc3fd90cc1d54603a351c7b92bf3d",
+      "gitSha256": "1b2a1436c16c01b4e5faef0295f06c1d2dd1a0727d151ea1e4b3e0744bc3ed87",
+      "lineEndingsOnly": true
+    }
+  ],
+  "comando_instalacion": "npm ci --ignore-scripts --no-audit --no-fund"
+}

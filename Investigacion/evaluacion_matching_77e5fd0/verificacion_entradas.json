@@ -1,0 +1,25 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "entradas_sha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "estado": "PASS",
+  "comprobaciones": [
+    "vinculos de productor contra funcion original",
+    "IDs de demandas e items contra funcion original",
+    "coordenadas finitas dentro de rango",
+    "identificadores unicos",
+    "cantidades positivas y unidad kg",
+    "ventana futura de 24 horas",
+    "cupos no negativos y consistentes con reconstruccion"
+  ],
+  "inventario": {
+    "ofertas": 6,
+    "demandas": 5,
+    "hubs": 10
+  },
+  "oferta_sintetica_por_producto_kg": {
+    "Ciruela": 900,
+    "Cereza": 450,
+    "Naranja": 1250
+  },
+  "limite": "Comprueba preparacion de entradas; no ejecuta matching, grafos, consultas de rutas ni funciones SQL."
+}

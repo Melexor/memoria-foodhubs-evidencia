@@ -1,0 +1,98 @@
+{
+  "repositorio": "https://github.com/Melexor/foodhubsApp",
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "fecha_local": "2026-12-10",
+  "zona_horaria": "America/Santiago",
+  "inicio_utc": "2026-12-11T01:40:32.155000+00:00",
+  "inicio_local": "2026-12-10T22:40:32.155000-03:00",
+  "node": "v24.14.0",
+  "npm": "11.9.0",
+  "vitest": "3.2.7",
+  "ejecucion": "Reejecucion de la seleccion existente; no se crearon pruebas nuevas",
+  "registro_previo": "Investigacion/verificacion_codigo_foodhubs_77e5fd0.json",
+  "dependencias": "Instaladas previamente con npm ci --ignore-scripts --no-audit --no-fund; no reinstaladas en esta ejecucion",
+  "comando": "npm test -- src/features/matching/engine.test.ts src/features/matching/service.test.ts src/features/matching/request.test.ts src/features/matching/coverage.test.ts src/features/matching/day-options.test.ts src/features/matching/consolidation.test.ts src/features/food-hubs/capacity.test.ts src/lib/geo/distance.test.ts src/features/network/journey.test.ts --reporter=default --reporter=json --outputFile=<ruta_absoluta>/vitest.json",
+  "exit_code": 0,
+  "archivos_de_prueba": [
+    {
+      "archivo": "src/features/food-hubs/capacity.test.ts",
+      "pruebas": 4,
+      "aprobadas": 4,
+      "estado": "passed",
+      "sha256": "fc89118ce695a50cc40c54cc80110cec766349ee46566278f84fdf6bb716ed90"
+    },
+    {
+      "archivo": "src/features/matching/consolidation.test.ts",
+      "pruebas": 9,
+      "aprobadas": 9,
+      "estado": "passed",
+      "sha256": "782b6cbc408ae0bf1f44f471d0b9e7ee0b9747edac884ffcd1fb955ccb5ae65b"
+    },
+    {
+      "archivo": "src/features/matching/coverage.test.ts",
+      "pruebas": 3,
+      "aprobadas": 3,
+      "estado": "passed",
+      "sha256": "e85f4a25692dc7dcdcc4742b9a8e74b340ebbcd8d25df168e26b00d336d75234"
+    },
+    {
+      "archivo": "src/features/matching/day-options.test.ts",
+      "pruebas": 3,
+      "aprobadas": 3,
+      "estado": "passed",
+      "sha256": "3145bef786882e3b3140f0f546fd53b7c1fe6517ade1a891eb7c19af5c15922b"
+    },
+    {
+      "archivo": "src/features/matching/engine.test.ts",
+      "pruebas": 17,
+      "aprobadas": 17,
+      "estado": "passed",
+      "sha256": "f53dce6deaa12793e18e037559941ffa7cbeb95cb76833aa953606e11ea9f2db"
+    },
+    {
+      "archivo": "src/features/matching/request.test.ts",
+      "pruebas": 8,
+      "aprobadas": 8,
+      "estado": "passed",
+      "sha256": "2a1e1bdef6fc781864c88f70fa6943b55bfb75cf5a8e243370e00983027929ed"
+    },
+    {
+      "archivo": "src/features/matching/service.test.ts",
+      "pruebas": 3,
+      "aprobadas": 3,
+      "estado": "passed",
+      "sha256": "e1cbda4c8ab58b39be61846ce29f48a1b3aa5e3ea3cb0dd70d70192ca70d824f"
+    },
+    {
+      "archivo": "src/features/network/journey.test.ts",
+      "pruebas": 5,
+      "aprobadas": 5,
+      "estado": "passed",
+      "sha256": "66e6be0b565be551d49dfbf94f0ba4db09912b3eb707a487e5e125c70fd578b7"
+    },
+    {
+      "archivo": "src/lib/geo/distance.test.ts",
+      "pruebas": 9,
+      "aprobadas": 9,
+      "estado": "passed",
+      "sha256": "d3d6af07e50bb89897c7ef8d3991b04dbf087c1ae8e3788c120f4da77a515813"
+    }
+  ],
+  "archivos_ejecutados": 9,
+  "pruebas_aprobadas": 61,
+  "pruebas_fallidas": 0,
+  "no_ejecutado": [
+    "Aplicación web",
+    "Servidor o worker",
+    "Migraciones y pruebas SQL",
+    "Pruebas de concurrencia o E2E",
+    "Cargas de datos",
+    "Consultas reales a OSRM",
+    "grafo.py o experimentos nuevos"
+  ],
+  "reporte_sha256": "0243a1bb84562b6ff9f7b76e1b5d9630f570a7f557913cb8506f5135408b368d",
+  "log_sha256": "9bcdfe8aa8f3fa68e395915e8aeb60387a950a5f294d9f7f79d16188597ec269",
+  "log_codificacion": "UTF-16 LE con BOM; salida de PowerShell",
+  "nota": "El aviso de actualizacion de npm en stderr no corresponde a un fallo de las pruebas. El reporte conserva 19 suites de Vitest en nueve archivos; no confundir suites con archivos.",
+  "conversion_zona_horaria": "TimeZoneInfo de Windows: Pacific SA Standard Time"
+}

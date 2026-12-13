@@ -1,0 +1,74 @@
+{
+  "repositorio": "https://github.com/Melexor/foodhubsApp",
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "rama": "main",
+  "fecha_revision": "2026-12-03",
+  "copia_local": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-foodhubsApp-2026-12-03",
+  "tipo_revision": "Inspección de código y ejecución de pruebas unitarias existentes seleccionadas",
+  "instalacion": "npm ci --ignore-scripts --no-audit --no-fund",
+  "comando_pruebas": "npm test -- src/features/matching/engine.test.ts src/features/matching/service.test.ts src/features/matching/request.test.ts src/features/matching/coverage.test.ts src/features/matching/day-options.test.ts src/features/matching/consolidation.test.ts src/features/food-hubs/capacity.test.ts src/lib/geo/distance.test.ts src/features/network/journey.test.ts",
+  "node": "v24.14.0",
+  "npm": "11.9.0",
+  "vitest": "3.2.7",
+  "exit_code": 0,
+  "archivos_de_prueba": [
+    {
+      "archivo": "src/features/matching/engine.test.ts",
+      "pruebas": 17,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/matching/service.test.ts",
+      "pruebas": 3,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/matching/request.test.ts",
+      "pruebas": 8,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/matching/coverage.test.ts",
+      "pruebas": 3,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/matching/day-options.test.ts",
+      "pruebas": 3,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/matching/consolidation.test.ts",
+      "pruebas": 9,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/food-hubs/capacity.test.ts",
+      "pruebas": 4,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/lib/geo/distance.test.ts",
+      "pruebas": 9,
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "src/features/network/journey.test.ts",
+      "pruebas": 5,
+      "resultado": "PASS"
+    }
+  ],
+  "pruebas_aprobadas": 61,
+  "no_ejecutado": [
+    "Aplicación web",
+    "Servidor o worker",
+    "Migraciones y pruebas SQL",
+    "Pruebas de concurrencia o E2E",
+    "Cargas de datos",
+    "Consultas reales a OSRM",
+    "grafo.py o experimentos nuevos"
+  ],
+  "estado_codigo": "Los archivos materializados y revisados conservan el contenido del commit; copia parcial de revisión, sin cambios en el remoto.",
+  "alcance": "No valida una base desplegada, operación con usuarios, beneficios logísticos ni garantías completas de concurrencia.",
+  "observaciones": "Registro de esta sesión; no se reejecutaron las pruebas para producir este archivo JSON."
+}

@@ -1,0 +1,72 @@
+{
+  "fuente": "Investigacion\\evaluacion_matching_77e5fd0\\ejecucion_geometrica\\analisis\\grafos_y_verificacion.json",
+  "fuente_sha256": "18acf4664a89611c6a12fab6066adfb67cb07938ded4bbbb5419fb6118445293",
+  "entradas_sha256": "2e22c28e5d11ba2db03672ede6aa65c70339e217fcefc237d6454e9aa5e3d07d",
+  "propuestas_sha256": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff",
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "proveedor": "haversine-v1",
+  "ventana": {
+    "arrivalAt": "2026-12-13T12:00:00Z",
+    "departureAt": "2026-12-14T12:00:00Z"
+  },
+  "caso": "multiple-sites",
+  "representacion": "Barras horizontales apiladas por predio, una por hub",
+  "segmentos": [
+    {
+      "predio": 816,
+      "hub": "H:60000000-0000-0000-0000-000000000001",
+      "cantidad_centesimas_kg": 65000
+    },
+    {
+      "predio": 925,
+      "hub": "H:60000000-0000-0000-0000-000000000003",
+      "cantidad_centesimas_kg": 25000
+    },
+    {
+      "predio": 940,
+      "hub": "H:60000000-0000-0000-0000-000000000003",
+      "cantidad_centesimas_kg": 10000
+    }
+  ],
+  "matplotlib": "3.11.2",
+  "indicadores": {
+    "caso": "multiple-sites",
+    "bodega": "PAE_RM_020",
+    "asignado_kg": 1000.0,
+    "predios_origen": 3,
+    "hubs_utilizados": 2,
+    "diferencia_puntos": 1,
+    "comparacion_aplicable": true,
+    "conservacion_por_producto": true,
+    "saldos_y_cupos_respetados": true,
+    "repeticion_misma_entrada_identica": true,
+    "asignaciones_identicas_al_permutar": true,
+    "plan_completo_identico_al_permutar": false,
+    "solo_orden_exclusiones_difiere": true
+  },
+  "verificaciones": {
+    "conservacion_por_origen": true,
+    "conservacion_por_hub": true,
+    "misma_cantidad_en_destino": true,
+    "huellas_de_origen": true
+  },
+  "nuevo_experimento": false,
+  "archivos_generados": {
+    "scripts\\generar_flujos_caso02.py": "22f8a7383d3a757cba3ae4885bba0c093a5e7a56ea13b601bc1a72fe8bd808b8",
+    "Figuras\\flujos_caso02_demostracion.pdf": "63f48d097b77934577726f52862e02cd114200b108c32b4e03d839a97483d909",
+    "Figuras\\flujos_caso02_demostracion.svg": "8564b300d70284f95b24b00ed6e430b00befc699766a1c2d64241febbd4b9fd4",
+    "Figuras\\flujos_caso02_demostracion.png": "302ec58be9829afa9f2895a5432d3a255f42204ef3dcbe6546d11c7cd550f152"
+  },
+  "compilacion": {
+    "aislada": {
+      "salida": 0,
+      "log": "build/compilacion-figura-71-barras-aislada.log"
+    },
+    "principal": {
+      "salida": 0,
+      "log": "build/compilacion-figura-71-barras-principal.log"
+    },
+    "paginas": 90,
+    "pagina_pdf_figura": 73
+  }
+}

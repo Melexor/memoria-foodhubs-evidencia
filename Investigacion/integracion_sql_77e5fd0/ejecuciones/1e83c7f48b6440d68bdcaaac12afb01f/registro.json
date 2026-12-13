@@ -1,0 +1,140 @@
+{
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "run_id": "1e83c7f48b6440d68bdcaaac12afb01f",
+  "inicio_utc": "2026-12-11T02:43:03.835139+00:00",
+  "directorio_datos": "C:\\Users\\Martin\\AppData\\Local\\Temp\\memoria-pg17-aislado-8c8bc6affa8f4931864ee1014f9a03fc\\data-1e83c7f48b6440d68bdcaaac12afb01f",
+  "host": "127.0.0.1",
+  "puerto": 60257,
+  "base": "postgres",
+  "alcance": "PostgreSQL/PostGIS con auxiliares auth para fixtures; sin API o servidor Auth",
+  "migraciones": [
+    {
+      "archivo": "20260823000000_initial_schema.sql",
+      "resultado": "PASS",
+      "sha256": "acaeb7c8349567a28abbc506068075a40274087d97d9f17216db3c1242076097"
+    },
+    {
+      "archivo": "20260824000000_read_active_offer_organizations.sql",
+      "resultado": "PASS",
+      "sha256": "e454e2f7c51a1b77155430c551ba7e0f270140e08efa7c6d7135ae55a97fdb67"
+    },
+    {
+      "archivo": "20260911000000_role_based_access.sql",
+      "resultado": "PASS",
+      "sha256": "caf73d4fecb521f64a3d14000768543e3da247adf58f9719a3eb029e2e95b0d6"
+    },
+    {
+      "archivo": "20260912000000_three_actor_model.sql",
+      "resultado": "PASS",
+      "sha256": "80bd3a33261dac5ba02d4491d30f4bd01ee57c17b26ee47deeb7fc412da88e5d"
+    },
+    {
+      "archivo": "20261020000000_platform_admin_profile.sql",
+      "resultado": "PASS",
+      "sha256": "9b0e093157a86aec5880262bc390f33cdb671eb7cb1def6058a74a1387df8d57"
+    },
+    {
+      "archivo": "20261021000000_food_hub_storage.sql",
+      "resultado": "PASS",
+      "sha256": "a6f7beec15150944a67598d05153243aa2578f05d96b16bc3e30b18f528b9792"
+    },
+    {
+      "archivo": "20261022000000_matching.sql",
+      "resultado": "PASS",
+      "sha256": "7ca8237559971cec640dd215b1308b9330647fa620d5d1b4ead84412f0461de2"
+    },
+    {
+      "archivo": "20261023000000_admin_transactions.sql",
+      "resultado": "PASS",
+      "sha256": "a33900ab053a4c02e26e45a88d03b97b834d00ec848b68d81b708f4e1f64b91d"
+    },
+    {
+      "archivo": "20261024000000_single_demand_matching.sql",
+      "resultado": "PASS",
+      "sha256": "dba3c7d3c777c1775426cd70a35f6460f16cd0bee05f7e2f3f23c8bfead98815"
+    },
+    {
+      "archivo": "20261025000000_pae_warehouses.sql",
+      "resultado": "PASS",
+      "sha256": "f1a914d7b7798f3098815f648cea84ab1de6c152b1afb4290f58c675a45a3d2a"
+    },
+    {
+      "archivo": "20261026000000_producer_site_directory.sql",
+      "resultado": "PASS",
+      "sha256": "19d4a552ef6fb60129edfe5232decaf049c095dfb15cbb31294dfc5a8e35b841"
+    },
+    {
+      "archivo": "20261027000000_demo_commune_assignment.sql",
+      "resultado": "PASS",
+      "sha256": "f85cc16d86680168adc38695d053a39788f44af2002a129917b6cbb80f2135f8"
+    },
+    {
+      "archivo": "20261028000000_archive_unassigned_demo_offers.sql",
+      "resultado": "PASS",
+      "sha256": "554dae566e3ad74a3408219fec1d00835317f2dad963a0921b9b40989fa8acab"
+    },
+    {
+      "archivo": "20261029000000_concessionaire_warehouse_directory.sql",
+      "resultado": "PASS",
+      "sha256": "ad006cd0bb97b7abfec07fdb993b7cce44a15e3538faf94b67faa3968eb97789"
+    },
+    {
+      "archivo": "20261030000000_matching_automation.sql",
+      "resultado": "PASS",
+      "sha256": "462f259c50e762d0b40be33afdf9be5217d5174b3fa6baaddbbf83175bbc0b16"
+    },
+    {
+      "archivo": "20261031000000_matching_readable_days.sql",
+      "resultado": "PASS",
+      "sha256": "1b22ac64d357b4c2f766c622a6321c7660517d1e14c3e71660cf275d7b3096d7"
+    },
+    {
+      "archivo": "20261101000000_disperse_demo_hubs.sql",
+      "resultado": "PASS",
+      "sha256": "784202a6d78a297af23812985e96b044901a02af406fd76fbdb6a0fd329518e5"
+    },
+    {
+      "archivo": "20261102000000_network_actor_directory.sql",
+      "resultado": "PASS",
+      "sha256": "8ece3857acffe221ae3f6087fb73cbf2a6924a3810d15be3ead3976c0e086270"
+    }
+  ],
+  "semillas": [
+    {
+      "archivo": "seed.sql",
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "seeds/platform-admin.sql",
+      "resultado": "PASS"
+    },
+    {
+      "archivo": "seeds/food-hubs.sql",
+      "resultado": "PASS"
+    }
+  ],
+  "servidor_detenido": true,
+  "estado": "PASS",
+  "versiones": [
+    "PostgreSQL 17.12 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+    "POSTGIS=\"3.7.0 3.7.0\" [EXTENSION] PGSQL=\"170\" GEOS=\"3.15.1-CAPI-1.21.2\" PROJ=\"9.8.1 NETWORK_ENABLED=OFF URL_ENDPOINT= USER_WRITABLE_DIRECTORY=C:\\Users\\Martin\\AppData\\Local/proj\" (compiled against PROJ 9.8.1) LIBXML=\"2.12.5\" LIBJSON=\"0.16\" LIBPROTOBUF=\"1.2.1\" WAGYU=\"0.5.0 (Internal)\""
+  ],
+  "adaptacion_ejecutor": {
+    "cambio": "Solo comando de transporte a la base temporal",
+    "archivo": "scripts/test-hub-storage.mjs",
+    "sha256_adaptado": "367ccbfbc11bee35f3d758c20217c69c57521d49728aa07708a05710a5ee4803"
+  },
+  "salida_pruebas": [
+    "Concessionaires: warehouse isolation, atomic demand creation and demo provenance: OK",
+    "Producer sites: tenant isolation, explicit links, demo provenance and ownership protection: OK",
+    "Automatic matching: queue, leases, stale proposals, approval, retries and worker permissions: OK",
+    "Day-only matching: demand bounds, delivery date, interval and permissions: OK",
+    "Territorial directory: geographic identity and administrator-only access: OK",
+    "Storage lifecycle, historical capacity, time windows and permissions: OK",
+    "Matching atomicity, idempotency, stock, cancellation, dispatch and permissions: OK",
+    "Admin transactions: links, pagination, filters, historical details and tenant permissions: OK",
+    "Concurrent matching plans: stock reserved once despite enough hub capacity for both",
+    "Concurrent 700 kg + 700 kg into a 1,000 kg hub: exactly one accepted"
+  ],
+  "fin_utc": "2026-12-11T02:43:21.078208+00:00"
+}

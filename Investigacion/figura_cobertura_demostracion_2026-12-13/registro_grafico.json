@@ -1,0 +1,86 @@
+{
+  "fuentes": {
+    "Investigacion\\evaluacion_matching_77e5fd0\\ejecucion_geometrica\\analisis\\cobertura_por_producto.csv": "1f8a3a0ee9b8cf78b99225ae0396ce7db3367ad1494e7ff78f23e335e1073176",
+    "Investigacion\\evaluacion_matching_77e5fd0\\ejecucion_geometrica\\resultados_matching.json": "fe7a97e1c7f8cd9224a7cd910d460e3809264a2873a005801e0c86237c0f24ff"
+  },
+  "commit": "77e5fd0cbf6ab7c7b8de24cd2cd209af83b2736e",
+  "proveedor": "haversine-v1",
+  "casos": 5,
+  "barras": 7,
+  "matplotlib": "3.11.2",
+  "valores_centesimas_kg": [
+    {
+      "caso": "complete",
+      "producto": "Ciruela",
+      "solicitado": 20000,
+      "asignado": 20000,
+      "faltante": 0
+    },
+    {
+      "caso": "multiple-sites",
+      "producto": "Naranja",
+      "solicitado": 100000,
+      "asignado": 100000,
+      "faltante": 0
+    },
+    {
+      "caso": "partial",
+      "producto": "Cereza",
+      "solicitado": 80000,
+      "asignado": 45000,
+      "faltante": 35000
+    },
+    {
+      "caso": "no-supply",
+      "producto": "Tomate",
+      "solicitado": 30000,
+      "asignado": 0,
+      "faltante": 30000
+    },
+    {
+      "caso": "mixed",
+      "producto": "Naranja",
+      "solicitado": 30000,
+      "asignado": 30000,
+      "faltante": 0
+    },
+    {
+      "caso": "mixed",
+      "producto": "Ciruela",
+      "solicitado": 25000,
+      "asignado": 25000,
+      "faltante": 0
+    },
+    {
+      "caso": "mixed",
+      "producto": "Cereza",
+      "solicitado": 10000,
+      "asignado": 10000,
+      "faltante": 0
+    }
+  ],
+  "verificaciones": {
+    "csv_coincide_con_reporte": true,
+    "asignado_mas_faltante_igual_solicitado": true,
+    "productos_separados": true
+  },
+  "nuevo_experimento": false,
+  "archivos_generados": {
+    "scripts\\generar_cobertura_demostracion.py": "0cd6a70ae5d75996c8153f99541061b367f8a2e4addf146ddebcafe7f77afffd",
+    "Figuras\\cobertura_demostracion.pdf": "6116662b4b482ec7986389eb5cf542ce6330de6d354d647ad462bd10a15b78e7",
+    "Figuras\\cobertura_demostracion.svg": "1481be9ebc852972ba2d292ca4382c681491fca72c5878ca71add3831ef65c6b",
+    "Figuras\\cobertura_demostracion.png": "5c49762a9e4d04cde9b77b134a2b2f1583f7a1050a927bdfa9cd57e9badf7c2d"
+  },
+  "compilacion": {
+    "aislada": {
+      "salida": 0,
+      "log": "build/compilacion-cobertura-demostracion-aislada.log"
+    },
+    "principal": {
+      "salida": 0,
+      "log": "build/compilacion-cobertura-demostracion-principal.log"
+    },
+    "paginas": 91,
+    "pagina_pdf_figura": 72
+  }
+}

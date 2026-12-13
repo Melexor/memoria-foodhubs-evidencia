@@ -1,0 +1,1 @@
+psql:C:/Users/Martin/Desktop/Repos/Memoria/Investigacion/integracion_sql_77e5fd0/fuentes_codigo/supabase/migrations/20260824000000_read_active_offer_organizations.sql:4: NOTICE:  policy "members view own or active offer organizations" for relation "public.organizations" does not exist, skipping
